@@ -50,7 +50,7 @@
     {
       "refKey": "x2-core",
       "name": "X2 Core",
-      "description": "Phase 1 core stability foundation integrating balance, anti-rotation, and stability ball work.",
+      "description": "Phase 1 core stability foundation integrating balance, anti-rotation, and stability ball circuits across two halves.",
       "category": "Core",
       "trackingMode": "STRENGTH",
       "exercises": [
@@ -58,220 +58,198 @@
           "exerciseName": "Sphinx-to-Plank",
           "note": "Forearm plank to high plank transition on stability ball or mat.",
           "weightUnit": "lbs",
-          "restTimerSeconds": 45,
+          "restTimerSeconds": 60,
           "sets": [
             {
               "setType": "WORKING",
               "reps": 12,
               "targetRepsMax": 16
-            },
-            {
-              "setType": "WORKING",
-              "reps": 12,
-              "targetRepsMax": 16
             }
-          ]
+          ],
+          "groupKey": "x2c-1",
+          "groupName": "First Half",
+          "betweenExerciseRestSeconds": 15
         },
         {
           "exerciseName": "Plank-to-Chaturanga Run",
           "note": "Perform with one leg lifted if able.",
           "weightUnit": "lbs",
-          "restTimerSeconds": 45,
+          "restTimerSeconds": 60,
           "sets": [
             {
               "setType": "WORKING",
               "reps": 20,
               "targetRepsMax": 30
-            },
-            {
-              "setType": "WORKING",
-              "reps": 20,
-              "targetRepsMax": 30
             }
-          ]
+          ],
+          "groupKey": "x2c-1",
+          "groupName": "First Half",
+          "betweenExerciseRestSeconds": 15
         },
         {
           "exerciseName": "Stability Ball Push-Up",
           "note": "Hands or feet on stability ball.",
           "weightUnit": "lbs",
-          "restTimerSeconds": 45,
+          "restTimerSeconds": 60,
           "sets": [
             {
               "setType": "WORKING",
               "reps": 12,
               "targetRepsMax": 18
-            },
-            {
-              "setType": "WORKING",
-              "reps": 12,
-              "targetRepsMax": 18
             }
-          ]
+          ],
+          "groupKey": "x2c-1",
+          "groupName": "First Half",
+          "betweenExerciseRestSeconds": 15
         },
         {
           "exerciseName": "Medicine Ball Rotational Throw",
-          "note": "Or rotational scoop pass; control torso deceleration.",
+          "note": "Control torso deceleration.",
           "weightUnit": "lbs",
-          "restTimerSeconds": 45,
+          "restTimerSeconds": 60,
           "sets": [
             {
               "setType": "WORKING",
               "reps": 12,
               "targetRepsMax": 16
-            },
-            {
-              "setType": "WORKING",
-              "reps": 12,
-              "targetRepsMax": 16
             }
-          ]
+          ],
+          "groupKey": "x2c-1",
+          "groupName": "First Half",
+          "betweenExerciseRestSeconds": 15
         },
         {
           "exerciseName": "Hollow Body Hold",
           "note": "Banana Ball / Hollow Hold — press lower back into floor.",
           "weightUnit": "lbs",
-          "restTimerSeconds": 45,
+          "restTimerSeconds": 60,
           "sets": [
             {
               "setType": "WORKING",
               "durationSeconds": 45
-            },
-            {
-              "setType": "WORKING",
-              "durationSeconds": 45
             }
-          ]
+          ],
+          "groupKey": "x2c-1",
+          "groupName": "First Half",
+          "betweenExerciseRestSeconds": 15
         },
         {
           "exerciseName": "Stability Ball Crunch",
           "note": "Full abdominal extension over stability ball.",
           "weightUnit": "lbs",
-          "restTimerSeconds": 45,
+          "restTimerSeconds": 60,
           "sets": [
             {
               "setType": "WORKING",
               "reps": 15,
               "targetRepsMax": 20
-            },
-            {
-              "setType": "WORKING",
-              "reps": 15,
-              "targetRepsMax": 20
             }
-          ]
+          ],
+          "groupKey": "x2c-1",
+          "groupName": "First Half",
+          "betweenExerciseRestSeconds": 15
         },
         {
           "exerciseName": "Renegade Row",
           "note": "3-Point / Plank Row — minimize hip sway.",
           "weightUnit": "lbs",
-          "restTimerSeconds": 45,
+          "restTimerSeconds": 60,
           "sets": [
             {
               "setType": "WORKING",
               "reps": 12,
               "targetRepsMax": 16
-            },
-            {
-              "setType": "WORKING",
-              "reps": 12,
-              "targetRepsMax": 16
             }
-          ]
+          ],
+          "groupKey": "x2c-2",
+          "groupName": "Second Half",
+          "betweenExerciseRestSeconds": 15
         },
         {
           "exerciseName": "Side Plank",
           "note": "Per side — add lateral leg raise if stable.",
           "weightUnit": "lbs",
-          "restTimerSeconds": 45,
+          "restTimerSeconds": 60,
           "sets": [
             {
               "setType": "WORKING",
               "durationSeconds": 45
-            },
-            {
-              "setType": "WORKING",
-              "durationSeconds": 45
             }
-          ]
+          ],
+          "groupKey": "x2c-2",
+          "groupName": "Second Half",
+          "betweenExerciseRestSeconds": 15
         },
         {
           "exerciseName": "Stability Ball Pike",
           "note": "Shins on stability ball, pike hips overhead.",
           "weightUnit": "lbs",
-          "restTimerSeconds": 45,
+          "restTimerSeconds": 60,
           "sets": [
             {
               "setType": "WORKING",
               "reps": 10,
               "targetRepsMax": 15
-            },
-            {
-              "setType": "WORKING",
-              "reps": 10,
-              "targetRepsMax": 15
             }
-          ]
+          ],
+          "groupKey": "x2c-2",
+          "groupName": "Second Half",
+          "betweenExerciseRestSeconds": 15
         },
         {
           "exerciseName": "Burpee",
           "note": "Slo-Mo Burpee with controlled push-up and vertical jump.",
           "weightUnit": "lbs",
-          "restTimerSeconds": 45,
+          "restTimerSeconds": 60,
           "sets": [
             {
               "setType": "WORKING",
               "reps": 10,
               "targetRepsMax": 12
-            },
-            {
-              "setType": "WORKING",
-              "reps": 10,
-              "targetRepsMax": 12
             }
-          ]
+          ],
+          "groupKey": "x2c-2",
+          "groupName": "Second Half",
+          "betweenExerciseRestSeconds": 15
         },
         {
           "exerciseName": "Dead Bug",
           "note": "Slow opposite arm/leg extension.",
           "weightUnit": "lbs",
-          "restTimerSeconds": 45,
+          "restTimerSeconds": 60,
           "sets": [
             {
               "setType": "WORKING",
               "reps": 16,
               "targetRepsMax": 20
-            },
-            {
-              "setType": "WORKING",
-              "reps": 16,
-              "targetRepsMax": 20
             }
-          ]
+          ],
+          "groupKey": "x2c-2",
+          "groupName": "Second Half",
+          "betweenExerciseRestSeconds": 15
         },
         {
           "exerciseName": "Bird Dog",
           "note": "Pause 2 seconds at full extension per side.",
           "weightUnit": "lbs",
-          "restTimerSeconds": 45,
+          "restTimerSeconds": 60,
           "sets": [
             {
               "setType": "WORKING",
               "reps": 16,
               "targetRepsMax": 20
-            },
-            {
-              "setType": "WORKING",
-              "reps": 16,
-              "targetRepsMax": 20
             }
-          ]
+          ],
+          "groupKey": "x2c-2",
+          "groupName": "Second Half",
+          "betweenExerciseRestSeconds": 15
         }
       ]
     },
     {
       "refKey": "x2-total-body",
       "name": "X2 Total Body",
-      "description": "Unstable-surface and unilateral full-body strength circuit run for two rounds.",
+      "description": "20-move unstable-surface and unilateral full-body strength circuit split into two water-break halves.",
       "category": "Full Body",
       "trackingMode": "STRENGTH",
       "exercises": [
@@ -279,377 +257,657 @@
           "exerciseName": "Stability Ball Chest Press",
           "note": "Alternating 1-arm press while bridging hips on stability ball.",
           "weightUnit": "lbs",
-          "restTimerSeconds": 45,
+          "restTimerSeconds": 90,
           "sets": [
             {
               "setType": "WORKING",
               "reps": 10,
               "targetRepsMax": 12
-            },
-            {
-              "setType": "WORKING",
-              "reps": 10,
-              "targetRepsMax": 12
             }
-          ]
+          ],
+          "groupKey": "x2tb-1",
+          "groupName": "First Half",
+          "betweenExerciseRestSeconds": 20
         },
         {
           "exerciseName": "Single-Arm Dumbbell Row",
-          "note": "Per arm — tripod stance on stability ball or bench.",
+          "note": "Tripod stance on stability ball or bench.",
           "weightUnit": "lbs",
-          "restTimerSeconds": 45,
+          "restTimerSeconds": 90,
           "sets": [
             {
               "setType": "WORKING",
               "reps": 10,
               "targetRepsMax": 12
-            },
-            {
-              "setType": "WORKING",
-              "reps": 10,
-              "targetRepsMax": 12
             }
-          ]
+          ],
+          "groupKey": "x2tb-1",
+          "groupName": "First Half",
+          "betweenExerciseRestSeconds": 20
         },
         {
           "exerciseName": "Dumbbell Bulgarian Split Squat",
-          "note": "Per leg — rear foot elevated on bench or ball.",
+          "note": "Rear foot elevated on bench or ball.",
           "weightUnit": "lbs",
-          "restTimerSeconds": 45,
+          "restTimerSeconds": 90,
           "sets": [
             {
               "setType": "WORKING",
               "reps": 10,
               "targetRepsMax": 12
-            },
-            {
-              "setType": "WORKING",
-              "reps": 10,
-              "targetRepsMax": 12
             }
-          ]
+          ],
+          "groupKey": "x2tb-1",
+          "groupName": "First Half",
+          "betweenExerciseRestSeconds": 20
         },
         {
           "exerciseName": "Swimmer's Press",
           "note": "4-position alternating press.",
           "weightUnit": "lbs",
-          "restTimerSeconds": 45,
+          "restTimerSeconds": 90,
           "sets": [
             {
               "setType": "WORKING",
               "reps": 10,
               "targetRepsMax": 12
-            },
-            {
-              "setType": "WORKING",
-              "reps": 10,
-              "targetRepsMax": 12
             }
-          ]
+          ],
+          "groupKey": "x2tb-1",
+          "groupName": "First Half",
+          "betweenExerciseRestSeconds": 20
         },
         {
           "exerciseName": "Dumbbell Pullover",
           "note": "Upper back bridged on stability ball or bench.",
           "weightUnit": "lbs",
-          "restTimerSeconds": 45,
+          "restTimerSeconds": 90,
           "sets": [
             {
               "setType": "WORKING",
               "reps": 10,
               "targetRepsMax": 12
-            },
-            {
-              "setType": "WORKING",
-              "reps": 10,
-              "targetRepsMax": 12
             }
-          ]
+          ],
+          "groupKey": "x2tb-1",
+          "groupName": "First Half",
+          "betweenExerciseRestSeconds": 20
         },
         {
           "exerciseName": "Dumbbell Biceps Curl",
-          "note": "Balance on one leg per set.",
+          "note": "Balance on one leg.",
           "weightUnit": "lbs",
-          "restTimerSeconds": 45,
+          "restTimerSeconds": 90,
           "sets": [
             {
               "setType": "WORKING",
               "reps": 10,
               "targetRepsMax": 12
-            },
-            {
-              "setType": "WORKING",
-              "reps": 10,
-              "targetRepsMax": 12
             }
-          ]
+          ],
+          "groupKey": "x2tb-1",
+          "groupName": "First Half",
+          "betweenExerciseRestSeconds": 20
         },
         {
           "exerciseName": "Close-Grip Push-Up",
           "note": "Warrior / close-grip push-ups.",
           "weightUnit": "lbs",
-          "restTimerSeconds": 45,
+          "restTimerSeconds": 90,
           "sets": [
             {
               "setType": "WORKING",
               "reps": 12,
               "targetRepsMax": 16
-            },
-            {
-              "setType": "WORKING",
-              "reps": 12,
-              "targetRepsMax": 16
             }
-          ]
+          ],
+          "groupKey": "x2tb-1",
+          "groupName": "First Half",
+          "betweenExerciseRestSeconds": 20
         },
         {
           "exerciseName": "Single-Leg Dumbbell Romanian Deadlift",
-          "note": "Per leg — keep hips square.",
+          "note": "Keep hips square per leg.",
           "weightUnit": "lbs",
-          "restTimerSeconds": 45,
+          "restTimerSeconds": 90,
           "sets": [
             {
               "setType": "WORKING",
               "reps": 10,
               "targetRepsMax": 12
-            },
-            {
-              "setType": "WORKING",
-              "reps": 10,
-              "targetRepsMax": 12
             }
-          ]
+          ],
+          "groupKey": "x2tb-1",
+          "groupName": "First Half",
+          "betweenExerciseRestSeconds": 20
         },
         {
           "exerciseName": "Renegade Row",
           "note": "Alternating plank rows.",
           "weightUnit": "lbs",
-          "restTimerSeconds": 45,
+          "restTimerSeconds": 90,
           "sets": [
             {
               "setType": "WORKING",
               "reps": 12,
               "targetRepsMax": 16
-            },
-            {
-              "setType": "WORKING",
-              "reps": 12,
-              "targetRepsMax": 16
             }
-          ]
+          ],
+          "groupKey": "x2tb-1",
+          "groupName": "First Half",
+          "betweenExerciseRestSeconds": 20
         },
         {
           "exerciseName": "Hollow Body Rock",
-          "note": "Controlled hollow rocks finisher.",
+          "note": "Controlled hollow rocks.",
           "weightUnit": "lbs",
-          "restTimerSeconds": 45,
+          "restTimerSeconds": 90,
           "sets": [
             {
               "setType": "WORKING",
               "reps": 15,
               "targetRepsMax": 20
-            },
+            }
+          ],
+          "groupKey": "x2tb-1",
+          "groupName": "First Half",
+          "betweenExerciseRestSeconds": 20
+        },
+        {
+          "exerciseName": "Push-Up",
+          "note": "Push-Up / Sidearm Balance.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 90,
+          "sets": [
             {
               "setType": "WORKING",
-              "reps": 15,
-              "targetRepsMax": 20
+              "reps": 12,
+              "targetRepsMax": 18
             }
-          ]
+          ],
+          "groupKey": "x2tb-2",
+          "groupName": "Second Half",
+          "betweenExerciseRestSeconds": 20
+        },
+        {
+          "exerciseName": "Inverted Row",
+          "note": "Single-leg or elevated Inverted Row.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 90,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 14
+            }
+          ],
+          "groupKey": "x2tb-2",
+          "groupName": "Second Half",
+          "betweenExerciseRestSeconds": 20
+        },
+        {
+          "exerciseName": "Dumbbell Walking Lunge",
+          "note": "Controlled stride lunges.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 90,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 14,
+              "targetRepsMax": 18
+            }
+          ],
+          "groupKey": "x2tb-2",
+          "groupName": "Second Half",
+          "betweenExerciseRestSeconds": 20
+        },
+        {
+          "exerciseName": "Arnold Press",
+          "note": "Staggered-stance rotating press.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 90,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 12
+            }
+          ],
+          "groupKey": "x2tb-2",
+          "groupName": "Second Half",
+          "betweenExerciseRestSeconds": 20
+        },
+        {
+          "exerciseName": "Floor Dumbbell Fly",
+          "note": "Single-arm or alternating flys.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 90,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 14
+            }
+          ],
+          "groupKey": "x2tb-2",
+          "groupName": "Second Half",
+          "betweenExerciseRestSeconds": 20
+        },
+        {
+          "exerciseName": "Dumbbell Hammer Curl",
+          "note": "Single-leg balance hammer curls.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 90,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 12
+            }
+          ],
+          "groupKey": "x2tb-2",
+          "groupName": "Second Half",
+          "betweenExerciseRestSeconds": 20
+        },
+        {
+          "exerciseName": "Overhead Dumbbell Tricep Extension",
+          "note": "Balance-stance overhead extension.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 90,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 15
+            }
+          ],
+          "groupKey": "x2tb-2",
+          "groupName": "Second Half",
+          "betweenExerciseRestSeconds": 20
+        },
+        {
+          "exerciseName": "Weighted Sumo Squat",
+          "note": "Wide-stance loaded sumo squat.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 90,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 16
+            }
+          ],
+          "groupKey": "x2tb-2",
+          "groupName": "Second Half",
+          "betweenExerciseRestSeconds": 20
+        },
+        {
+          "exerciseName": "Dumbbell Bent-Over Row",
+          "note": "Double-dumbbell hinge row.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 90,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 14
+            }
+          ],
+          "groupKey": "x2tb-2",
+          "groupName": "Second Half",
+          "betweenExerciseRestSeconds": 20
+        },
+        {
+          "exerciseName": "Stability Ball Pike",
+          "note": "Stability ball pike finisher.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 90,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 16
+            }
+          ],
+          "groupKey": "x2tb-2",
+          "groupName": "Second Half",
+          "betweenExerciseRestSeconds": 20
         }
       ]
     },
     {
       "refKey": "x2-balance-power",
       "name": "X2 Balance + Power",
-      "description": "Unilateral balance strength paired with explosive plyometric power.",
+      "description": "20-move unilateral balance strength and explosive plyometric power circuit split into two halves.",
       "category": "Full Body",
       "trackingMode": "STRENGTH",
       "exercises": [
         {
           "exerciseName": "Dumbbell Split Squat",
-          "note": "Per leg — control bottom pause.",
+          "note": "Control bottom pause per leg.",
           "weightUnit": "lbs",
-          "restTimerSeconds": 45,
+          "restTimerSeconds": 90,
           "sets": [
             {
               "setType": "WORKING",
               "reps": 10,
               "targetRepsMax": 12
-            },
-            {
-              "setType": "WORKING",
-              "reps": 10,
-              "targetRepsMax": 12
             }
-          ]
+          ],
+          "groupKey": "x2bp-1",
+          "groupName": "First Half",
+          "betweenExerciseRestSeconds": 20
         },
         {
           "exerciseName": "Plyometric Push-up",
           "note": "Sphinx-to-Plyo / Explosive Push-Up.",
           "weightUnit": "lbs",
-          "restTimerSeconds": 45,
+          "restTimerSeconds": 90,
           "sets": [
             {
               "setType": "WORKING",
               "reps": 10,
               "targetRepsMax": 14
-            },
-            {
-              "setType": "WORKING",
-              "reps": 10,
-              "targetRepsMax": 14
             }
-          ]
+          ],
+          "groupKey": "x2bp-1",
+          "groupName": "First Half",
+          "betweenExerciseRestSeconds": 20
         },
         {
           "exerciseName": "Skater Jump",
           "note": "Stick single-leg landing for 1 second.",
           "weightUnit": "lbs",
-          "restTimerSeconds": 45,
+          "restTimerSeconds": 90,
           "sets": [
             {
               "setType": "WORKING",
               "reps": 16,
               "targetRepsMax": 20
-            },
-            {
-              "setType": "WORKING",
-              "reps": 16,
-              "targetRepsMax": 20
             }
-          ]
+          ],
+          "groupKey": "x2bp-1",
+          "groupName": "First Half",
+          "betweenExerciseRestSeconds": 20
         },
         {
           "exerciseName": "Dumbbell Shoulder Press",
-          "note": "Perform standing on one leg (alternate legs per set).",
+          "note": "Standing on one leg.",
           "weightUnit": "lbs",
-          "restTimerSeconds": 45,
+          "restTimerSeconds": 90,
           "sets": [
             {
               "setType": "WORKING",
               "reps": 10,
               "targetRepsMax": 12
-            },
-            {
-              "setType": "WORKING",
-              "reps": 10,
-              "targetRepsMax": 12
             }
-          ]
+          ],
+          "groupKey": "x2bp-1",
+          "groupName": "First Half",
+          "betweenExerciseRestSeconds": 20
         },
         {
           "exerciseName": "Box Jump",
           "note": "Soft, quiet landing with knees tracking toes.",
           "weightUnit": "lbs",
-          "restTimerSeconds": 45,
+          "restTimerSeconds": 90,
           "sets": [
             {
               "setType": "WORKING",
               "reps": 10,
               "targetRepsMax": 12
-            },
-            {
-              "setType": "WORKING",
-              "reps": 10,
-              "targetRepsMax": 12
             }
-          ]
+          ],
+          "groupKey": "x2bp-1",
+          "groupName": "First Half",
+          "betweenExerciseRestSeconds": 20
         },
         {
           "exerciseName": "Dumbbell Thruster",
           "note": "Squat cleanly and drive overhead.",
           "weightUnit": "lbs",
-          "restTimerSeconds": 45,
+          "restTimerSeconds": 90,
           "sets": [
             {
               "setType": "WORKING",
               "reps": 10,
               "targetRepsMax": 12
-            },
-            {
-              "setType": "WORKING",
-              "reps": 10,
-              "targetRepsMax": 12
             }
-          ]
+          ],
+          "groupKey": "x2bp-1",
+          "groupName": "First Half",
+          "betweenExerciseRestSeconds": 20
         },
         {
           "exerciseName": "Single-Leg Glute Bridge",
-          "note": "Per leg — drive through heel.",
+          "note": "Drive through heel per leg.",
           "weightUnit": "lbs",
-          "restTimerSeconds": 45,
+          "restTimerSeconds": 90,
           "sets": [
             {
               "setType": "WORKING",
               "reps": 12,
               "targetRepsMax": 15
-            },
-            {
-              "setType": "WORKING",
-              "reps": 12,
-              "targetRepsMax": 15
             }
-          ]
+          ],
+          "groupKey": "x2bp-1",
+          "groupName": "First Half",
+          "betweenExerciseRestSeconds": 20
         },
         {
           "exerciseName": "Jump Squat",
           "note": "Explosive vertical jump with controlled landing.",
           "weightUnit": "lbs",
-          "restTimerSeconds": 45,
+          "restTimerSeconds": 90,
           "sets": [
             {
               "setType": "WORKING",
               "reps": 12,
               "targetRepsMax": 15
-            },
-            {
-              "setType": "WORKING",
-              "reps": 12,
-              "targetRepsMax": 15
             }
-          ]
+          ],
+          "groupKey": "x2bp-1",
+          "groupName": "First Half",
+          "betweenExerciseRestSeconds": 20
         },
         {
           "exerciseName": "Dumbbell Hammer Curl",
           "note": "Single-leg balance hammer curls.",
           "weightUnit": "lbs",
-          "restTimerSeconds": 45,
+          "restTimerSeconds": 90,
           "sets": [
             {
               "setType": "WORKING",
               "reps": 10,
               "targetRepsMax": 12
-            },
-            {
-              "setType": "WORKING",
-              "reps": 10,
-              "targetRepsMax": 12
             }
-          ]
+          ],
+          "groupKey": "x2bp-1",
+          "groupName": "First Half",
+          "betweenExerciseRestSeconds": 20
         },
         {
           "exerciseName": "Sphinx-to-Plank",
-          "note": "Core stabilization finisher.",
+          "note": "Core stabilization transition.",
           "weightUnit": "lbs",
-          "restTimerSeconds": 45,
+          "restTimerSeconds": 90,
           "sets": [
             {
               "setType": "WORKING",
               "reps": 12,
               "targetRepsMax": 16
-            },
+            }
+          ],
+          "groupKey": "x2bp-1",
+          "groupName": "First Half",
+          "betweenExerciseRestSeconds": 20
+        },
+        {
+          "exerciseName": "Dumbbell Step-Up",
+          "note": "Explosive knee drive at top.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 90,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 14
+            }
+          ],
+          "groupKey": "x2bp-2",
+          "groupName": "Second Half",
+          "betweenExerciseRestSeconds": 20
+        },
+        {
+          "exerciseName": "One-Arm Medicine Ball Push-Up",
+          "note": "Explosive alternating med ball push-up.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 90,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 14
+            }
+          ],
+          "groupKey": "x2bp-2",
+          "groupName": "Second Half",
+          "betweenExerciseRestSeconds": 20
+        },
+        {
+          "exerciseName": "Jump Lunge",
+          "note": "Split Squat Jumps.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 90,
+          "sets": [
             {
               "setType": "WORKING",
               "reps": 12,
               "targetRepsMax": 16
             }
-          ]
+          ],
+          "groupKey": "x2bp-2",
+          "groupName": "Second Half",
+          "betweenExerciseRestSeconds": 20
+        },
+        {
+          "exerciseName": "Dumbbell Push Press",
+          "note": "Power dip and drive overhead.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 90,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 12
+            }
+          ],
+          "groupKey": "x2bp-2",
+          "groupName": "Second Half",
+          "betweenExerciseRestSeconds": 20
+        },
+        {
+          "exerciseName": "Broad Jump",
+          "note": "Stick athletic landing.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 90,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            }
+          ],
+          "groupKey": "x2bp-2",
+          "groupName": "Second Half",
+          "betweenExerciseRestSeconds": 20
+        },
+        {
+          "exerciseName": "Medicine Ball Overhead Throw",
+          "note": "Explosive overhead throw/slam.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 90,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 12
+            }
+          ],
+          "groupKey": "x2bp-2",
+          "groupName": "Second Half",
+          "betweenExerciseRestSeconds": 20
+        },
+        {
+          "exerciseName": "Single-Leg Dumbbell Romanian Deadlift",
+          "note": "Balance hinge per side.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 90,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 12
+            }
+          ],
+          "groupKey": "x2bp-2",
+          "groupName": "Second Half",
+          "betweenExerciseRestSeconds": 20
+        },
+        {
+          "exerciseName": "Tuck Jump",
+          "note": "Explosive vertical tuck jumps.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 90,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 12
+            }
+          ],
+          "groupKey": "x2bp-2",
+          "groupName": "Second Half",
+          "betweenExerciseRestSeconds": 20
+        },
+        {
+          "exerciseName": "Renegade Row",
+          "note": "Anti-rotation plank row.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 90,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 16
+            }
+          ],
+          "groupKey": "x2bp-2",
+          "groupName": "Second Half",
+          "betweenExerciseRestSeconds": 20
+        },
+        {
+          "exerciseName": "Burpee",
+          "note": "Explosive burpee finisher.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 90,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 12
+            }
+          ],
+          "groupKey": "x2bp-2",
+          "groupName": "Second Half",
+          "betweenExerciseRestSeconds": 20
         }
       ]
     },
     {
       "refKey": "x2-chest-back-balance",
       "name": "X2 Chest + Back + Balance",
-      "description": "Phase 2 upper push/pull strength incorporating balance and instability challenges.",
+      "description": "22-move Phase 2 upper push/pull strength circuit integrating balance and instability across two halves.",
       "category": "Upper Body",
       "trackingMode": "STRENGTH",
       "exercises": [
@@ -657,217 +915,353 @@
           "exerciseName": "Wide-Grip Pull-Up",
           "note": "Strict overhand pull-ups.",
           "weightUnit": "lbs",
-          "restTimerSeconds": 45,
+          "restTimerSeconds": 90,
           "sets": [
             {
               "setType": "WORKING",
               "reps": 8,
               "targetRepsMax": 12
-            },
-            {
-              "setType": "WORKING",
-              "reps": 8,
-              "targetRepsMax": 12
             }
-          ]
+          ],
+          "groupKey": "x2cbb-1",
+          "groupName": "First Half",
+          "betweenExerciseRestSeconds": 20
         },
         {
           "exerciseName": "Plyometric Push-up",
           "note": "Explosive chest push-ups.",
           "weightUnit": "lbs",
-          "restTimerSeconds": 45,
+          "restTimerSeconds": 90,
           "sets": [
             {
               "setType": "WORKING",
               "reps": 10,
               "targetRepsMax": 14
-            },
-            {
-              "setType": "WORKING",
-              "reps": 10,
-              "targetRepsMax": 14
             }
-          ]
+          ],
+          "groupKey": "x2cbb-1",
+          "groupName": "First Half",
+          "betweenExerciseRestSeconds": 20
         },
         {
           "exerciseName": "Chin-Up",
           "note": "Underhand chin-ups.",
           "weightUnit": "lbs",
-          "restTimerSeconds": 45,
+          "restTimerSeconds": 90,
           "sets": [
             {
               "setType": "WORKING",
               "reps": 8,
               "targetRepsMax": 12
-            },
-            {
-              "setType": "WORKING",
-              "reps": 8,
-              "targetRepsMax": 12
             }
-          ]
+          ],
+          "groupKey": "x2cbb-1",
+          "groupName": "First Half",
+          "betweenExerciseRestSeconds": 20
         },
         {
           "exerciseName": "Incline Dumbbell Press",
           "note": "Alternating lever press on bench or stability ball.",
           "weightUnit": "lbs",
-          "restTimerSeconds": 45,
+          "restTimerSeconds": 90,
           "sets": [
             {
               "setType": "WORKING",
               "reps": 10,
               "targetRepsMax": 12
-            },
-            {
-              "setType": "WORKING",
-              "reps": 10,
-              "targetRepsMax": 12
             }
-          ]
+          ],
+          "groupKey": "x2cbb-1",
+          "groupName": "First Half",
+          "betweenExerciseRestSeconds": 20
         },
         {
           "exerciseName": "Inverted Row",
           "note": "Bodyweight row — elevate feet for harder angle.",
           "weightUnit": "lbs",
-          "restTimerSeconds": 45,
+          "restTimerSeconds": 90,
           "sets": [
             {
               "setType": "WORKING",
               "reps": 10,
               "targetRepsMax": 15
-            },
-            {
-              "setType": "WORKING",
-              "reps": 10,
-              "targetRepsMax": 15
             }
-          ]
+          ],
+          "groupKey": "x2cbb-1",
+          "groupName": "First Half",
+          "betweenExerciseRestSeconds": 20
         },
         {
           "exerciseName": "One-Arm Medicine Ball Push-Up",
           "note": "Offset med-ball push-ups.",
           "weightUnit": "lbs",
-          "restTimerSeconds": 45,
+          "restTimerSeconds": 90,
           "sets": [
             {
               "setType": "WORKING",
               "reps": 12,
               "targetRepsMax": 16
-            },
-            {
-              "setType": "WORKING",
-              "reps": 12,
-              "targetRepsMax": 16
             }
-          ]
+          ],
+          "groupKey": "x2cbb-1",
+          "groupName": "First Half",
+          "betweenExerciseRestSeconds": 20
         },
         {
           "exerciseName": "Renegade Row",
           "note": "Combine push-up + row per rep if desired.",
           "weightUnit": "lbs",
-          "restTimerSeconds": 45,
+          "restTimerSeconds": 90,
           "sets": [
             {
               "setType": "WORKING",
               "reps": 12,
               "targetRepsMax": 16
-            },
-            {
-              "setType": "WORKING",
-              "reps": 12,
-              "targetRepsMax": 16
             }
-          ]
+          ],
+          "groupKey": "x2cbb-1",
+          "groupName": "First Half",
+          "betweenExerciseRestSeconds": 20
         },
         {
           "exerciseName": "Stability Ball Chest Press",
           "note": "Hold bridge position throughout set.",
           "weightUnit": "lbs",
-          "restTimerSeconds": 45,
+          "restTimerSeconds": 90,
           "sets": [
             {
               "setType": "WORKING",
               "reps": 10,
               "targetRepsMax": 12
-            },
-            {
-              "setType": "WORKING",
-              "reps": 10,
-              "targetRepsMax": 12
             }
-          ]
+          ],
+          "groupKey": "x2cbb-1",
+          "groupName": "First Half",
+          "betweenExerciseRestSeconds": 20
         },
         {
           "exerciseName": "Close-Grip Pull-Up",
           "note": "Chattarocker / close-grip pull-up.",
           "weightUnit": "lbs",
-          "restTimerSeconds": 45,
+          "restTimerSeconds": 90,
           "sets": [
             {
               "setType": "WORKING",
               "reps": 8,
               "targetRepsMax": 12
-            },
-            {
-              "setType": "WORKING",
-              "reps": 8,
-              "targetRepsMax": 12
             }
-          ]
+          ],
+          "groupKey": "x2cbb-1",
+          "groupName": "First Half",
+          "betweenExerciseRestSeconds": 20
         },
         {
           "exerciseName": "Dumbbell Pullover",
           "note": "Stretch lats overhead with soft elbows.",
           "weightUnit": "lbs",
-          "restTimerSeconds": 45,
+          "restTimerSeconds": 90,
           "sets": [
             {
               "setType": "WORKING",
               "reps": 10,
               "targetRepsMax": 12
-            },
-            {
-              "setType": "WORKING",
-              "reps": 10,
-              "targetRepsMax": 12
             }
-          ]
+          ],
+          "groupKey": "x2cbb-1",
+          "groupName": "First Half",
+          "betweenExerciseRestSeconds": 20
         },
         {
           "exerciseName": "Side-to-Side Push-Up",
           "note": "Lateral push-ups.",
           "weightUnit": "lbs",
-          "restTimerSeconds": 45,
+          "restTimerSeconds": 90,
           "sets": [
             {
               "setType": "WORKING",
               "reps": 12,
               "targetRepsMax": 16
-            },
-            {
-              "setType": "WORKING",
-              "reps": 12,
-              "targetRepsMax": 16
             }
-          ]
+          ],
+          "groupKey": "x2cbb-1",
+          "groupName": "First Half",
+          "betweenExerciseRestSeconds": 20
         },
         {
           "exerciseName": "Bent-Over Dumbbell Rear Delt Fly",
           "note": "Swimmer rear delt flys.",
           "weightUnit": "lbs",
-          "restTimerSeconds": 45,
+          "restTimerSeconds": 90,
           "sets": [
             {
               "setType": "WORKING",
               "reps": 12,
               "targetRepsMax": 15
-            },
+            }
+          ],
+          "groupKey": "x2cbb-2",
+          "groupName": "Second Half",
+          "betweenExerciseRestSeconds": 20
+        },
+        {
+          "exerciseName": "Stability Ball Push-Up",
+          "note": "Unstable surface push-ups.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 90,
+          "sets": [
             {
               "setType": "WORKING",
               "reps": 12,
-              "targetRepsMax": 15
+              "targetRepsMax": 16
             }
-          ]
+          ],
+          "groupKey": "x2cbb-2",
+          "groupName": "Second Half",
+          "betweenExerciseRestSeconds": 20
+        },
+        {
+          "exerciseName": "Single-Arm Dumbbell Row",
+          "note": "Single-leg balance or tripod row.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 90,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 14
+            }
+          ],
+          "groupKey": "x2cbb-2",
+          "groupName": "Second Half",
+          "betweenExerciseRestSeconds": 20
+        },
+        {
+          "exerciseName": "Dumbbell Squeeze Press",
+          "note": "Crush-grip chest press.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 90,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 14
+            }
+          ],
+          "groupKey": "x2cbb-2",
+          "groupName": "Second Half",
+          "betweenExerciseRestSeconds": 20
+        },
+        {
+          "exerciseName": "Switch-Grip Pull-Up",
+          "note": "Alternating grip pull-ups.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 90,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            }
+          ],
+          "groupKey": "x2cbb-2",
+          "groupName": "Second Half",
+          "betweenExerciseRestSeconds": 20
+        },
+        {
+          "exerciseName": "Decline Push-Up",
+          "note": "Feet elevated on ball or bench.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 90,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 18
+            }
+          ],
+          "groupKey": "x2cbb-2",
+          "groupName": "Second Half",
+          "betweenExerciseRestSeconds": 20
+        },
+        {
+          "exerciseName": "Dumbbell Bent-Over Row",
+          "note": "Heavy hinge row.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 90,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 14
+            }
+          ],
+          "groupKey": "x2cbb-2",
+          "groupName": "Second Half",
+          "betweenExerciseRestSeconds": 20
+        },
+        {
+          "exerciseName": "Floor Dumbbell Fly",
+          "note": "Alternating tempo flys.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 90,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 14
+            }
+          ],
+          "groupKey": "x2cbb-2",
+          "groupName": "Second Half",
+          "betweenExerciseRestSeconds": 20
+        },
+        {
+          "exerciseName": "Vaulter Pull-Up",
+          "note": "Staggered grip pull-ups.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 90,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            }
+          ],
+          "groupKey": "x2cbb-2",
+          "groupName": "Second Half",
+          "betweenExerciseRestSeconds": 20
+        },
+        {
+          "exerciseName": "Diamond Push-Up",
+          "note": "Inner-chest & tricep push-ups.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 90,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 16
+            }
+          ],
+          "groupKey": "x2cbb-2",
+          "groupName": "Second Half",
+          "betweenExerciseRestSeconds": 20
+        },
+        {
+          "exerciseName": "Plank-to-Chaturanga Run",
+          "note": "Core & shoulder finisher.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 90,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 20,
+              "targetRepsMax": 24
+            }
+          ],
+          "groupKey": "x2cbb-2",
+          "groupName": "Second Half",
+          "betweenExerciseRestSeconds": 20
         }
       ]
     },
@@ -882,7 +1276,7 @@
           "exerciseName": "Arnold Press",
           "note": "Stand staggered or on one leg for core engagement.",
           "weightUnit": "lbs",
-          "restTimerSeconds": 45,
+          "restTimerSeconds": 60,
           "sets": [
             {
               "setType": "WORKING",
@@ -903,7 +1297,7 @@
           "exerciseName": "Incline Dumbbell Curl",
           "note": "Full stretch at bottom.",
           "weightUnit": "lbs",
-          "restTimerSeconds": 45,
+          "restTimerSeconds": 60,
           "sets": [
             {
               "setType": "WORKING",
@@ -945,7 +1339,7 @@
           "exerciseName": "Seated Two-Angle Shoulder Fly",
           "note": "Lateral + rear angle alternation.",
           "weightUnit": "lbs",
-          "restTimerSeconds": 45,
+          "restTimerSeconds": 60,
           "sets": [
             {
               "setType": "WORKING",
@@ -966,7 +1360,7 @@
           "exerciseName": "Dumbbell Hammer Curl",
           "note": "Neutral-grip strict curls.",
           "weightUnit": "lbs",
-          "restTimerSeconds": 45,
+          "restTimerSeconds": 60,
           "sets": [
             {
               "setType": "WORKING",
@@ -1008,7 +1402,7 @@
           "exerciseName": "Scarecrow",
           "note": "External rotator cuff control.",
           "weightUnit": "lbs",
-          "restTimerSeconds": 45,
+          "restTimerSeconds": 60,
           "sets": [
             {
               "setType": "WORKING",
@@ -1029,7 +1423,7 @@
           "exerciseName": "Cross-Body Hammer Curl",
           "note": "Alternating across torso.",
           "weightUnit": "lbs",
-          "restTimerSeconds": 45,
+          "restTimerSeconds": 60,
           "sets": [
             {
               "setType": "WORKING",
@@ -1071,7 +1465,7 @@
           "exerciseName": "Swimmer's Press",
           "note": "Finisher tri-set.",
           "weightUnit": "lbs",
-          "restTimerSeconds": 45,
+          "restTimerSeconds": 60,
           "sets": [
             {
               "setType": "WORKING",
@@ -1092,7 +1486,7 @@
           "exerciseName": "Static Arm Curl",
           "note": "Iso hold + alternating curls.",
           "weightUnit": "lbs",
-          "restTimerSeconds": 45,
+          "restTimerSeconds": 60,
           "sets": [
             {
               "setType": "WORKING",
@@ -1135,7 +1529,7 @@
     {
       "refKey": "x2-base-back",
       "name": "X2 Base + Back",
-      "description": "Phase 2 lower-body power and pull-up endurance alternating leg drives and vertical pulls.",
+      "description": "20-move Phase 2 lower-body power and pull-up endurance circuit split into two water-break halves.",
       "category": "Lower Body",
       "trackingMode": "STRENGTH",
       "exercises": [
@@ -1143,217 +1537,321 @@
           "exerciseName": "Dumbbell Bulgarian Split Squat",
           "note": "No-Plyo Split Squat — control eccentric.",
           "weightUnit": "lbs",
-          "restTimerSeconds": 45,
+          "restTimerSeconds": 90,
           "sets": [
             {
               "setType": "WORKING",
               "reps": 10,
               "targetRepsMax": 12
-            },
-            {
-              "setType": "WORKING",
-              "reps": 10,
-              "targetRepsMax": 12
             }
-          ]
+          ],
+          "groupKey": "x2bb-1",
+          "groupName": "First Half",
+          "betweenExerciseRestSeconds": 20
         },
         {
           "exerciseName": "Pull-Up",
           "note": "Strict pull-ups.",
           "weightUnit": "lbs",
-          "restTimerSeconds": 45,
+          "restTimerSeconds": 90,
           "sets": [
             {
               "setType": "WORKING",
               "reps": 8,
               "targetRepsMax": 12
-            },
-            {
-              "setType": "WORKING",
-              "reps": 8,
-              "targetRepsMax": 12
             }
-          ]
+          ],
+          "groupKey": "x2bb-1",
+          "groupName": "First Half",
+          "betweenExerciseRestSeconds": 20
         },
         {
           "exerciseName": "Dumbbell Step-Up",
-          "note": "Drive Explosively through lead heel.",
+          "note": "Drive explosively through lead heel.",
           "weightUnit": "lbs",
-          "restTimerSeconds": 45,
+          "restTimerSeconds": 90,
           "sets": [
             {
               "setType": "WORKING",
               "reps": 12,
               "targetRepsMax": 14
-            },
-            {
-              "setType": "WORKING",
-              "reps": 12,
-              "targetRepsMax": 14
             }
-          ]
+          ],
+          "groupKey": "x2bb-1",
+          "groupName": "First Half",
+          "betweenExerciseRestSeconds": 20
         },
         {
           "exerciseName": "Wide-Grip Pull-Up",
           "note": "Wide Front Pull-Ups.",
           "weightUnit": "lbs",
-          "restTimerSeconds": 45,
+          "restTimerSeconds": 90,
           "sets": [
             {
               "setType": "WORKING",
               "reps": 8,
               "targetRepsMax": 12
-            },
-            {
-              "setType": "WORKING",
-              "reps": 8,
-              "targetRepsMax": 12
             }
-          ]
+          ],
+          "groupKey": "x2bb-1",
+          "groupName": "First Half",
+          "betweenExerciseRestSeconds": 20
         },
         {
           "exerciseName": "Jump Squat",
           "note": "Plyo Frog Squat — touch floor, jump tall.",
           "weightUnit": "lbs",
-          "restTimerSeconds": 45,
+          "restTimerSeconds": 90,
           "sets": [
             {
               "setType": "WORKING",
               "reps": 12,
               "targetRepsMax": 15
-            },
-            {
-              "setType": "WORKING",
-              "reps": 12,
-              "targetRepsMax": 15
             }
-          ]
+          ],
+          "groupKey": "x2bb-1",
+          "groupName": "First Half",
+          "betweenExerciseRestSeconds": 20
         },
         {
           "exerciseName": "Switch-Grip Pull-Up",
           "note": "Alternating mixed grip.",
           "weightUnit": "lbs",
-          "restTimerSeconds": 45,
+          "restTimerSeconds": 90,
           "sets": [
             {
               "setType": "WORKING",
               "reps": 8,
               "targetRepsMax": 12
-            },
-            {
-              "setType": "WORKING",
-              "reps": 8,
-              "targetRepsMax": 12
             }
-          ]
+          ],
+          "groupKey": "x2bb-1",
+          "groupName": "First Half",
+          "betweenExerciseRestSeconds": 20
         },
         {
           "exerciseName": "Single-Leg Dumbbell Romanian Deadlift",
           "note": "Per leg — hinge smoothly.",
           "weightUnit": "lbs",
-          "restTimerSeconds": 45,
+          "restTimerSeconds": 90,
           "sets": [
             {
               "setType": "WORKING",
               "reps": 10,
               "targetRepsMax": 12
-            },
-            {
-              "setType": "WORKING",
-              "reps": 10,
-              "targetRepsMax": 12
             }
-          ]
+          ],
+          "groupKey": "x2bb-1",
+          "groupName": "First Half",
+          "betweenExerciseRestSeconds": 20
         },
         {
           "exerciseName": "Corn Cob Pull-Up",
           "note": "Lateral shift at top.",
           "weightUnit": "lbs",
-          "restTimerSeconds": 45,
+          "restTimerSeconds": 90,
           "sets": [
             {
               "setType": "WORKING",
               "reps": 6,
               "targetRepsMax": 10
-            },
-            {
-              "setType": "WORKING",
-              "reps": 6,
-              "targetRepsMax": 10
             }
-          ]
+          ],
+          "groupKey": "x2bb-1",
+          "groupName": "First Half",
+          "betweenExerciseRestSeconds": 20
         },
         {
           "exerciseName": "Skater Jump",
           "note": "Power lateral skate jumps.",
           "weightUnit": "lbs",
-          "restTimerSeconds": 45,
+          "restTimerSeconds": 90,
           "sets": [
             {
               "setType": "WORKING",
               "reps": 16,
               "targetRepsMax": 20
-            },
-            {
-              "setType": "WORKING",
-              "reps": 16,
-              "targetRepsMax": 20
             }
-          ]
+          ],
+          "groupKey": "x2bb-1",
+          "groupName": "First Half",
+          "betweenExerciseRestSeconds": 20
         },
         {
           "exerciseName": "Vaulter Pull-Up",
           "note": "Staggered grip.",
           "weightUnit": "lbs",
-          "restTimerSeconds": 45,
+          "restTimerSeconds": 90,
           "sets": [
             {
               "setType": "WORKING",
               "reps": 8,
               "targetRepsMax": 10
-            },
-            {
-              "setType": "WORKING",
-              "reps": 8,
-              "targetRepsMax": 10
             }
-          ]
+          ],
+          "groupKey": "x2bb-1",
+          "groupName": "First Half",
+          "betweenExerciseRestSeconds": 20
         },
         {
           "exerciseName": "Bodyweight Lateral Lunge",
           "note": "Plyo lateral lunge push-off.",
           "weightUnit": "lbs",
-          "restTimerSeconds": 45,
+          "restTimerSeconds": 90,
           "sets": [
             {
               "setType": "WORKING",
               "reps": 16,
               "targetRepsMax": 20
-            },
-            {
-              "setType": "WORKING",
-              "reps": 16,
-              "targetRepsMax": 20
             }
-          ]
+          ],
+          "groupKey": "x2bb-2",
+          "groupName": "Second Half",
+          "betweenExerciseRestSeconds": 20
         },
         {
           "exerciseName": "Chin-Up",
-          "note": "Chin-Up burnout.",
+          "note": "Reverse-grip chin-ups.",
           "weightUnit": "lbs",
-          "restTimerSeconds": 45,
+          "restTimerSeconds": 90,
           "sets": [
             {
               "setType": "WORKING",
               "reps": 8,
               "targetRepsMax": 12
-            },
+            }
+          ],
+          "groupKey": "x2bb-2",
+          "groupName": "Second Half",
+          "betweenExerciseRestSeconds": 20
+        },
+        {
+          "exerciseName": "Jump Lunge",
+          "note": "Explosive alternating split jumps.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 90,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 16
+            }
+          ],
+          "groupKey": "x2bb-2",
+          "groupName": "Second Half",
+          "betweenExerciseRestSeconds": 20
+        },
+        {
+          "exerciseName": "Close-Grip Pull-Up",
+          "note": "Narrow overhand pull-ups.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 90,
+          "sets": [
             {
               "setType": "WORKING",
               "reps": 8,
               "targetRepsMax": 12
             }
-          ]
+          ],
+          "groupKey": "x2bb-2",
+          "groupName": "Second Half",
+          "betweenExerciseRestSeconds": 20
+        },
+        {
+          "exerciseName": "Weighted Sumo Squat",
+          "note": "Wide-stance loaded squat.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 90,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 16
+            }
+          ],
+          "groupKey": "x2bb-2",
+          "groupName": "Second Half",
+          "betweenExerciseRestSeconds": 20
+        },
+        {
+          "exerciseName": "Inverted Row",
+          "note": "Bodyweight horizontal pull.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 90,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 16
+            }
+          ],
+          "groupKey": "x2bb-2",
+          "groupName": "Second Half",
+          "betweenExerciseRestSeconds": 20
+        },
+        {
+          "exerciseName": "Single-Leg Dumbbell Calf Raise",
+          "note": "Controlled heel raise per leg.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 90,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 15,
+              "targetRepsMax": 20
+            }
+          ],
+          "groupKey": "x2bb-2",
+          "groupName": "Second Half",
+          "betweenExerciseRestSeconds": 20
+        },
+        {
+          "exerciseName": "Wide-Grip Pull-Up",
+          "note": "Wide Front Pull-Ups — Round 2.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 90,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            }
+          ],
+          "groupKey": "x2bb-2",
+          "groupName": "Second Half",
+          "betweenExerciseRestSeconds": 20
+        },
+        {
+          "exerciseName": "Bodyweight Squat",
+          "note": "Speed squat burnout.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 90,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 20,
+              "targetRepsMax": 25
+            }
+          ],
+          "groupKey": "x2bb-2",
+          "groupName": "Second Half",
+          "betweenExerciseRestSeconds": 20
+        },
+        {
+          "exerciseName": "Pull-Up",
+          "note": "Final max-rep pull-ups.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 90,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 15
+            }
+          ],
+          "groupKey": "x2bb-2",
+          "groupName": "Second Half",
+          "betweenExerciseRestSeconds": 20
         }
       ]
     },
@@ -1368,7 +1866,7 @@
           "exerciseName": "Renegade Row",
           "note": "Heavy loaded plank row — 4 rounds.",
           "weightUnit": "lbs",
-          "restTimerSeconds": 45,
+          "restTimerSeconds": 90,
           "sets": [
             {
               "setType": "WORKING",
@@ -1393,13 +1891,13 @@
           ],
           "groupKey": "pap-u1",
           "groupName": "P.A.P. Upper Complex 1",
-          "betweenExerciseRestSeconds": 10
+          "betweenExerciseRestSeconds": 15
         },
         {
           "exerciseName": "Plyometric Push-up",
           "note": "Explosive chest power immediately after rows.",
           "weightUnit": "lbs",
-          "restTimerSeconds": 45,
+          "restTimerSeconds": 90,
           "sets": [
             {
               "setType": "WORKING",
@@ -1424,13 +1922,13 @@
           ],
           "groupKey": "pap-u1",
           "groupName": "P.A.P. Upper Complex 1",
-          "betweenExerciseRestSeconds": 10
+          "betweenExerciseRestSeconds": 15
         },
         {
           "exerciseName": "Dumbbell Bent-Over Row",
           "note": "Heavy double-arm row.",
           "weightUnit": "lbs",
-          "restTimerSeconds": 45,
+          "restTimerSeconds": 90,
           "sets": [
             {
               "setType": "WORKING",
@@ -1455,7 +1953,7 @@
           ],
           "groupKey": "pap-u1",
           "groupName": "P.A.P. Upper Complex 1",
-          "betweenExerciseRestSeconds": 10
+          "betweenExerciseRestSeconds": 15
         },
         {
           "exerciseName": "Medicine Ball Overhead Throw",
@@ -1486,13 +1984,13 @@
           ],
           "groupKey": "pap-u1",
           "groupName": "P.A.P. Upper Complex 1",
-          "betweenExerciseRestSeconds": 10
+          "betweenExerciseRestSeconds": 15
         },
         {
           "exerciseName": "Weighted Pull-Up",
           "note": "Heavy pull-up (or strict bodyweight pull-up).",
           "weightUnit": "lbs",
-          "restTimerSeconds": 45,
+          "restTimerSeconds": 90,
           "sets": [
             {
               "setType": "WORKING",
@@ -1517,13 +2015,13 @@
           ],
           "groupKey": "pap-u2",
           "groupName": "P.A.P. Upper Complex 2",
-          "betweenExerciseRestSeconds": 10
+          "betweenExerciseRestSeconds": 15
         },
         {
           "exerciseName": "Decline Push-Up",
           "note": "Explosive press off bench/ball.",
           "weightUnit": "lbs",
-          "restTimerSeconds": 45,
+          "restTimerSeconds": 90,
           "sets": [
             {
               "setType": "WORKING",
@@ -1548,13 +2046,13 @@
           ],
           "groupKey": "pap-u2",
           "groupName": "P.A.P. Upper Complex 2",
-          "betweenExerciseRestSeconds": 10
+          "betweenExerciseRestSeconds": 15
         },
         {
           "exerciseName": "Dumbbell Shoulder Press",
           "note": "Heavy standing overhead press.",
           "weightUnit": "lbs",
-          "restTimerSeconds": 45,
+          "restTimerSeconds": 90,
           "sets": [
             {
               "setType": "WORKING",
@@ -1579,7 +2077,7 @@
           ],
           "groupKey": "pap-u2",
           "groupName": "P.A.P. Upper Complex 2",
-          "betweenExerciseRestSeconds": 10
+          "betweenExerciseRestSeconds": 15
         },
         {
           "exerciseName": "Burpee",
@@ -1610,7 +2108,7 @@
           ],
           "groupKey": "pap-u2",
           "groupName": "P.A.P. Upper Complex 2",
-          "betweenExerciseRestSeconds": 10
+          "betweenExerciseRestSeconds": 15
         }
       ]
     },
@@ -1625,7 +2123,7 @@
           "exerciseName": "Dumbbell Step-Up",
           "note": "Heavy Step-Up per leg.",
           "weightUnit": "lbs",
-          "restTimerSeconds": 45,
+          "restTimerSeconds": 90,
           "sets": [
             {
               "setType": "WORKING",
@@ -1650,13 +2148,13 @@
           ],
           "groupKey": "pap-l1",
           "groupName": "P.A.P. Lower Complex 1",
-          "betweenExerciseRestSeconds": 10
+          "betweenExerciseRestSeconds": 15
         },
         {
           "exerciseName": "Jump Lunge",
           "note": "Explosive Split Squat Jumps.",
           "weightUnit": "lbs",
-          "restTimerSeconds": 45,
+          "restTimerSeconds": 90,
           "sets": [
             {
               "setType": "WORKING",
@@ -1681,13 +2179,13 @@
           ],
           "groupKey": "pap-l1",
           "groupName": "P.A.P. Lower Complex 1",
-          "betweenExerciseRestSeconds": 10
+          "betweenExerciseRestSeconds": 15
         },
         {
           "exerciseName": "Dumbbell Bulgarian Split Squat",
           "note": "Heavy rear-foot elevated split squat.",
           "weightUnit": "lbs",
-          "restTimerSeconds": 45,
+          "restTimerSeconds": 90,
           "sets": [
             {
               "setType": "WORKING",
@@ -1712,7 +2210,7 @@
           ],
           "groupKey": "pap-l1",
           "groupName": "P.A.P. Lower Complex 1",
-          "betweenExerciseRestSeconds": 10
+          "betweenExerciseRestSeconds": 15
         },
         {
           "exerciseName": "Skater Jump",
@@ -1743,13 +2241,13 @@
           ],
           "groupKey": "pap-l1",
           "groupName": "P.A.P. Lower Complex 1",
-          "betweenExerciseRestSeconds": 10
+          "betweenExerciseRestSeconds": 15
         },
         {
           "exerciseName": "Single-Leg Dumbbell Romanian Deadlift",
           "note": "Heavy posterior-chain hinge.",
           "weightUnit": "lbs",
-          "restTimerSeconds": 45,
+          "restTimerSeconds": 90,
           "sets": [
             {
               "setType": "WORKING",
@@ -1774,13 +2272,13 @@
           ],
           "groupKey": "pap-l2",
           "groupName": "P.A.P. Lower Complex 2",
-          "betweenExerciseRestSeconds": 10
+          "betweenExerciseRestSeconds": 15
         },
         {
           "exerciseName": "Tuck Jump",
           "note": "Max-height explosive tuck jumps.",
           "weightUnit": "lbs",
-          "restTimerSeconds": 45,
+          "restTimerSeconds": 90,
           "sets": [
             {
               "setType": "WORKING",
@@ -1805,13 +2303,13 @@
           ],
           "groupKey": "pap-l2",
           "groupName": "P.A.P. Lower Complex 2",
-          "betweenExerciseRestSeconds": 10
+          "betweenExerciseRestSeconds": 15
         },
         {
           "exerciseName": "Weighted Sumo Squat",
           "note": "Heavy wide-stance sumo squat.",
           "weightUnit": "lbs",
-          "restTimerSeconds": 45,
+          "restTimerSeconds": 90,
           "sets": [
             {
               "setType": "WORKING",
@@ -1836,7 +2334,7 @@
           ],
           "groupKey": "pap-l2",
           "groupName": "P.A.P. Lower Complex 2",
-          "betweenExerciseRestSeconds": 10
+          "betweenExerciseRestSeconds": 15
         },
         {
           "exerciseName": "Wall Sit",
@@ -1863,14 +2361,14 @@
           ],
           "groupKey": "pap-l2",
           "groupName": "P.A.P. Lower Complex 2",
-          "betweenExerciseRestSeconds": 10
+          "betweenExerciseRestSeconds": 15
         }
       ]
     },
     {
       "refKey": "x2-ab-ripper",
       "name": "X2 Ab Ripper",
-      "description": "Updated 11-move P90X2 core finisher incorporating anti-rotation, stabilization, and stability-ball progressions.",
+      "description": "Updated 11-move continuous P90X2 core finisher incorporating anti-rotation, stabilization, and stability-ball progressions.",
       "category": "Core",
       "trackingMode": "STRENGTH",
       "exercises": [
@@ -1878,121 +2376,141 @@
           "exerciseName": "In & Out",
           "note": "Controlled X2 In & Outs.",
           "weightUnit": "lbs",
-          "restTimerSeconds": 15,
+          "restTimerSeconds": 0,
           "sets": [
             {
               "setType": "WORKING",
               "reps": 25
             }
-          ]
+          ],
+          "groupKey": "x2ar-circuit",
+          "groupName": "X2 Ab Ripper Circuit"
         },
         {
           "exerciseName": "Crunchy Frog",
           "note": "Keep heels off floor throughout.",
           "weightUnit": "lbs",
-          "restTimerSeconds": 15,
+          "restTimerSeconds": 0,
           "sets": [
             {
               "setType": "WORKING",
               "reps": 25
             }
-          ]
+          ],
+          "groupKey": "x2ar-circuit",
+          "groupName": "X2 Ab Ripper Circuit"
         },
         {
           "exerciseName": "V-Up",
           "note": "Snap torso and legs into V-shape.",
           "weightUnit": "lbs",
-          "restTimerSeconds": 15,
+          "restTimerSeconds": 0,
           "sets": [
             {
               "setType": "WORKING",
               "reps": 25
             }
-          ]
+          ],
+          "groupKey": "x2ar-circuit",
+          "groupName": "X2 Ab Ripper Circuit"
         },
         {
           "exerciseName": "Fifer Scissors",
           "note": "Straight legs, hover bottom heel.",
           "weightUnit": "lbs",
-          "restTimerSeconds": 15,
+          "restTimerSeconds": 0,
           "sets": [
             {
               "setType": "WORKING",
               "reps": 25
             }
-          ]
+          ],
+          "groupKey": "x2ar-circuit",
+          "groupName": "X2 Ab Ripper Circuit"
         },
         {
           "exerciseName": "Seated Bicycle",
           "note": "25 forward + 25 reverse.",
           "weightUnit": "lbs",
-          "restTimerSeconds": 15,
+          "restTimerSeconds": 0,
           "sets": [
             {
               "setType": "WORKING",
               "reps": 50
             }
-          ]
+          ],
+          "groupKey": "x2ar-circuit",
+          "groupName": "X2 Ab Ripper Circuit"
         },
         {
           "exerciseName": "Lying Windshield Wipers",
           "note": "Slow side-to-side leg rotation.",
           "weightUnit": "lbs",
-          "restTimerSeconds": 15,
+          "restTimerSeconds": 0,
           "sets": [
             {
               "setType": "WORKING",
               "reps": 20
             }
-          ]
+          ],
+          "groupKey": "x2ar-circuit",
+          "groupName": "X2 Ab Ripper Circuit"
         },
         {
           "exerciseName": "Pulse Up",
           "note": "Drive heels straight toward ceiling.",
           "weightUnit": "lbs",
-          "restTimerSeconds": 15,
+          "restTimerSeconds": 0,
           "sets": [
             {
               "setType": "WORKING",
               "reps": 25
             }
-          ]
+          ],
+          "groupKey": "x2ar-circuit",
+          "groupName": "X2 Ab Ripper Circuit"
         },
         {
           "exerciseName": "Oblique V-Up",
           "note": "25 per side.",
           "weightUnit": "lbs",
-          "restTimerSeconds": 15,
+          "restTimerSeconds": 0,
           "sets": [
             {
               "setType": "WORKING",
               "reps": 25
             }
-          ]
+          ],
+          "groupKey": "x2ar-circuit",
+          "groupName": "X2 Ab Ripper Circuit"
         },
         {
           "exerciseName": "Boat Pose Hold",
           "note": "Steady spinal posture, chest proud.",
           "weightUnit": "lbs",
-          "restTimerSeconds": 15,
+          "restTimerSeconds": 0,
           "sets": [
             {
               "setType": "WORKING",
               "durationSeconds": 45
             }
-          ]
+          ],
+          "groupKey": "x2ar-circuit",
+          "groupName": "X2 Ab Ripper Circuit"
         },
         {
           "exerciseName": "Russian Twist",
           "note": "Weighted or bodyweight Mason Twist.",
           "weightUnit": "lbs",
-          "restTimerSeconds": 15,
+          "restTimerSeconds": 0,
           "sets": [
             {
               "setType": "WORKING",
               "reps": 40
             }
-          ]
+          ],
+          "groupKey": "x2ar-circuit",
+          "groupName": "X2 Ab Ripper Circuit"
         },
         {
           "exerciseName": "Hollow Body Hold",
@@ -2004,7 +2522,9 @@
               "setType": "WORKING",
               "durationSeconds": 45
             }
-          ]
+          ],
+          "groupKey": "x2ar-circuit",
+          "groupName": "X2 Ab Ripper Circuit"
         }
       ]
     },

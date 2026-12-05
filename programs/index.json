@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T00:00:00Z",
+  "updatedAt": "2026-12-05T11:45:13Z",
   "programs": [
     {
       "id": "p90x-classic",
@@ -26,7 +26,7 @@
         "Home Gym"
       ],
       "routineCount": 11,
-      "version": 1
+      "version": 2
     },
     {
       "id": "p90x-lean",
@@ -52,7 +52,7 @@
         "90-Day"
       ],
       "routineCount": 10,
-      "version": 1
+      "version": 2
     },
     {
       "id": "p90x-doubles",
@@ -78,7 +78,7 @@
         "90-Day"
       ],
       "routineCount": 12,
-      "version": 1
+      "version": 2
     },
     {
       "id": "p90x2-classic",
@@ -106,7 +106,7 @@
         "90-Day"
       ],
       "routineCount": 12,
-      "version": 1
+      "version": 2
     },
     {
       "id": "p90x3-classic",
@@ -132,7 +132,7 @@
         "90-Day"
       ],
       "routineCount": 16,
-      "version": 1
+      "version": 2
     },
     {
       "id": "p90x3-lean",
@@ -158,7 +158,7 @@
         "90-Day"
       ],
       "routineCount": 13,
-      "version": 1
+      "version": 2
     },
     {
       "id": "p90x3-mass",
@@ -184,7 +184,7 @@
         "90-Day"
       ],
       "routineCount": 14,
-      "version": 1
+      "version": 2
     },
     {
       "id": "p90x3-doubles",
@@ -210,7 +210,7 @@
         "90-Day"
       ],
       "routineCount": 16,
-      "version": 1
+      "version": 2
     },
     {
       "id": "p90x3-elite",
@@ -236,7 +236,7 @@
         "4-Week"
       ],
       "routineCount": 7,
-      "version": 1
+      "version": 2
     }
   ]
 }

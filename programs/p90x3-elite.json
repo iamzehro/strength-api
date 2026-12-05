@@ -58,7 +58,7 @@
           "exerciseName": "Push-Up",
           "note": "Slow-Mo Eccentric Push-Up (3-second descent).",
           "weightUnit": "lbs",
-          "restTimerSeconds": 45,
+          "restTimerSeconds": 90,
           "sets": [
             {
               "setType": "WORKING",
@@ -89,7 +89,7 @@
           "exerciseName": "Pull-Up",
           "note": "Strict X-Switch or weighted pull-ups.",
           "weightUnit": "lbs",
-          "restTimerSeconds": 45,
+          "restTimerSeconds": 90,
           "sets": [
             {
               "setType": "WORKING",
@@ -120,7 +120,7 @@
           "exerciseName": "Plyometric Push-up",
           "note": "Explosive clap/plyo push-ups.",
           "weightUnit": "lbs",
-          "restTimerSeconds": 45,
+          "restTimerSeconds": 90,
           "sets": [
             {
               "setType": "WORKING",
@@ -151,7 +151,7 @@
           "exerciseName": "Renegade Row",
           "note": "Heavy L-Pull / Renegade Rows.",
           "weightUnit": "lbs",
-          "restTimerSeconds": 45,
+          "restTimerSeconds": 90,
           "sets": [
             {
               "setType": "WORKING",
@@ -222,7 +222,7 @@
           "exerciseName": "Dumbbell Bulgarian Split Squat",
           "note": "Heavy single-leg split squat.",
           "weightUnit": "lbs",
-          "restTimerSeconds": 45,
+          "restTimerSeconds": 90,
           "sets": [
             {
               "setType": "WORKING",
@@ -253,7 +253,7 @@
           "exerciseName": "Jump Squat",
           "note": "Max-height explosive jump squat.",
           "weightUnit": "lbs",
-          "restTimerSeconds": 45,
+          "restTimerSeconds": 90,
           "sets": [
             {
               "setType": "WORKING",
@@ -284,7 +284,7 @@
           "exerciseName": "Single-Leg Dumbbell Romanian Deadlift",
           "note": "Controlled hinge balance RDL.",
           "weightUnit": "lbs",
-          "restTimerSeconds": 45,
+          "restTimerSeconds": 90,
           "sets": [
             {
               "setType": "WORKING",
@@ -315,7 +315,7 @@
           "exerciseName": "Skater Jump",
           "note": "Explosive lateral speed skaters.",
           "weightUnit": "lbs",
-          "restTimerSeconds": 45,
+          "restTimerSeconds": 90,
           "sets": [
             {
               "setType": "WORKING",
@@ -378,7 +378,7 @@
     {
       "refKey": "ab-ripper-x3",
       "name": "Ab Ripper X3",
-      "description": "15-minute high-intensity core finisher pairing classic Ab Ripper staples with dynamic plank progressions.",
+      "description": "11-move, 15-minute continuous core circuit pairing classic Ab Ripper staples with dynamic plank progressions.",
       "category": "Core",
       "trackingMode": "STRENGTH",
       "exercises": [
@@ -386,97 +386,141 @@
           "exerciseName": "In & Out",
           "note": "Keep heels hovering off floor.",
           "weightUnit": "lbs",
-          "restTimerSeconds": 15,
+          "restTimerSeconds": 0,
           "sets": [
             {
               "setType": "WORKING",
               "reps": 25
             }
-          ]
+          ],
+          "groupKey": "arx3-circuit",
+          "groupName": "Ab Ripper X3 Circuit"
         },
         {
           "exerciseName": "Crunchy Frog",
           "note": "Controlled crunch and extension.",
           "weightUnit": "lbs",
-          "restTimerSeconds": 15,
+          "restTimerSeconds": 0,
           "sets": [
             {
               "setType": "WORKING",
               "reps": 25
             }
-          ]
+          ],
+          "groupKey": "arx3-circuit",
+          "groupName": "Ab Ripper X3 Circuit"
         },
         {
           "exerciseName": "V-Up",
           "note": "Explosive V-Up snaps.",
           "weightUnit": "lbs",
-          "restTimerSeconds": 15,
+          "restTimerSeconds": 0,
           "sets": [
             {
               "setType": "WORKING",
               "reps": 20
             }
-          ]
+          ],
+          "groupKey": "arx3-circuit",
+          "groupName": "Ab Ripper X3 Circuit"
         },
         {
           "exerciseName": "Seated Bicycle",
           "note": "20 forward + 20 reverse.",
           "weightUnit": "lbs",
-          "restTimerSeconds": 15,
+          "restTimerSeconds": 0,
           "sets": [
             {
               "setType": "WORKING",
               "reps": 40
             }
-          ]
+          ],
+          "groupKey": "arx3-circuit",
+          "groupName": "Ab Ripper X3 Circuit"
         },
         {
           "exerciseName": "Fifer Scissors",
           "note": "Pause 1 second each leg switch.",
           "weightUnit": "lbs",
-          "restTimerSeconds": 15,
+          "restTimerSeconds": 0,
           "sets": [
             {
               "setType": "WORKING",
               "reps": 20
             }
-          ]
+          ],
+          "groupKey": "arx3-circuit",
+          "groupName": "Ab Ripper X3 Circuit"
+        },
+        {
+          "exerciseName": "Hip Rock & Raise",
+          "note": "Soles together, lift hips cleanly.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 0,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 20
+            }
+          ],
+          "groupKey": "arx3-circuit",
+          "groupName": "Ab Ripper X3 Circuit"
+        },
+        {
+          "exerciseName": "Pulse Up",
+          "note": "Heels to the Heavens — vertical hip raise.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 0,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 20
+            }
+          ],
+          "groupKey": "arx3-circuit",
+          "groupName": "Ab Ripper X3 Circuit"
         },
         {
           "exerciseName": "Leg Climb",
           "note": "10 per leg.",
           "weightUnit": "lbs",
-          "restTimerSeconds": 15,
+          "restTimerSeconds": 0,
           "sets": [
             {
               "setType": "WORKING",
               "reps": 20
             }
-          ]
+          ],
+          "groupKey": "arx3-circuit",
+          "groupName": "Ab Ripper X3 Circuit"
         },
         {
           "exerciseName": "Plank Shoulder Tap",
           "note": "Anti-rotation plank taps.",
           "weightUnit": "lbs",
-          "restTimerSeconds": 15,
+          "restTimerSeconds": 0,
           "sets": [
             {
               "setType": "WORKING",
               "reps": 24
             }
-          ]
+          ],
+          "groupKey": "arx3-circuit",
+          "groupName": "Ab Ripper X3 Circuit"
         },
         {
           "exerciseName": "Russian Twist",
           "note": "Controlled Mason Twist.",
           "weightUnit": "lbs",
-          "restTimerSeconds": 15,
+          "restTimerSeconds": 0,
           "sets": [
             {
               "setType": "WORKING",
               "reps": 30
             }
-          ]
+          ],
+          "groupKey": "arx3-circuit",
+          "groupName": "Ab Ripper X3 Circuit"
         },
         {
           "exerciseName": "Hollow Body Hold",
@@ -488,7 +532,9 @@
               "setType": "WORKING",
               "durationSeconds": 45
             }
-          ]
+          ],
+          "groupKey": "arx3-circuit",
+          "groupName": "Ab Ripper X3 Circuit"
         }
       ]
     },
