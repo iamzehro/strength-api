@@ -1,0 +1,1629 @@
+{
+  "format": "strength.bundle",
+  "schemaVersion": 1,
+  "exercises": [
+    {
+      "name": "Renegade Row",
+      "aliases": [
+        "Dumbbell Renegade Row",
+        "Plank Row"
+      ],
+      "bodyParts": [
+        "Back",
+        "Core"
+      ],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "targetMuscles": [
+        "Latissimus Dorsi",
+        "Rhomboids",
+        "Rectus Abdominis"
+      ],
+      "secondaryMuscles": [
+        "Transverse Abdominis",
+        "Anterior Deltoid",
+        "Biceps Brachii"
+      ],
+      "primaryMovementPattern": "Horizontal Pull",
+      "category": "Free Weights",
+      "difficulty": "Intermediate",
+      "mechanics": "Compound",
+      "trackingType": "WEIGHT_REPS",
+      "instructions": [
+        "Assume a high plank position gripping two hex dumbbells directly beneath your shoulders with feet set wide for stability.",
+        "Brace your core and glutes to prevent hip rotation, then row one dumbbell toward your hip while pressing the supporting hand firmly into the floor.",
+        "Lower the dumbbell with control and alternate sides without letting your pelvis sway."
+      ],
+      "formCues": [
+        "Widen your stance to keep hips square to the floor",
+        "Drive supporting palm into the floor to stabilize the shoulder girdle",
+        "Pull elbow back toward the hip pocket rather than straight up"
+      ],
+      "commonMistakes": [
+        "Twisting the torso and hiking the hip on the rowing side",
+        "Setting feet too narrow and losing anti-rotation stability"
+      ]
+    }
+  ],
+  "routines": [
+    {
+      "refKey": "total-synergistics",
+      "name": "Total Synergistics",
+      "description": "30-minute full-body resistance synergy combining compound upper, lower, and core integration moves.",
+      "category": "Full Body",
+      "trackingMode": "STRENGTH",
+      "exercises": [
+        {
+          "exerciseName": "Push-Up",
+          "note": "Push-Up / Sidearm Balance — pause in side plank every rep.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 16
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 16
+            }
+          ]
+        },
+        {
+          "exerciseName": "Pull-Up",
+          "note": "Explosive or strict overhand pull-ups.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            }
+          ]
+        },
+        {
+          "exerciseName": "Dumbbell Thruster",
+          "note": "Squat cleanly and drive dumbbells overhead.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 12
+            }
+          ]
+        },
+        {
+          "exerciseName": "Renegade Row",
+          "note": "Alternating plank row with tight core brace.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 16
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 16
+            }
+          ]
+        },
+        {
+          "exerciseName": "Alternating Reverse Lunge with Curl",
+          "note": "Step back into reverse lunge and curl at bottom.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 16
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 16
+            }
+          ]
+        },
+        {
+          "exerciseName": "Close-Grip Push-Up",
+          "note": "Chaturanga-style tight-elbow push-ups.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 16
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 16
+            }
+          ]
+        },
+        {
+          "exerciseName": "Single-Arm Dumbbell Row",
+          "note": "Per arm — keep spine flat and hips square.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 12
+            }
+          ]
+        },
+        {
+          "exerciseName": "Calf-Raise Squat",
+          "note": "Full squat into explosive calf press.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 15,
+              "targetRepsMax": 20
+            },
+            {
+              "setType": "WORKING",
+              "reps": 15,
+              "targetRepsMax": 20
+            }
+          ]
+        },
+        {
+          "exerciseName": "Pike Push-Up",
+          "note": "3-position shoulder press push-up.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 14
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 14
+            }
+          ]
+        },
+        {
+          "exerciseName": "Glute Bridge",
+          "note": "Drive hips tall with 1-second squeeze at top.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 15,
+              "targetRepsMax": 20
+            },
+            {
+              "setType": "WORKING",
+              "reps": 15,
+              "targetRepsMax": 20
+            }
+          ]
+        },
+        {
+          "exerciseName": "Dumbbell Bent-Over Row",
+          "note": "Double dumbbell hinge row.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 14
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 14
+            }
+          ]
+        },
+        {
+          "exerciseName": "Plank-to-Chaturanga Run",
+          "note": "Core stability conditioning finisher.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 20,
+              "targetRepsMax": 30
+            },
+            {
+              "setType": "WORKING",
+              "reps": 20,
+              "targetRepsMax": 30
+            }
+          ]
+        },
+        {
+          "exerciseName": "Bird Dog",
+          "note": "Controlled contralateral reach.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 14,
+              "targetRepsMax": 16
+            },
+            {
+              "setType": "WORKING",
+              "reps": 14,
+              "targetRepsMax": 16
+            }
+          ]
+        },
+        {
+          "exerciseName": "Hollow Body Hold",
+          "note": "Boat / Hollow hold — press lower back into floor.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "durationSeconds": 45
+            },
+            {
+              "setType": "WORKING",
+              "durationSeconds": 45
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "refKey": "the-challenge",
+      "name": "The Challenge",
+      "description": "Upper-body pull-up and push-up capacity builder alternating 4 classic grip pairings for two rounds.",
+      "category": "Upper Body",
+      "trackingMode": "STRENGTH",
+      "exercises": [
+        {
+          "exerciseName": "Wide-Grip Pull-Up",
+          "note": "Round 1 & 2 — set your target rep number and match it each set.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 15
+            }
+          ],
+          "groupKey": "chal-1",
+          "groupName": "Pair 1: Wide Pull / Standard Push",
+          "betweenExerciseRestSeconds": 30
+        },
+        {
+          "exerciseName": "Push-Up",
+          "note": "Standard push-ups — match target reps.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 15,
+              "targetRepsMax": 30
+            },
+            {
+              "setType": "WORKING",
+              "reps": 15,
+              "targetRepsMax": 30
+            }
+          ],
+          "groupKey": "chal-1",
+          "groupName": "Pair 1: Wide Pull / Standard Push",
+          "betweenExerciseRestSeconds": 30
+        },
+        {
+          "exerciseName": "Chin-Up",
+          "note": "Reverse-grip chin-ups.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 15
+            }
+          ],
+          "groupKey": "chal-2",
+          "groupName": "Pair 2: Chin-Up / Military Push",
+          "betweenExerciseRestSeconds": 30
+        },
+        {
+          "exerciseName": "Close-Grip Push-Up",
+          "note": "Military push-ups with elbows tucked.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 25
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 25
+            }
+          ],
+          "groupKey": "chal-2",
+          "groupName": "Pair 2: Chin-Up / Military Push",
+          "betweenExerciseRestSeconds": 30
+        },
+        {
+          "exerciseName": "Close-Grip Pull-Up",
+          "note": "Narrow overhand pull-ups.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 15
+            }
+          ],
+          "groupKey": "chal-3",
+          "groupName": "Pair 3: Close Pull / Wide Push",
+          "betweenExerciseRestSeconds": 30
+        },
+        {
+          "exerciseName": "Wide Push-Up",
+          "note": "Wide-grip chest push-ups.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 15,
+              "targetRepsMax": 30
+            },
+            {
+              "setType": "WORKING",
+              "reps": 15,
+              "targetRepsMax": 30
+            }
+          ],
+          "groupKey": "chal-3",
+          "groupName": "Pair 3: Close Pull / Wide Push",
+          "betweenExerciseRestSeconds": 30
+        },
+        {
+          "exerciseName": "Vaulter Pull-Up",
+          "note": "Mixed-grip vaulter pull-ups (swap lead hand second set).",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            }
+          ],
+          "groupKey": "chal-4",
+          "groupName": "Pair 4: Vaulter Pull / Staggered Push",
+          "betweenExerciseRestSeconds": 30
+        },
+        {
+          "exerciseName": "Staggered Push-Up",
+          "note": "Offset hand placement; switch hands halfway.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 14,
+              "targetRepsMax": 24
+            },
+            {
+              "setType": "WORKING",
+              "reps": 14,
+              "targetRepsMax": 24
+            }
+          ],
+          "groupKey": "chal-4",
+          "groupName": "Pair 4: Vaulter Pull / Staggered Push",
+          "betweenExerciseRestSeconds": 30
+        }
+      ]
+    },
+    {
+      "refKey": "incinerator",
+      "name": "Incinerator",
+      "description": "30-minute upper-body burnout pairing heavy resistance lifts directly into bodyweight supersets.",
+      "category": "Upper Body",
+      "trackingMode": "STRENGTH",
+      "exercises": [
+        {
+          "exerciseName": "Dumbbell Bench Press",
+          "note": "Heavy press straight into push-up burnout.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 12
+            }
+          ],
+          "groupKey": "inc-1",
+          "groupName": "Chest Burnout Superset",
+          "betweenExerciseRestSeconds": 10
+        },
+        {
+          "exerciseName": "Push-Up",
+          "note": "Burnout push-ups immediately after press.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 20
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 20
+            }
+          ],
+          "groupKey": "inc-1",
+          "groupName": "Chest Burnout Superset",
+          "betweenExerciseRestSeconds": 10
+        },
+        {
+          "exerciseName": "Renegade Row",
+          "note": "Heavy plank rows straight into pull-ups.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 16
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 16
+            }
+          ],
+          "groupKey": "inc-2",
+          "groupName": "Back Burnout Superset",
+          "betweenExerciseRestSeconds": 10
+        },
+        {
+          "exerciseName": "Pull-Up",
+          "note": "Strict or band-assisted burnout pull-ups.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 6,
+              "targetRepsMax": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 6,
+              "targetRepsMax": 12
+            }
+          ],
+          "groupKey": "inc-2",
+          "groupName": "Back Burnout Superset",
+          "betweenExerciseRestSeconds": 10
+        },
+        {
+          "exerciseName": "Arnold Press",
+          "note": "Rotating dumbbell shoulder press.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 12
+            }
+          ],
+          "groupKey": "inc-3",
+          "groupName": "Shoulders Burnout Superset",
+          "betweenExerciseRestSeconds": 10
+        },
+        {
+          "exerciseName": "Pike Push-Up",
+          "note": "Rocket Launcher / Pike shoulder burnout.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            }
+          ],
+          "groupKey": "inc-3",
+          "groupName": "Shoulders Burnout Superset",
+          "betweenExerciseRestSeconds": 10
+        },
+        {
+          "exerciseName": "Dumbbell Biceps Curl",
+          "note": "Strict curls into chin-up burnout.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 12
+            }
+          ],
+          "groupKey": "inc-4",
+          "groupName": "Biceps Burnout Superset",
+          "betweenExerciseRestSeconds": 10
+        },
+        {
+          "exerciseName": "Chin-Up",
+          "note": "Reverse-grip chin-up burnout.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 6,
+              "targetRepsMax": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 6,
+              "targetRepsMax": 10
+            }
+          ],
+          "groupKey": "inc-4",
+          "groupName": "Biceps Burnout Superset",
+          "betweenExerciseRestSeconds": 10
+        },
+        {
+          "exerciseName": "Overhead Dumbbell Tricep Extension",
+          "note": "Two-hand overhead extension.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 15
+            }
+          ],
+          "groupKey": "inc-5",
+          "groupName": "Triceps Burnout Superset",
+          "betweenExerciseRestSeconds": 10
+        },
+        {
+          "exerciseName": "Close-Grip Push-Up",
+          "note": "Triceps push-up burnout.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 18
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 18
+            }
+          ],
+          "groupKey": "inc-5",
+          "groupName": "Triceps Burnout Superset",
+          "betweenExerciseRestSeconds": 10
+        },
+        {
+          "exerciseName": "Plank Up-Down",
+          "note": "Final 60s core & shoulder burnout.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 0,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 16,
+              "targetRepsMax": 20
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "refKey": "eccentric-upper",
+      "name": "Eccentric Upper",
+      "description": "Time-under-tension upper-body hypertrophy using controlled 3-second eccentric negatives.",
+      "category": "Upper Body",
+      "trackingMode": "STRENGTH",
+      "exercises": [
+        {
+          "exerciseName": "Push-Up",
+          "note": "3-second lower, 1-second explosive press.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            }
+          ]
+        },
+        {
+          "exerciseName": "Pull-Up",
+          "note": "Standard pull-up with 3-second slow lower.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            }
+          ]
+        },
+        {
+          "exerciseName": "Dumbbell Shoulder Press",
+          "note": "Military Press — 3-second eccentric lowering.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 12
+            }
+          ]
+        },
+        {
+          "exerciseName": "Dumbbell Squeeze Press",
+          "note": "Crush dumbbells together; 3-second negative.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 12
+            }
+          ]
+        },
+        {
+          "exerciseName": "Chin-Up",
+          "note": "3-second slow eccentric chin-ups.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            }
+          ]
+        },
+        {
+          "exerciseName": "Dumbbell Lateral Raise",
+          "note": "Control the 3-second descent.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 12
+            }
+          ]
+        },
+        {
+          "exerciseName": "Floor Dumbbell Fly",
+          "note": "3-second open stretch to floor tap.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 12
+            }
+          ]
+        },
+        {
+          "exerciseName": "Single-Arm Dumbbell Row",
+          "note": "Per arm — 3-second lower from hip.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 12
+            }
+          ]
+        },
+        {
+          "exerciseName": "Dumbbell Upright Row",
+          "note": "3-second controlled descent.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 12
+            }
+          ]
+        },
+        {
+          "exerciseName": "Dumbbell Biceps Curl",
+          "note": "Bicep curls with 3-second slow negative.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 12
+            }
+          ]
+        },
+        {
+          "exerciseName": "Dumbbell Skull Crusher",
+          "note": "3-second eccentric bend toward temples.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 12
+            }
+          ]
+        },
+        {
+          "exerciseName": "Close-Grip Push-Up",
+          "note": "3-second negative tricep push-up finisher.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "refKey": "eccentric-lower",
+      "name": "Eccentric Lower",
+      "description": "Time-under-tension lower-body strength utilizing 3-second eccentric lowering across bilateral and unilateral lifts.",
+      "category": "Lower Body",
+      "trackingMode": "STRENGTH",
+      "exercises": [
+        {
+          "exerciseName": "Bodyweight Squat",
+          "note": "3-second lower into deep squat (hold dumbbells if desired).",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 15
+            }
+          ]
+        },
+        {
+          "exerciseName": "Dumbbell Walking Lunge",
+          "note": "3-second controlled descent per lunge.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 16
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 16
+            }
+          ]
+        },
+        {
+          "exerciseName": "Weighted Sumo Squat",
+          "note": "Wide stance, toes slightly out — 3-second lower.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 14
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 14
+            }
+          ]
+        },
+        {
+          "exerciseName": "Dumbbell Split Squat",
+          "note": "Per leg — 3-second eccentric drop.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 12
+            }
+          ]
+        },
+        {
+          "exerciseName": "Bodyweight Lateral Lunge",
+          "note": "3-second sit-back into hip.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 16
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 16
+            }
+          ]
+        },
+        {
+          "exerciseName": "Single-Leg Dumbbell Romanian Deadlift",
+          "note": "Per leg — 3-second hamstring stretch.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 12
+            }
+          ]
+        },
+        {
+          "exerciseName": "Dumbbell Step-Up",
+          "note": "Per leg — 3-second slow step down.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 12
+            }
+          ]
+        },
+        {
+          "exerciseName": "Calf-Raise Squat",
+          "note": "3-second squat descent into toe raise.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 16
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 16
+            }
+          ]
+        },
+        {
+          "exerciseName": "Single-Leg Dumbbell Calf Raise",
+          "note": "Per leg — 3-second heel drop.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 16
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 16
+            }
+          ]
+        },
+        {
+          "exerciseName": "Glute Bridge",
+          "note": "3-second eccentric hip lower.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 15,
+              "targetRepsMax": 20
+            },
+            {
+              "setType": "WORKING",
+              "reps": 15,
+              "targetRepsMax": 20
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "refKey": "agility-x",
+      "name": "Agility X",
+      "description": "30-minute footwork, precision agility, and explosive lateral speed drills.",
+      "category": "Cardio",
+      "trackingMode": "GUIDED",
+      "targetDurationMinutes": 30,
+      "exercises": []
+    },
+    {
+      "refKey": "x3-yoga",
+      "name": "X3 Yoga",
+      "description": "Compact 30-minute power vinyasa flow improving flexibility, balance, and active recovery.",
+      "category": "Mobility",
+      "trackingMode": "GUIDED",
+      "targetDurationMinutes": 30,
+      "exercises": []
+    },
+    {
+      "refKey": "cvx",
+      "name": "CVX",
+      "description": "Weighted cardio intervals using a single light dumbbell to elevate heart rate and core stability.",
+      "category": "Cardio",
+      "trackingMode": "GUIDED",
+      "targetDurationMinutes": 30,
+      "exercises": []
+    },
+    {
+      "refKey": "the-warrior",
+      "name": "The Warrior",
+      "description": "Zero-equipment military-inspired full-body bodyweight conditioning circuit.",
+      "category": "Full Body",
+      "trackingMode": "GUIDED",
+      "targetDurationMinutes": 30,
+      "exercises": []
+    },
+    {
+      "refKey": "dynamix",
+      "name": "Dynamix",
+      "description": "Active recovery combining dynamic stretching, core activation, and joint mobility.",
+      "category": "Mobility",
+      "trackingMode": "GUIDED",
+      "targetDurationMinutes": 30,
+      "exercises": []
+    },
+    {
+      "refKey": "isometrix",
+      "name": "Isometrix",
+      "description": "30-minute isometric stabilization holds alternating plank, side plank, and single-leg balance postures.",
+      "category": "Core",
+      "trackingMode": "GUIDED",
+      "targetDurationMinutes": 30,
+      "exercises": []
+    },
+    {
+      "refKey": "accelerator",
+      "name": "Accelerator",
+      "description": "Metabolic cardio conditioning escalating from moderate plyo drills to fast-paced burnout sets.",
+      "category": "Cardio",
+      "trackingMode": "GUIDED",
+      "targetDurationMinutes": 30,
+      "exercises": []
+    },
+    {
+      "refKey": "pilates-x",
+      "name": "Pilates X",
+      "description": "Athletic mat Pilates focused on deep core bracing, pelvic stability, and posture.",
+      "category": "Core",
+      "trackingMode": "GUIDED",
+      "targetDurationMinutes": 30,
+      "exercises": []
+    },
+    {
+      "refKey": "triometrics",
+      "name": "Triometrics",
+      "description": "3-level escalating plyometric leg workout (20s basic, 20s intermediate, 20s max intensity).",
+      "category": "Lower Body",
+      "trackingMode": "GUIDED",
+      "targetDurationMinutes": 30,
+      "exercises": []
+    },
+    {
+      "refKey": "mmx",
+      "name": "MMX",
+      "description": "Mixed martial arts conditioning pairing striking combinations with sprawl and plyo bursts.",
+      "category": "Cardio",
+      "trackingMode": "GUIDED",
+      "targetDurationMinutes": 30,
+      "exercises": []
+    },
+    {
+      "refKey": "decelerator",
+      "name": "Decelerator",
+      "description": "Multi-directional jump and landing control training eccentric deceleration and joint resilience.",
+      "category": "Full Body",
+      "trackingMode": "GUIDED",
+      "targetDurationMinutes": 30,
+      "exercises": []
+    }
+  ],
+  "programs": [
+    {
+      "name": "P90X3 Classic",
+      "description": "90-day 30-minute-per-day total-body conditioning and strength progression balancing resistance, agility, plyometrics, and yoga.",
+      "structureType": "MULTI_WEEK_SCHEDULE",
+      "phaseBlocks": [
+        {
+          "blockName": "Block 1: Foundation",
+          "repeatWeeks": 3,
+          "weekDays": [
+            {
+              "dayOffset": 0,
+              "routineRef": "total-synergistics",
+              "fallbackTitle": "Total Synergistics",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 1,
+              "routineRef": "agility-x",
+              "fallbackTitle": "Agility X",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 2,
+              "routineRef": "x3-yoga",
+              "fallbackTitle": "X3 Yoga",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 3,
+              "routineRef": "the-challenge",
+              "fallbackTitle": "The Challenge",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 4,
+              "routineRef": "cvx",
+              "fallbackTitle": "CVX",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 5,
+              "routineRef": "the-warrior",
+              "fallbackTitle": "The Warrior",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 6,
+              "routineRef": "dynamix",
+              "fallbackTitle": "Dynamix",
+              "isRestDay": false,
+              "notes": "Active recovery or rest"
+            }
+          ]
+        },
+        {
+          "blockName": "Transition Week 1",
+          "repeatWeeks": 1,
+          "weekDays": [
+            {
+              "dayOffset": 0,
+              "routineRef": "isometrix",
+              "fallbackTitle": "Isometrix",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 1,
+              "routineRef": "dynamix",
+              "fallbackTitle": "Dynamix",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 2,
+              "routineRef": "accelerator",
+              "fallbackTitle": "Accelerator",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 3,
+              "routineRef": "pilates-x",
+              "fallbackTitle": "Pilates X",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 4,
+              "routineRef": "x3-yoga",
+              "fallbackTitle": "X3 Yoga",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 5,
+              "routineRef": "dynamix",
+              "fallbackTitle": "Dynamix",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 6,
+              "isRestDay": true,
+              "fallbackTitle": "Rest Day"
+            }
+          ]
+        },
+        {
+          "blockName": "Block 2: Eccentric Strength",
+          "repeatWeeks": 4,
+          "weekDays": [
+            {
+              "dayOffset": 0,
+              "routineRef": "eccentric-upper",
+              "fallbackTitle": "Eccentric Upper",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 1,
+              "routineRef": "triometrics",
+              "fallbackTitle": "Triometrics",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 2,
+              "routineRef": "x3-yoga",
+              "fallbackTitle": "X3 Yoga",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 3,
+              "routineRef": "eccentric-lower",
+              "fallbackTitle": "Eccentric Lower",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 4,
+              "routineRef": "incinerator",
+              "fallbackTitle": "Incinerator",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 5,
+              "routineRef": "mmx",
+              "fallbackTitle": "MMX",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 6,
+              "routineRef": "dynamix",
+              "fallbackTitle": "Dynamix",
+              "isRestDay": false,
+              "notes": "Active recovery or rest"
+            }
+          ]
+        },
+        {
+          "blockName": "Block 3 — Week 9",
+          "repeatWeeks": 1,
+          "weekDays": [
+            {
+              "dayOffset": 0,
+              "routineRef": "decelerator",
+              "fallbackTitle": "Decelerator",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 1,
+              "routineRef": "agility-x",
+              "fallbackTitle": "Agility X",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 2,
+              "routineRef": "eccentric-upper",
+              "fallbackTitle": "Eccentric Upper",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 3,
+              "routineRef": "x3-yoga",
+              "fallbackTitle": "X3 Yoga",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 4,
+              "routineRef": "eccentric-lower",
+              "fallbackTitle": "Eccentric Lower",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 5,
+              "routineRef": "mmx",
+              "fallbackTitle": "MMX",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 6,
+              "routineRef": "dynamix",
+              "fallbackTitle": "Dynamix",
+              "isRestDay": false,
+              "notes": "Active recovery or rest"
+            }
+          ]
+        },
+        {
+          "blockName": "Block 3 — Week 10",
+          "repeatWeeks": 1,
+          "weekDays": [
+            {
+              "dayOffset": 0,
+              "routineRef": "decelerator",
+              "fallbackTitle": "Decelerator",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 1,
+              "routineRef": "triometrics",
+              "fallbackTitle": "Triometrics",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 2,
+              "routineRef": "the-challenge",
+              "fallbackTitle": "The Challenge",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 3,
+              "routineRef": "x3-yoga",
+              "fallbackTitle": "X3 Yoga",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 4,
+              "routineRef": "incinerator",
+              "fallbackTitle": "Incinerator",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 5,
+              "routineRef": "mmx",
+              "fallbackTitle": "MMX",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 6,
+              "routineRef": "dynamix",
+              "fallbackTitle": "Dynamix",
+              "isRestDay": false,
+              "notes": "Active recovery or rest"
+            }
+          ]
+        },
+        {
+          "blockName": "Block 3 — Week 11",
+          "repeatWeeks": 1,
+          "weekDays": [
+            {
+              "dayOffset": 0,
+              "routineRef": "decelerator",
+              "fallbackTitle": "Decelerator",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 1,
+              "routineRef": "agility-x",
+              "fallbackTitle": "Agility X",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 2,
+              "routineRef": "eccentric-upper",
+              "fallbackTitle": "Eccentric Upper",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 3,
+              "routineRef": "x3-yoga",
+              "fallbackTitle": "X3 Yoga",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 4,
+              "routineRef": "eccentric-lower",
+              "fallbackTitle": "Eccentric Lower",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 5,
+              "routineRef": "mmx",
+              "fallbackTitle": "MMX",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 6,
+              "routineRef": "dynamix",
+              "fallbackTitle": "Dynamix",
+              "isRestDay": false,
+              "notes": "Active recovery or rest"
+            }
+          ]
+        },
+        {
+          "blockName": "Block 3 — Week 12",
+          "repeatWeeks": 1,
+          "weekDays": [
+            {
+              "dayOffset": 0,
+              "routineRef": "decelerator",
+              "fallbackTitle": "Decelerator",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 1,
+              "routineRef": "triometrics",
+              "fallbackTitle": "Triometrics",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 2,
+              "routineRef": "the-challenge",
+              "fallbackTitle": "The Challenge",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 3,
+              "routineRef": "x3-yoga",
+              "fallbackTitle": "X3 Yoga",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 4,
+              "routineRef": "incinerator",
+              "fallbackTitle": "Incinerator",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 5,
+              "routineRef": "mmx",
+              "fallbackTitle": "MMX",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 6,
+              "routineRef": "dynamix",
+              "fallbackTitle": "Dynamix",
+              "isRestDay": false,
+              "notes": "Active recovery or rest"
+            }
+          ]
+        },
+        {
+          "blockName": "Final Transition Week",
+          "repeatWeeks": 1,
+          "weekDays": [
+            {
+              "dayOffset": 0,
+              "routineRef": "isometrix",
+              "fallbackTitle": "Isometrix",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 1,
+              "routineRef": "dynamix",
+              "fallbackTitle": "Dynamix",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 2,
+              "routineRef": "accelerator",
+              "fallbackTitle": "Accelerator",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 3,
+              "routineRef": "pilates-x",
+              "fallbackTitle": "Pilates X",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 4,
+              "routineRef": "x3-yoga",
+              "fallbackTitle": "X3 Yoga",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 5,
+              "routineRef": "dynamix",
+              "fallbackTitle": "Dynamix",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 6,
+              "isRestDay": true,
+              "fallbackTitle": "Rest Day"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,676 @@
+{
+  "format": "strength.bundle",
+  "schemaVersion": 1,
+  "exercises": [
+    {
+      "name": "Renegade Row",
+      "aliases": [
+        "Dumbbell Renegade Row",
+        "Plank Row"
+      ],
+      "bodyParts": [
+        "Back",
+        "Core"
+      ],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "targetMuscles": [
+        "Latissimus Dorsi",
+        "Rhomboids",
+        "Rectus Abdominis"
+      ],
+      "secondaryMuscles": [
+        "Transverse Abdominis",
+        "Anterior Deltoid",
+        "Biceps Brachii"
+      ],
+      "primaryMovementPattern": "Horizontal Pull",
+      "category": "Free Weights",
+      "difficulty": "Intermediate",
+      "mechanics": "Compound",
+      "trackingType": "WEIGHT_REPS",
+      "instructions": [
+        "Assume a high plank position gripping two hex dumbbells directly beneath your shoulders with feet set wide for stability.",
+        "Brace your core and glutes to prevent hip rotation, then row one dumbbell toward your hip while pressing the supporting hand firmly into the floor.",
+        "Lower the dumbbell with control and alternate sides without letting your pelvis sway."
+      ],
+      "formCues": [
+        "Widen your stance to keep hips square to the floor",
+        "Drive supporting palm into the floor to stabilize the shoulder girdle",
+        "Pull elbow back toward the hip pocket rather than straight up"
+      ],
+      "commonMistakes": [
+        "Twisting the torso and hiking the hip on the rowing side",
+        "Setting feet too narrow and losing anti-rotation stability"
+      ]
+    }
+  ],
+  "routines": [
+    {
+      "refKey": "complex-upper",
+      "name": "Complex Upper",
+      "description": "4-round, 5-exercise upper-body P.A.P. complex alternating slow eccentric strength with explosive plyometrics.",
+      "category": "Upper Body",
+      "trackingMode": "STRENGTH",
+      "exercises": [
+        {
+          "exerciseName": "Push-Up",
+          "note": "Slow-Mo Eccentric Push-Up (3-second descent).",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 12
+            }
+          ],
+          "groupKey": "elite-cu",
+          "groupName": "Complex Upper 5-Move Circuit",
+          "betweenExerciseRestSeconds": 10
+        },
+        {
+          "exerciseName": "Pull-Up",
+          "note": "Strict X-Switch or weighted pull-ups.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 6,
+              "targetRepsMax": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 6,
+              "targetRepsMax": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 6,
+              "targetRepsMax": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 6,
+              "targetRepsMax": 10
+            }
+          ],
+          "groupKey": "elite-cu",
+          "groupName": "Complex Upper 5-Move Circuit",
+          "betweenExerciseRestSeconds": 10
+        },
+        {
+          "exerciseName": "Plyometric Push-up",
+          "note": "Explosive clap/plyo push-ups.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            }
+          ],
+          "groupKey": "elite-cu",
+          "groupName": "Complex Upper 5-Move Circuit",
+          "betweenExerciseRestSeconds": 10
+        },
+        {
+          "exerciseName": "Renegade Row",
+          "note": "Heavy L-Pull / Renegade Rows.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 14
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 14
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 14
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 14
+            }
+          ],
+          "groupKey": "elite-cu",
+          "groupName": "Complex Upper 5-Move Circuit",
+          "betweenExerciseRestSeconds": 10
+        },
+        {
+          "exerciseName": "Burpee",
+          "note": "Explosive burpee conditioning finish.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 90,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 12
+            }
+          ],
+          "groupKey": "elite-cu",
+          "groupName": "Complex Upper 5-Move Circuit",
+          "betweenExerciseRestSeconds": 10
+        }
+      ]
+    },
+    {
+      "refKey": "complex-lower",
+      "name": "Complex Lower",
+      "description": "4-round, 5-exercise lower-body P.A.P. complex combining unilateral strength with explosive vertical and lateral bounds.",
+      "category": "Lower Body",
+      "trackingMode": "STRENGTH",
+      "exercises": [
+        {
+          "exerciseName": "Dumbbell Bulgarian Split Squat",
+          "note": "Heavy single-leg split squat.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 10
+            }
+          ],
+          "groupKey": "elite-cl",
+          "groupName": "Complex Lower 5-Move Circuit",
+          "betweenExerciseRestSeconds": 10
+        },
+        {
+          "exerciseName": "Jump Squat",
+          "note": "Max-height explosive jump squat.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 12
+            }
+          ],
+          "groupKey": "elite-cl",
+          "groupName": "Complex Lower 5-Move Circuit",
+          "betweenExerciseRestSeconds": 10
+        },
+        {
+          "exerciseName": "Single-Leg Dumbbell Romanian Deadlift",
+          "note": "Controlled hinge balance RDL.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 10
+            }
+          ],
+          "groupKey": "elite-cl",
+          "groupName": "Complex Lower 5-Move Circuit",
+          "betweenExerciseRestSeconds": 10
+        },
+        {
+          "exerciseName": "Skater Jump",
+          "note": "Explosive lateral speed skaters.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 14,
+              "targetRepsMax": 18
+            },
+            {
+              "setType": "WORKING",
+              "reps": 14,
+              "targetRepsMax": 18
+            },
+            {
+              "setType": "WORKING",
+              "reps": 14,
+              "targetRepsMax": 18
+            },
+            {
+              "setType": "WORKING",
+              "reps": 14,
+              "targetRepsMax": 18
+            }
+          ],
+          "groupKey": "elite-cl",
+          "groupName": "Complex Lower 5-Move Circuit",
+          "betweenExerciseRestSeconds": 10
+        },
+        {
+          "exerciseName": "Bodyweight Squat",
+          "note": "X-Lunge / Speed Squat burnout.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 90,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 15,
+              "targetRepsMax": 20
+            },
+            {
+              "setType": "WORKING",
+              "reps": 15,
+              "targetRepsMax": 20
+            },
+            {
+              "setType": "WORKING",
+              "reps": 15,
+              "targetRepsMax": 20
+            },
+            {
+              "setType": "WORKING",
+              "reps": 15,
+              "targetRepsMax": 20
+            }
+          ],
+          "groupKey": "elite-cl",
+          "groupName": "Complex Lower 5-Move Circuit",
+          "betweenExerciseRestSeconds": 10
+        }
+      ]
+    },
+    {
+      "refKey": "ab-ripper-x3",
+      "name": "Ab Ripper X3",
+      "description": "15-minute high-intensity core finisher pairing classic Ab Ripper staples with dynamic plank progressions.",
+      "category": "Core",
+      "trackingMode": "STRENGTH",
+      "exercises": [
+        {
+          "exerciseName": "In & Out",
+          "note": "Keep heels hovering off floor.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 15,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 25
+            }
+          ]
+        },
+        {
+          "exerciseName": "Crunchy Frog",
+          "note": "Controlled crunch and extension.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 15,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 25
+            }
+          ]
+        },
+        {
+          "exerciseName": "V-Up",
+          "note": "Explosive V-Up snaps.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 15,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 20
+            }
+          ]
+        },
+        {
+          "exerciseName": "Seated Bicycle",
+          "note": "20 forward + 20 reverse.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 15,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 40
+            }
+          ]
+        },
+        {
+          "exerciseName": "Fifer Scissors",
+          "note": "Pause 1 second each leg switch.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 15,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 20
+            }
+          ]
+        },
+        {
+          "exerciseName": "Leg Climb",
+          "note": "10 per leg.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 15,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 20
+            }
+          ]
+        },
+        {
+          "exerciseName": "Plank Shoulder Tap",
+          "note": "Anti-rotation plank taps.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 15,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 24
+            }
+          ]
+        },
+        {
+          "exerciseName": "Russian Twist",
+          "note": "Controlled Mason Twist.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 15,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 30
+            }
+          ]
+        },
+        {
+          "exerciseName": "Hollow Body Hold",
+          "note": "Final hollow core brace.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 0,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "durationSeconds": 45
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "refKey": "mmx",
+      "name": "MMX",
+      "description": "Mixed martial arts conditioning pairing striking combinations with sprawl and plyo bursts.",
+      "category": "Cardio",
+      "trackingMode": "GUIDED",
+      "targetDurationMinutes": 30,
+      "exercises": []
+    },
+    {
+      "refKey": "x3-yoga",
+      "name": "X3 Yoga",
+      "description": "Compact 30-minute power vinyasa flow improving flexibility, balance, and active recovery.",
+      "category": "Mobility",
+      "trackingMode": "GUIDED",
+      "targetDurationMinutes": 30,
+      "exercises": []
+    },
+    {
+      "refKey": "cvx",
+      "name": "CVX",
+      "description": "Weighted cardio intervals using a single light dumbbell to elevate heart rate and core stability.",
+      "category": "Cardio",
+      "trackingMode": "GUIDED",
+      "targetDurationMinutes": 30,
+      "exercises": []
+    },
+    {
+      "refKey": "dynamix",
+      "name": "Dynamix",
+      "description": "Active recovery combining dynamic stretching, core activation, and joint mobility.",
+      "category": "Mobility",
+      "trackingMode": "GUIDED",
+      "targetDurationMinutes": 30,
+      "exercises": []
+    }
+  ],
+  "programs": [
+    {
+      "name": "P90X3 Elite Block",
+      "description": "4-week post-90-day elite progression pairing Complex Upper/Lower 5-move P.A.P. circuits with Ab Ripper X3 add-ons.",
+      "structureType": "MULTI_WEEK_SCHEDULE",
+      "phaseBlocks": [
+        {
+          "blockName": "Elite Complex Block",
+          "repeatWeeks": 3,
+          "weekDays": [
+            {
+              "dayOffset": 0,
+              "routineRef": "complex-upper",
+              "fallbackTitle": "Complex Upper",
+              "isRestDay": false,
+              "sessions": [
+                {
+                  "routineRef": "complex-upper",
+                  "fallbackTitle": "Complex Upper",
+                  "label": "Main"
+                },
+                {
+                  "routineRef": "ab-ripper-x3",
+                  "fallbackTitle": "Ab Ripper X3",
+                  "label": "Add-on",
+                  "notes": "15m core finisher"
+                }
+              ]
+            },
+            {
+              "dayOffset": 1,
+              "routineRef": "mmx",
+              "fallbackTitle": "MMX",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 2,
+              "routineRef": "complex-lower",
+              "fallbackTitle": "Complex Lower",
+              "isRestDay": false,
+              "sessions": [
+                {
+                  "routineRef": "complex-lower",
+                  "fallbackTitle": "Complex Lower",
+                  "label": "Main"
+                },
+                {
+                  "routineRef": "ab-ripper-x3",
+                  "fallbackTitle": "Ab Ripper X3",
+                  "label": "Add-on",
+                  "notes": "15m core finisher"
+                }
+              ]
+            },
+            {
+              "dayOffset": 3,
+              "routineRef": "x3-yoga",
+              "fallbackTitle": "X3 Yoga",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 4,
+              "routineRef": "complex-upper",
+              "fallbackTitle": "Complex Upper",
+              "isRestDay": false,
+              "sessions": [
+                {
+                  "routineRef": "complex-upper",
+                  "fallbackTitle": "Complex Upper",
+                  "label": "Main"
+                },
+                {
+                  "routineRef": "ab-ripper-x3",
+                  "fallbackTitle": "Ab Ripper X3",
+                  "label": "Add-on",
+                  "notes": "15m core finisher"
+                }
+              ]
+            },
+            {
+              "dayOffset": 5,
+              "routineRef": "cvx",
+              "fallbackTitle": "CVX",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 6,
+              "routineRef": "dynamix",
+              "fallbackTitle": "Dynamix",
+              "isRestDay": false,
+              "notes": "Active recovery or rest"
+            }
+          ]
+        },
+        {
+          "blockName": "Elite Transition Week",
+          "repeatWeeks": 1,
+          "weekDays": [
+            {
+              "dayOffset": 0,
+              "routineRef": "dynamix",
+              "fallbackTitle": "Dynamix",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 1,
+              "routineRef": "x3-yoga",
+              "fallbackTitle": "X3 Yoga",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 2,
+              "routineRef": "cvx",
+              "fallbackTitle": "CVX",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 3,
+              "routineRef": "dynamix",
+              "fallbackTitle": "Dynamix",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 4,
+              "routineRef": "mmx",
+              "fallbackTitle": "MMX",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 5,
+              "routineRef": "x3-yoga",
+              "fallbackTitle": "X3 Yoga",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 6,
+              "isRestDay": true,
+              "fallbackTitle": "Rest Day"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

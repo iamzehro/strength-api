@@ -1,0 +1,2335 @@
+{
+  "format": "strength.bundle",
+  "schemaVersion": 1,
+  "exercises": [],
+  "routines": [
+    {
+      "refKey": "chest-back",
+      "name": "Chest & Back",
+      "description": "Two 12-exercise rounds alternating push-ups and pull-up/row variations for chest and back hypertrophy.",
+      "category": "Upper Body",
+      "trackingMode": "STRENGTH",
+      "exercises": [
+        {
+          "exerciseName": "Push-Up",
+          "note": "Round 1 & Round 2 — Standard shoulder-width push-ups.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 15,
+              "targetRepsMax": 25
+            },
+            {
+              "setType": "WORKING",
+              "reps": 15,
+              "targetRepsMax": 25
+            }
+          ]
+        },
+        {
+          "exerciseName": "Wide-Grip Pull-Up",
+          "note": "Round 1 & Round 2 — Wide Front Pull-Ups; use band/chair assist as needed.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            }
+          ]
+        },
+        {
+          "exerciseName": "Close-Grip Push-Up",
+          "note": "Round 1 & Round 2 — Military Push-Ups with elbows tucked tight to ribs.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 15,
+              "targetRepsMax": 25
+            },
+            {
+              "setType": "WORKING",
+              "reps": 15,
+              "targetRepsMax": 25
+            }
+          ]
+        },
+        {
+          "exerciseName": "Chin-Up",
+          "note": "Round 1 & Round 2 — Reverse Grip Chin-Ups (supinated grip).",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            }
+          ]
+        },
+        {
+          "exerciseName": "Wide Fly Push-Up",
+          "note": "Round 1 & Round 2 — Extra-wide hand placement targeting outer pecs.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 15,
+              "targetRepsMax": 25
+            },
+            {
+              "setType": "WORKING",
+              "reps": 15,
+              "targetRepsMax": 25
+            }
+          ]
+        },
+        {
+          "exerciseName": "Close-Grip Pull-Up",
+          "note": "Round 1 & Round 2 — Closed Grip Overhand Pull-Ups.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            }
+          ]
+        },
+        {
+          "exerciseName": "Decline Push-Up",
+          "note": "Round 1 & Round 2 — Feet elevated on chair or bench.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 20
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 20
+            }
+          ]
+        },
+        {
+          "exerciseName": "Dumbbell Bent-Over Row",
+          "note": "Round 1 & Round 2 — Heavy Pants: bent-over double dumbbell pull to hips.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            }
+          ]
+        },
+        {
+          "exerciseName": "Diamond Push-Up",
+          "note": "Round 1 & Round 2 — Hands together forming a diamond under sternum.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 20
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 20
+            }
+          ]
+        },
+        {
+          "exerciseName": "Single-Arm Dumbbell Row",
+          "note": "Round 1 & Round 2 — Lawnmowers: per side, staggered stance.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            }
+          ]
+        },
+        {
+          "exerciseName": "Dive Bomber Push-Up",
+          "note": "Round 1 & Round 2 — Swoop chest forward and reverse back through.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            }
+          ]
+        },
+        {
+          "exerciseName": "Bent-Over Dumbbell Rear Delt Fly",
+          "note": "Round 1 & Round 2 — Back Flys: hinge torso flat and squeeze upper back.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 15
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "refKey": "shoulders-arms",
+      "name": "Shoulders & Arms",
+      "description": "Five alternating shoulder, biceps, and triceps tri-sets performed for two rounds each.",
+      "category": "Upper Body",
+      "trackingMode": "STRENGTH",
+      "exercises": [
+        {
+          "exerciseName": "Arnold Press",
+          "note": "Alternating Shoulder Press — 2 rounds.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 12
+            }
+          ],
+          "groupKey": "sa-1",
+          "groupName": "Tri-Set 1: Press / Curl / Kickback",
+          "betweenExerciseRestSeconds": 15
+        },
+        {
+          "exerciseName": "Open-Arm Curl",
+          "note": "In & Out Bicep Curls — alternate standard and wide open-arm reps.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 12
+            }
+          ],
+          "groupKey": "sa-1",
+          "groupName": "Tri-Set 1: Press / Curl / Kickback",
+          "betweenExerciseRestSeconds": 15
+        },
+        {
+          "exerciseName": "Overhead Dumbbell Tricep Extension",
+          "note": "Two-arm overhead extension — 2 rounds.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 15
+            }
+          ],
+          "groupKey": "sa-1",
+          "groupName": "Tri-Set 1: Press / Curl / Kickback",
+          "betweenExerciseRestSeconds": 15
+        },
+        {
+          "exerciseName": "Swimmer's Press",
+          "note": "Deep Swimmer's Press — curl into rotating overhead press.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 12
+            }
+          ],
+          "groupKey": "sa-2",
+          "groupName": "Tri-Set 2: Swimmer / Concentration / Kickback",
+          "betweenExerciseRestSeconds": 15
+        },
+        {
+          "exerciseName": "Concentration Curl",
+          "note": "Full Supination Concentration Curls — per arm.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 12
+            }
+          ],
+          "groupKey": "sa-2",
+          "groupName": "Tri-Set 2: Swimmer / Concentration / Kickback",
+          "betweenExerciseRestSeconds": 15
+        },
+        {
+          "exerciseName": "Dumbbell Tricep Kickback",
+          "note": "Flip-Grip Twist Tricep Kickback — rotate palms up at peak.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            }
+          ],
+          "groupKey": "sa-2",
+          "groupName": "Tri-Set 2: Swimmer / Concentration / Kickback",
+          "betweenExerciseRestSeconds": 15
+        },
+        {
+          "exerciseName": "Seated Two-Angle Shoulder Fly",
+          "note": "Alternate upright lateral raises and forward-hinge rear flys.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 15
+            }
+          ],
+          "groupKey": "sa-3",
+          "groupName": "Tri-Set 3: Two-Angle / Cohen / Skull",
+          "betweenExerciseRestSeconds": 15
+        },
+        {
+          "exerciseName": "Crouching Cohen Curl",
+          "note": "Squat low and curl inside knees without swinging.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 12
+            }
+          ],
+          "groupKey": "sa-3",
+          "groupName": "Tri-Set 3: Two-Angle / Cohen / Skull",
+          "betweenExerciseRestSeconds": 15
+        },
+        {
+          "exerciseName": "Lying Dumbbell Tricep Rollback",
+          "note": "Lying-Down Tricep Extensions on bench or floor.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            }
+          ],
+          "groupKey": "sa-3",
+          "groupName": "Tri-Set 3: Two-Angle / Cohen / Skull",
+          "betweenExerciseRestSeconds": 15
+        },
+        {
+          "exerciseName": "Dumbbell Upright Row",
+          "note": "Bonus Round: keep dumbbells close to torso, elbows high.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 12
+            }
+          ],
+          "groupKey": "sa-4",
+          "groupName": "Tri-Set 4: Upright / Static / Dip",
+          "betweenExerciseRestSeconds": 15
+        },
+        {
+          "exerciseName": "Static Arm Curl",
+          "note": "Hold one arm at 90 degrees while curling 4 reps per side x 2.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 16,
+              "targetRepsMax": 16
+            },
+            {
+              "setType": "WORKING",
+              "reps": 16,
+              "targetRepsMax": 16
+            }
+          ],
+          "groupKey": "sa-4",
+          "groupName": "Tri-Set 4: Upright / Static / Dip",
+          "betweenExerciseRestSeconds": 15
+        },
+        {
+          "exerciseName": "Bench Dip",
+          "note": "Chair/Bench Dips — elevate feet for added challenge.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 15,
+              "targetRepsMax": 25
+            },
+            {
+              "setType": "WORKING",
+              "reps": 15,
+              "targetRepsMax": 25
+            }
+          ],
+          "groupKey": "sa-4",
+          "groupName": "Tri-Set 4: Upright / Static / Dip",
+          "betweenExerciseRestSeconds": 15
+        },
+        {
+          "exerciseName": "Scarecrow",
+          "note": "Bonus Round: raise to 90-90 goalpost, externally rotate.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 12
+            }
+          ],
+          "groupKey": "sa-5",
+          "groupName": "Tri-Set 5: Scarecrow / Locomotive / Tri-Rise",
+          "betweenExerciseRestSeconds": 15
+        },
+        {
+          "exerciseName": "Congdon Locomotives",
+          "note": "Alternating piston-style curls at steady tempo.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 20,
+              "targetRepsMax": 40
+            },
+            {
+              "setType": "WORKING",
+              "reps": 20,
+              "targetRepsMax": 40
+            }
+          ],
+          "groupKey": "sa-5",
+          "groupName": "Tri-Set 5: Scarecrow / Locomotive / Tri-Rise",
+          "betweenExerciseRestSeconds": 15
+        },
+        {
+          "exerciseName": "Side Tri-Rise",
+          "note": "Side-lying single-arm tricep push-up — per side.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 15
+            }
+          ],
+          "groupKey": "sa-5",
+          "groupName": "Tri-Set 5: Scarecrow / Locomotive / Tri-Rise",
+          "betweenExerciseRestSeconds": 15
+        }
+      ]
+    },
+    {
+      "refKey": "legs-back",
+      "name": "Legs & Back",
+      "description": "High-volume lower-body strength and unilateral balance paired with pull-up and chin-up sets.",
+      "category": "Lower Body",
+      "trackingMode": "STRENGTH",
+      "exercises": [
+        {
+          "exerciseName": "Bodyweight Lunge",
+          "note": "Balanced Lunges — hold front lunge and pulse/step cleanly per leg.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 20,
+              "targetRepsMax": 24
+            },
+            {
+              "setType": "WORKING",
+              "reps": 20,
+              "targetRepsMax": 24
+            }
+          ]
+        },
+        {
+          "exerciseName": "Calf-Raise Squat",
+          "note": "Drop into deep squat, press up onto toes at the top.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 20,
+              "targetRepsMax": 25
+            },
+            {
+              "setType": "WORKING",
+              "reps": 20,
+              "targetRepsMax": 25
+            }
+          ]
+        },
+        {
+          "exerciseName": "Chin-Up",
+          "note": "Reverse Grip Chin-Ups.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            }
+          ]
+        },
+        {
+          "exerciseName": "Pistol Squat",
+          "note": "Super Skaters / Single-Leg Squats — use light touch for balance as needed.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            }
+          ]
+        },
+        {
+          "exerciseName": "Wall Sit",
+          "note": "Hold 90-degree knee bend with back flat against wall (up to 90s).",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "durationSeconds": 60
+            },
+            {
+              "setType": "WORKING",
+              "durationSeconds": 60
+            }
+          ]
+        },
+        {
+          "exerciseName": "Wide-Grip Pull-Up",
+          "note": "Wide Front Pull-Ups.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            }
+          ]
+        },
+        {
+          "exerciseName": "Dumbbell Step-Up",
+          "note": "Step-Back Lunges / Step-Ups onto bench or chair.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 16
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 16
+            }
+          ]
+        },
+        {
+          "exerciseName": "Bodyweight Lateral Lunge",
+          "note": "Alternating Side Lunges — sit hips back.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 16,
+              "targetRepsMax": 20
+            },
+            {
+              "setType": "WORKING",
+              "reps": 16,
+              "targetRepsMax": 20
+            }
+          ]
+        },
+        {
+          "exerciseName": "Switch-Grip Pull-Up",
+          "note": "Alternate mixed grip every 2 reps.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            }
+          ]
+        },
+        {
+          "exerciseName": "Single-Leg Dumbbell Calf Raise",
+          "note": "Single-Leg Calf Raises — full stretch at bottom.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 15,
+              "targetRepsMax": 25
+            },
+            {
+              "setType": "WORKING",
+              "reps": 15,
+              "targetRepsMax": 25
+            }
+          ]
+        },
+        {
+          "exerciseName": "Single-Leg Dumbbell Romanian Deadlift",
+          "note": "Deadlift Squat / Single-Leg RDL — tap floor softly.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 15
+            }
+          ]
+        },
+        {
+          "exerciseName": "Sneaky Lunge",
+          "note": "Stay low across forward-back lunge walk.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 20,
+              "targetRepsMax": 20
+            },
+            {
+              "setType": "WORKING",
+              "reps": 20,
+              "targetRepsMax": 20
+            }
+          ]
+        },
+        {
+          "exerciseName": "Close-Grip Pull-Up",
+          "note": "Closed Grip Overhand Pull-Ups.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            }
+          ]
+        },
+        {
+          "exerciseName": "Bodyweight Squat",
+          "note": "80/20 Siebers Speed Squats — load 80% weight on lead leg per side.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 25,
+              "targetRepsMax": 30
+            },
+            {
+              "setType": "WORKING",
+              "reps": 25,
+              "targetRepsMax": 30
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "refKey": "chest-shoulders-triceps",
+      "name": "Chest, Shoulders & Triceps",
+      "description": "Phase 2 push specialization targeting chest, anterior/lateral deltoids, and triceps.",
+      "category": "Upper Body",
+      "trackingMode": "STRENGTH",
+      "exercises": [
+        {
+          "exerciseName": "Push-Up",
+          "note": "Slow-Motion 3-in-1 Push-Ups (4-second eccentric, hold, press).",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 15
+            }
+          ]
+        },
+        {
+          "exerciseName": "Staggered Push-Up",
+          "note": "In-and-Out Push-Ups — alternate wide and narrow hand width.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 16,
+              "targetRepsMax": 20
+            },
+            {
+              "setType": "WORKING",
+              "reps": 16,
+              "targetRepsMax": 20
+            }
+          ]
+        },
+        {
+          "exerciseName": "Pike Push-Up",
+          "note": "Pike Presses — hinge into inverted V to load shoulders.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            }
+          ]
+        },
+        {
+          "exerciseName": "Side-to-Side Push-Up",
+          "note": "Walk hands laterally between reps.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 14,
+              "targetRepsMax": 20
+            },
+            {
+              "setType": "WORKING",
+              "reps": 14,
+              "targetRepsMax": 20
+            }
+          ]
+        },
+        {
+          "exerciseName": "One-Arm Medicine Ball Push-Up",
+          "note": "Offset hand on medicine ball or basketball; roll across.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 16
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 16
+            }
+          ]
+        },
+        {
+          "exerciseName": "Scarecrow",
+          "note": "Control external rotation at 90 degrees.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 15
+            }
+          ]
+        },
+        {
+          "exerciseName": "Dumbbell Tricep Kickback",
+          "note": "Pause 1 second at full elbow extension.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 15
+            }
+          ]
+        },
+        {
+          "exerciseName": "Side Tri-Rise",
+          "note": "Per side — keep top hand pressing cleanly.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 15
+            }
+          ]
+        },
+        {
+          "exerciseName": "Pour Fly",
+          "note": "Empty-can lateral raise — keep traps relaxed.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 15
+            }
+          ]
+        },
+        {
+          "exerciseName": "Plyometric Push-up",
+          "note": "Clap / explosive push-up.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            }
+          ]
+        },
+        {
+          "exerciseName": "Bench Dip",
+          "note": "Floor or Chair Dips.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 15,
+              "targetRepsMax": 25
+            },
+            {
+              "setType": "WORKING",
+              "reps": 15,
+              "targetRepsMax": 25
+            }
+          ]
+        },
+        {
+          "exerciseName": "Tricep Push-Up on Dumbbells",
+          "note": "Hands on hex dumbbells, elbows tight.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 18
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 18
+            }
+          ]
+        },
+        {
+          "exerciseName": "Lying Dumbbell Tricep Rollback",
+          "note": "Keep upper arms vertical.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 15
+            }
+          ]
+        },
+        {
+          "exerciseName": "Close-Grip Push-Up",
+          "note": "3-Way / Military Push-Up finisher.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 15,
+              "targetRepsMax": 20
+            },
+            {
+              "setType": "WORKING",
+              "reps": 15,
+              "targetRepsMax": 20
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "refKey": "back-biceps",
+      "name": "Back & Biceps",
+      "description": "Phase 2 pull specialization alternating vertical/horizontal back pulls with targeted bicep curls.",
+      "category": "Upper Body",
+      "trackingMode": "STRENGTH",
+      "exercises": [
+        {
+          "exerciseName": "Wide-Grip Pull-Up",
+          "note": "Wide Front Pull-Ups.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            }
+          ]
+        },
+        {
+          "exerciseName": "Single-Arm Dumbbell Row",
+          "note": "Lawnmowers — pull dumbbell toward hip.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            }
+          ]
+        },
+        {
+          "exerciseName": "EZ-Bar 21s",
+          "note": "21s (use dumbbells or EZ-bar: 7 bottom, 7 top, 7 full ROM).",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 21,
+              "targetRepsMax": 21
+            },
+            {
+              "setType": "WORKING",
+              "reps": 21,
+              "targetRepsMax": 21
+            }
+          ]
+        },
+        {
+          "exerciseName": "Cross-Body Hammer Curl",
+          "note": "Cross-Body Curls across chest.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 16
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 16
+            }
+          ]
+        },
+        {
+          "exerciseName": "Switch-Grip Pull-Up",
+          "note": "Switch-Grip Pull-Ups.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            }
+          ]
+        },
+        {
+          "exerciseName": "Dumbbell Bent-Over Row",
+          "note": "Heavy Pants — keep lumbar spine neutral.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            }
+          ]
+        },
+        {
+          "exerciseName": "Open-Arm Curl",
+          "note": "Wide-Angle Curls.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 12
+            }
+          ]
+        },
+        {
+          "exerciseName": "Static Arm Curl",
+          "note": "Static Arm Curls — 4x4 alternating hold.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 16,
+              "targetRepsMax": 16
+            },
+            {
+              "setType": "WORKING",
+              "reps": 16,
+              "targetRepsMax": 16
+            }
+          ]
+        },
+        {
+          "exerciseName": "Corn Cob Pull-Up",
+          "note": "Pull chin to bar, shift side-to-side across bar.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 10
+            }
+          ]
+        },
+        {
+          "exerciseName": "Vaulter Pull-Up",
+          "note": "Staggered grip pull-ups; swap hands halfway.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 10
+            }
+          ]
+        },
+        {
+          "exerciseName": "Crouching Cohen Curl",
+          "note": "Deep squat strict curls.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 12
+            }
+          ]
+        },
+        {
+          "exerciseName": "Congdon Locomotives",
+          "note": "Alternating continuous curls.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 20,
+              "targetRepsMax": 40
+            },
+            {
+              "setType": "WORKING",
+              "reps": 20,
+              "targetRepsMax": 40
+            }
+          ]
+        },
+        {
+          "exerciseName": "Strip-Set Curl",
+          "note": "4 rounds of 8 reps dropping weight each set (no rest).",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 32,
+              "targetRepsMax": 32
+            }
+          ]
+        },
+        {
+          "exerciseName": "Bent-Over Dumbbell Rear Delt Fly",
+          "note": "Back Flys — finish upper back.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 15
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "refKey": "ab-ripper-x",
+      "name": "Ab Ripper X",
+      "description": "11-move, 339-rep core finisher paired 3x/week with resistance workouts.",
+      "category": "Core",
+      "trackingMode": "STRENGTH",
+      "exercises": [
+        {
+          "exerciseName": "In & Out",
+          "note": "Balance on sit bones, tuck knees to chest and extend.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 15,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 25
+            }
+          ]
+        },
+        {
+          "exerciseName": "Seated Bicycle",
+          "note": "25 forward + 25 reverse seated bicycle pedaling.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 15,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 50
+            }
+          ]
+        },
+        {
+          "exerciseName": "Crunchy Frog",
+          "note": "Extend arms and legs out, crunch together hugging shins.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 15,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 25
+            }
+          ]
+        },
+        {
+          "exerciseName": "Wide-Leg Sit-Up",
+          "note": "Crossed/Wide-Leg Sit-Ups — reach opposite elbow to knee.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 15,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 25
+            }
+          ]
+        },
+        {
+          "exerciseName": "Fifer Scissors",
+          "note": "Hold straight-leg scissor position for 2 count each rep.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 15,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 25
+            }
+          ]
+        },
+        {
+          "exerciseName": "Hip Rock & Raise",
+          "note": "Soles together, rock hips up off mat.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 15,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 25
+            }
+          ]
+        },
+        {
+          "exerciseName": "Pulse Up",
+          "note": "Heels to the Heavens — vertical hip lift.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 15,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 25
+            }
+          ]
+        },
+        {
+          "exerciseName": "V-Up Roll-Up",
+          "note": "Roll into V-Up, lower, then sit up reaching past toes.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 15,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 25
+            }
+          ]
+        },
+        {
+          "exerciseName": "Oblique V-Up",
+          "note": "25 per side — crunch elbow toward knees on side.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 15,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 25
+            }
+          ]
+        },
+        {
+          "exerciseName": "Leg Climb",
+          "note": "12 per leg — climb hands up extended vertical leg.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 15,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 24
+            }
+          ]
+        },
+        {
+          "exerciseName": "Russian Twist",
+          "note": "Mason Twist — 40 brisk torso rotations with heels elevated.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 0,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 40
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "refKey": "plyometrics",
+      "name": "Plyometrics",
+      "description": "Jump-training athletic conditioning: jump squats, run stance squats, rockstar hops, and interval agility blocks.",
+      "category": "Cardio",
+      "trackingMode": "GUIDED",
+      "targetDurationMinutes": 58,
+      "exercises": []
+    },
+    {
+      "refKey": "yoga-x",
+      "name": "Yoga X",
+      "description": "90-minute power vinyasa flow combining sun salutations, warrior sequences, balance postures, core, and deep stretching.",
+      "category": "Mobility",
+      "trackingMode": "GUIDED",
+      "targetDurationMinutes": 92,
+      "exercises": []
+    },
+    {
+      "refKey": "kenpo-x",
+      "name": "Kenpo X",
+      "description": "High-energy martial arts cardio combinations mixing punches, blocks, elbows, and kicks.",
+      "category": "Cardio",
+      "trackingMode": "GUIDED",
+      "targetDurationMinutes": 55,
+      "exercises": []
+    },
+    {
+      "refKey": "core-synergistics",
+      "name": "Core Synergistics",
+      "description": "Total-body functional core integration combining plank variations, prisoner squats, lunges, and rotational stabilization.",
+      "category": "Core",
+      "trackingMode": "GUIDED",
+      "targetDurationMinutes": 57,
+      "exercises": []
+    },
+    {
+      "refKey": "cardio-x",
+      "name": "Cardio X",
+      "description": "43-minute low-impact fat-burning blend of yoga warm-up, kenpo combos, plyometrics, and core synergistics.",
+      "category": "Cardio",
+      "trackingMode": "GUIDED",
+      "targetDurationMinutes": 43,
+      "exercises": []
+    },
+    {
+      "refKey": "x-stretch",
+      "name": "X Stretch",
+      "description": "Head-to-toe active recovery mobility routine targeting hamstrings, hips, shoulders, and thoracic spine.",
+      "category": "Mobility",
+      "trackingMode": "GUIDED",
+      "targetDurationMinutes": 58,
+      "exercises": []
+    }
+  ],
+  "programs": [
+    {
+      "name": "P90X Doubles",
+      "description": "High-volume P90X schedule layering AM Cardio X sessions (3x/wk in Phase 2, 4x/wk in Phase 3) over the full Classic split.",
+      "structureType": "MULTI_WEEK_SCHEDULE",
+      "phaseBlocks": [
+        {
+          "blockName": "Phase 1: Classic Base",
+          "repeatWeeks": 3,
+          "weekDays": [
+            {
+              "dayOffset": 0,
+              "routineRef": "chest-back",
+              "fallbackTitle": "Chest & Back",
+              "isRestDay": false,
+              "sessions": [
+                {
+                  "routineRef": "chest-back",
+                  "fallbackTitle": "Chest & Back",
+                  "label": "Main"
+                },
+                {
+                  "routineRef": "ab-ripper-x",
+                  "fallbackTitle": "Ab Ripper X",
+                  "label": "Add-on",
+                  "notes": "16m core finisher"
+                }
+              ]
+            },
+            {
+              "dayOffset": 1,
+              "routineRef": "plyometrics",
+              "fallbackTitle": "Plyometrics",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 2,
+              "routineRef": "shoulders-arms",
+              "fallbackTitle": "Shoulders & Arms",
+              "isRestDay": false,
+              "sessions": [
+                {
+                  "routineRef": "shoulders-arms",
+                  "fallbackTitle": "Shoulders & Arms",
+                  "label": "Main"
+                },
+                {
+                  "routineRef": "ab-ripper-x",
+                  "fallbackTitle": "Ab Ripper X",
+                  "label": "Add-on",
+                  "notes": "16m core finisher"
+                }
+              ]
+            },
+            {
+              "dayOffset": 3,
+              "routineRef": "yoga-x",
+              "fallbackTitle": "Yoga X",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 4,
+              "routineRef": "legs-back",
+              "fallbackTitle": "Legs & Back",
+              "isRestDay": false,
+              "sessions": [
+                {
+                  "routineRef": "legs-back",
+                  "fallbackTitle": "Legs & Back",
+                  "label": "Main"
+                },
+                {
+                  "routineRef": "ab-ripper-x",
+                  "fallbackTitle": "Ab Ripper X",
+                  "label": "Add-on",
+                  "notes": "16m core finisher"
+                }
+              ]
+            },
+            {
+              "dayOffset": 5,
+              "routineRef": "kenpo-x",
+              "fallbackTitle": "Kenpo X",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 6,
+              "routineRef": "x-stretch",
+              "fallbackTitle": "X Stretch",
+              "isRestDay": false,
+              "notes": "Active recovery stretch or full rest day"
+            }
+          ]
+        },
+        {
+          "blockName": "Recovery Week 1",
+          "repeatWeeks": 1,
+          "weekDays": [
+            {
+              "dayOffset": 0,
+              "routineRef": "yoga-x",
+              "fallbackTitle": "Yoga X",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 1,
+              "routineRef": "core-synergistics",
+              "fallbackTitle": "Core Synergistics",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 2,
+              "routineRef": "kenpo-x",
+              "fallbackTitle": "Kenpo X",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 3,
+              "routineRef": "x-stretch",
+              "fallbackTitle": "X Stretch",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 4,
+              "routineRef": "core-synergistics",
+              "fallbackTitle": "Core Synergistics",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 5,
+              "routineRef": "yoga-x",
+              "fallbackTitle": "Yoga X",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 6,
+              "isRestDay": true,
+              "fallbackTitle": "Rest Day",
+              "notes": "Full rest day or light X Stretch"
+            }
+          ]
+        },
+        {
+          "blockName": "Phase 2: 3x/wk AM Cardio Doubles",
+          "repeatWeeks": 3,
+          "weekDays": [
+            {
+              "dayOffset": 0,
+              "routineRef": "cardio-x",
+              "fallbackTitle": "Cardio X",
+              "isRestDay": false,
+              "sessions": [
+                {
+                  "routineRef": "cardio-x",
+                  "fallbackTitle": "Cardio X",
+                  "label": "AM",
+                  "notes": "Morning cardio"
+                },
+                {
+                  "routineRef": "chest-shoulders-triceps",
+                  "fallbackTitle": "Chest, Shoulders & Triceps",
+                  "label": "PM"
+                },
+                {
+                  "routineRef": "ab-ripper-x",
+                  "fallbackTitle": "Ab Ripper X",
+                  "label": "Add-on"
+                }
+              ]
+            },
+            {
+              "dayOffset": 1,
+              "routineRef": "plyometrics",
+              "fallbackTitle": "Plyometrics",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 2,
+              "routineRef": "cardio-x",
+              "fallbackTitle": "Cardio X",
+              "isRestDay": false,
+              "sessions": [
+                {
+                  "routineRef": "cardio-x",
+                  "fallbackTitle": "Cardio X",
+                  "label": "AM",
+                  "notes": "Morning cardio"
+                },
+                {
+                  "routineRef": "back-biceps",
+                  "fallbackTitle": "Back & Biceps",
+                  "label": "PM"
+                },
+                {
+                  "routineRef": "ab-ripper-x",
+                  "fallbackTitle": "Ab Ripper X",
+                  "label": "Add-on"
+                }
+              ]
+            },
+            {
+              "dayOffset": 3,
+              "routineRef": "yoga-x",
+              "fallbackTitle": "Yoga X",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 4,
+              "routineRef": "cardio-x",
+              "fallbackTitle": "Cardio X",
+              "isRestDay": false,
+              "sessions": [
+                {
+                  "routineRef": "cardio-x",
+                  "fallbackTitle": "Cardio X",
+                  "label": "AM",
+                  "notes": "Morning cardio"
+                },
+                {
+                  "routineRef": "legs-back",
+                  "fallbackTitle": "Legs & Back",
+                  "label": "PM"
+                },
+                {
+                  "routineRef": "ab-ripper-x",
+                  "fallbackTitle": "Ab Ripper X",
+                  "label": "Add-on"
+                }
+              ]
+            },
+            {
+              "dayOffset": 5,
+              "routineRef": "kenpo-x",
+              "fallbackTitle": "Kenpo X",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 6,
+              "routineRef": "x-stretch",
+              "fallbackTitle": "X Stretch",
+              "isRestDay": false,
+              "notes": "Active recovery stretch or full rest day"
+            }
+          ]
+        },
+        {
+          "blockName": "Recovery Week 2",
+          "repeatWeeks": 1,
+          "weekDays": [
+            {
+              "dayOffset": 0,
+              "routineRef": "yoga-x",
+              "fallbackTitle": "Yoga X",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 1,
+              "routineRef": "core-synergistics",
+              "fallbackTitle": "Core Synergistics",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 2,
+              "routineRef": "kenpo-x",
+              "fallbackTitle": "Kenpo X",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 3,
+              "routineRef": "x-stretch",
+              "fallbackTitle": "X Stretch",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 4,
+              "routineRef": "core-synergistics",
+              "fallbackTitle": "Core Synergistics",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 5,
+              "routineRef": "yoga-x",
+              "fallbackTitle": "Yoga X",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 6,
+              "isRestDay": true,
+              "fallbackTitle": "Rest Day",
+              "notes": "Full rest day or light X Stretch"
+            }
+          ]
+        },
+        {
+          "blockName": "Phase 3 — Week 9 (4x/wk AM Cardio)",
+          "repeatWeeks": 1,
+          "weekDays": [
+            {
+              "dayOffset": 0,
+              "routineRef": "cardio-x",
+              "fallbackTitle": "Cardio X",
+              "isRestDay": false,
+              "sessions": [
+                {
+                  "routineRef": "cardio-x",
+                  "fallbackTitle": "Cardio X",
+                  "label": "AM",
+                  "notes": "Morning cardio"
+                },
+                {
+                  "routineRef": "chest-back",
+                  "fallbackTitle": "Chest & Back",
+                  "label": "PM"
+                },
+                {
+                  "routineRef": "ab-ripper-x",
+                  "fallbackTitle": "Ab Ripper X",
+                  "label": "Add-on"
+                }
+              ]
+            },
+            {
+              "dayOffset": 1,
+              "routineRef": "plyometrics",
+              "fallbackTitle": "Plyometrics",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 2,
+              "routineRef": "cardio-x",
+              "fallbackTitle": "Cardio X",
+              "isRestDay": false,
+              "sessions": [
+                {
+                  "routineRef": "cardio-x",
+                  "fallbackTitle": "Cardio X",
+                  "label": "AM",
+                  "notes": "Morning cardio"
+                },
+                {
+                  "routineRef": "shoulders-arms",
+                  "fallbackTitle": "Shoulders & Arms",
+                  "label": "PM"
+                },
+                {
+                  "routineRef": "ab-ripper-x",
+                  "fallbackTitle": "Ab Ripper X",
+                  "label": "Add-on"
+                }
+              ]
+            },
+            {
+              "dayOffset": 3,
+              "routineRef": "yoga-x",
+              "fallbackTitle": "Yoga X",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 4,
+              "routineRef": "cardio-x",
+              "fallbackTitle": "Cardio X",
+              "isRestDay": false,
+              "sessions": [
+                {
+                  "routineRef": "cardio-x",
+                  "fallbackTitle": "Cardio X",
+                  "label": "AM",
+                  "notes": "Morning cardio"
+                },
+                {
+                  "routineRef": "legs-back",
+                  "fallbackTitle": "Legs & Back",
+                  "label": "PM"
+                },
+                {
+                  "routineRef": "ab-ripper-x",
+                  "fallbackTitle": "Ab Ripper X",
+                  "label": "Add-on"
+                }
+              ]
+            },
+            {
+              "dayOffset": 5,
+              "routineRef": "cardio-x",
+              "fallbackTitle": "Cardio X",
+              "isRestDay": false,
+              "sessions": [
+                {
+                  "routineRef": "cardio-x",
+                  "fallbackTitle": "Cardio X",
+                  "label": "AM",
+                  "notes": "Morning cardio"
+                },
+                {
+                  "routineRef": "kenpo-x",
+                  "fallbackTitle": "Kenpo X",
+                  "label": "PM"
+                }
+              ]
+            },
+            {
+              "dayOffset": 6,
+              "routineRef": "x-stretch",
+              "fallbackTitle": "X Stretch",
+              "isRestDay": false,
+              "notes": "Active recovery stretch or full rest day"
+            }
+          ]
+        },
+        {
+          "blockName": "Phase 3 — Week 10 (4x/wk AM Cardio)",
+          "repeatWeeks": 1,
+          "weekDays": [
+            {
+              "dayOffset": 0,
+              "routineRef": "cardio-x",
+              "fallbackTitle": "Cardio X",
+              "isRestDay": false,
+              "sessions": [
+                {
+                  "routineRef": "cardio-x",
+                  "fallbackTitle": "Cardio X",
+                  "label": "AM",
+                  "notes": "Morning cardio"
+                },
+                {
+                  "routineRef": "chest-shoulders-triceps",
+                  "fallbackTitle": "Chest, Shoulders & Triceps",
+                  "label": "PM"
+                },
+                {
+                  "routineRef": "ab-ripper-x",
+                  "fallbackTitle": "Ab Ripper X",
+                  "label": "Add-on"
+                }
+              ]
+            },
+            {
+              "dayOffset": 1,
+              "routineRef": "plyometrics",
+              "fallbackTitle": "Plyometrics",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 2,
+              "routineRef": "cardio-x",
+              "fallbackTitle": "Cardio X",
+              "isRestDay": false,
+              "sessions": [
+                {
+                  "routineRef": "cardio-x",
+                  "fallbackTitle": "Cardio X",
+                  "label": "AM",
+                  "notes": "Morning cardio"
+                },
+                {
+                  "routineRef": "back-biceps",
+                  "fallbackTitle": "Back & Biceps",
+                  "label": "PM"
+                },
+                {
+                  "routineRef": "ab-ripper-x",
+                  "fallbackTitle": "Ab Ripper X",
+                  "label": "Add-on"
+                }
+              ]
+            },
+            {
+              "dayOffset": 3,
+              "routineRef": "yoga-x",
+              "fallbackTitle": "Yoga X",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 4,
+              "routineRef": "cardio-x",
+              "fallbackTitle": "Cardio X",
+              "isRestDay": false,
+              "sessions": [
+                {
+                  "routineRef": "cardio-x",
+                  "fallbackTitle": "Cardio X",
+                  "label": "AM",
+                  "notes": "Morning cardio"
+                },
+                {
+                  "routineRef": "legs-back",
+                  "fallbackTitle": "Legs & Back",
+                  "label": "PM"
+                },
+                {
+                  "routineRef": "ab-ripper-x",
+                  "fallbackTitle": "Ab Ripper X",
+                  "label": "Add-on"
+                }
+              ]
+            },
+            {
+              "dayOffset": 5,
+              "routineRef": "cardio-x",
+              "fallbackTitle": "Cardio X",
+              "isRestDay": false,
+              "sessions": [
+                {
+                  "routineRef": "cardio-x",
+                  "fallbackTitle": "Cardio X",
+                  "label": "AM",
+                  "notes": "Morning cardio"
+                },
+                {
+                  "routineRef": "kenpo-x",
+                  "fallbackTitle": "Kenpo X",
+                  "label": "PM"
+                }
+              ]
+            },
+            {
+              "dayOffset": 6,
+              "routineRef": "x-stretch",
+              "fallbackTitle": "X Stretch",
+              "isRestDay": false,
+              "notes": "Active recovery stretch or full rest day"
+            }
+          ]
+        },
+        {
+          "blockName": "Phase 3 — Week 11 (4x/wk AM Cardio)",
+          "repeatWeeks": 1,
+          "weekDays": [
+            {
+              "dayOffset": 0,
+              "routineRef": "cardio-x",
+              "fallbackTitle": "Cardio X",
+              "isRestDay": false,
+              "sessions": [
+                {
+                  "routineRef": "cardio-x",
+                  "fallbackTitle": "Cardio X",
+                  "label": "AM",
+                  "notes": "Morning cardio"
+                },
+                {
+                  "routineRef": "chest-back",
+                  "fallbackTitle": "Chest & Back",
+                  "label": "PM"
+                },
+                {
+                  "routineRef": "ab-ripper-x",
+                  "fallbackTitle": "Ab Ripper X",
+                  "label": "Add-on"
+                }
+              ]
+            },
+            {
+              "dayOffset": 1,
+              "routineRef": "plyometrics",
+              "fallbackTitle": "Plyometrics",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 2,
+              "routineRef": "cardio-x",
+              "fallbackTitle": "Cardio X",
+              "isRestDay": false,
+              "sessions": [
+                {
+                  "routineRef": "cardio-x",
+                  "fallbackTitle": "Cardio X",
+                  "label": "AM",
+                  "notes": "Morning cardio"
+                },
+                {
+                  "routineRef": "shoulders-arms",
+                  "fallbackTitle": "Shoulders & Arms",
+                  "label": "PM"
+                },
+                {
+                  "routineRef": "ab-ripper-x",
+                  "fallbackTitle": "Ab Ripper X",
+                  "label": "Add-on"
+                }
+              ]
+            },
+            {
+              "dayOffset": 3,
+              "routineRef": "yoga-x",
+              "fallbackTitle": "Yoga X",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 4,
+              "routineRef": "cardio-x",
+              "fallbackTitle": "Cardio X",
+              "isRestDay": false,
+              "sessions": [
+                {
+                  "routineRef": "cardio-x",
+                  "fallbackTitle": "Cardio X",
+                  "label": "AM",
+                  "notes": "Morning cardio"
+                },
+                {
+                  "routineRef": "legs-back",
+                  "fallbackTitle": "Legs & Back",
+                  "label": "PM"
+                },
+                {
+                  "routineRef": "ab-ripper-x",
+                  "fallbackTitle": "Ab Ripper X",
+                  "label": "Add-on"
+                }
+              ]
+            },
+            {
+              "dayOffset": 5,
+              "routineRef": "cardio-x",
+              "fallbackTitle": "Cardio X",
+              "isRestDay": false,
+              "sessions": [
+                {
+                  "routineRef": "cardio-x",
+                  "fallbackTitle": "Cardio X",
+                  "label": "AM",
+                  "notes": "Morning cardio"
+                },
+                {
+                  "routineRef": "kenpo-x",
+                  "fallbackTitle": "Kenpo X",
+                  "label": "PM"
+                }
+              ]
+            },
+            {
+              "dayOffset": 6,
+              "routineRef": "x-stretch",
+              "fallbackTitle": "X Stretch",
+              "isRestDay": false,
+              "notes": "Active recovery stretch or full rest day"
+            }
+          ]
+        },
+        {
+          "blockName": "Phase 3 — Week 12 (4x/wk AM Cardio)",
+          "repeatWeeks": 1,
+          "weekDays": [
+            {
+              "dayOffset": 0,
+              "routineRef": "cardio-x",
+              "fallbackTitle": "Cardio X",
+              "isRestDay": false,
+              "sessions": [
+                {
+                  "routineRef": "cardio-x",
+                  "fallbackTitle": "Cardio X",
+                  "label": "AM",
+                  "notes": "Morning cardio"
+                },
+                {
+                  "routineRef": "chest-shoulders-triceps",
+                  "fallbackTitle": "Chest, Shoulders & Triceps",
+                  "label": "PM"
+                },
+                {
+                  "routineRef": "ab-ripper-x",
+                  "fallbackTitle": "Ab Ripper X",
+                  "label": "Add-on"
+                }
+              ]
+            },
+            {
+              "dayOffset": 1,
+              "routineRef": "plyometrics",
+              "fallbackTitle": "Plyometrics",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 2,
+              "routineRef": "cardio-x",
+              "fallbackTitle": "Cardio X",
+              "isRestDay": false,
+              "sessions": [
+                {
+                  "routineRef": "cardio-x",
+                  "fallbackTitle": "Cardio X",
+                  "label": "AM",
+                  "notes": "Morning cardio"
+                },
+                {
+                  "routineRef": "back-biceps",
+                  "fallbackTitle": "Back & Biceps",
+                  "label": "PM"
+                },
+                {
+                  "routineRef": "ab-ripper-x",
+                  "fallbackTitle": "Ab Ripper X",
+                  "label": "Add-on"
+                }
+              ]
+            },
+            {
+              "dayOffset": 3,
+              "routineRef": "yoga-x",
+              "fallbackTitle": "Yoga X",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 4,
+              "routineRef": "cardio-x",
+              "fallbackTitle": "Cardio X",
+              "isRestDay": false,
+              "sessions": [
+                {
+                  "routineRef": "cardio-x",
+                  "fallbackTitle": "Cardio X",
+                  "label": "AM",
+                  "notes": "Morning cardio"
+                },
+                {
+                  "routineRef": "legs-back",
+                  "fallbackTitle": "Legs & Back",
+                  "label": "PM"
+                },
+                {
+                  "routineRef": "ab-ripper-x",
+                  "fallbackTitle": "Ab Ripper X",
+                  "label": "Add-on"
+                }
+              ]
+            },
+            {
+              "dayOffset": 5,
+              "routineRef": "cardio-x",
+              "fallbackTitle": "Cardio X",
+              "isRestDay": false,
+              "sessions": [
+                {
+                  "routineRef": "cardio-x",
+                  "fallbackTitle": "Cardio X",
+                  "label": "AM",
+                  "notes": "Morning cardio"
+                },
+                {
+                  "routineRef": "kenpo-x",
+                  "fallbackTitle": "Kenpo X",
+                  "label": "PM"
+                }
+              ]
+            },
+            {
+              "dayOffset": 6,
+              "routineRef": "x-stretch",
+              "fallbackTitle": "X Stretch",
+              "isRestDay": false,
+              "notes": "Active recovery stretch or full rest day"
+            }
+          ]
+        },
+        {
+          "blockName": "Final Recovery Week",
+          "repeatWeeks": 1,
+          "weekDays": [
+            {
+              "dayOffset": 0,
+              "routineRef": "yoga-x",
+              "fallbackTitle": "Yoga X",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 1,
+              "routineRef": "core-synergistics",
+              "fallbackTitle": "Core Synergistics",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 2,
+              "routineRef": "kenpo-x",
+              "fallbackTitle": "Kenpo X",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 3,
+              "routineRef": "x-stretch",
+              "fallbackTitle": "X Stretch",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 4,
+              "routineRef": "core-synergistics",
+              "fallbackTitle": "Core Synergistics",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 5,
+              "routineRef": "yoga-x",
+              "fallbackTitle": "Yoga X",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 6,
+              "isRestDay": true,
+              "fallbackTitle": "Rest Day",
+              "notes": "Full rest day or light X Stretch"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

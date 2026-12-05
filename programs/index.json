@@ -1,0 +1,242 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-05T00:00:00Z",
+  "programs": [
+    {
+      "id": "p90x-classic",
+      "name": "P90X Classic",
+      "description": "90-day 3-phase muscle confusion program combining upper/lower strength splits, Ab Ripper X add-ons, Plyometrics, Yoga X, and Kenpo X.",
+      "file": "p90x-classic.json",
+      "series": "P90X",
+      "variant": "Classic",
+      "structureType": "MULTI_WEEK_SCHEDULE",
+      "durationWeeks": 13,
+      "daysPerWeek": 6,
+      "sessionMinutes": "55-90m",
+      "difficulty": "Advanced",
+      "equipment": [
+        "Pull-Up Bar",
+        "Dumbbell",
+        "Yoga Mat"
+      ],
+      "tags": [
+        "Hypertrophy",
+        "Conditioning",
+        "90-Day",
+        "Home Gym"
+      ],
+      "routineCount": 11,
+      "version": 1
+    },
+    {
+      "id": "p90x-lean",
+      "name": "P90X Lean",
+      "description": "13-week fat-loss and cardiovascular conditioning P90X schedule prioritizing Core Synergistics and Cardio X alongside resistance training.",
+      "file": "p90x-lean.json",
+      "series": "P90X",
+      "variant": "Lean",
+      "structureType": "MULTI_WEEK_SCHEDULE",
+      "durationWeeks": 13,
+      "daysPerWeek": 6,
+      "sessionMinutes": "45-90m",
+      "difficulty": "Intermediate",
+      "equipment": [
+        "Pull-Up Bar",
+        "Dumbbell",
+        "Yoga Mat"
+      ],
+      "tags": [
+        "Fat Loss",
+        "Cardio",
+        "Core",
+        "90-Day"
+      ],
+      "routineCount": 10,
+      "version": 1
+    },
+    {
+      "id": "p90x-doubles",
+      "name": "P90X Doubles",
+      "description": "High-volume P90X variant layering morning Cardio X sessions (3x/wk in Phase 2, 4x/wk in Phase 3) onto the full Classic resistance calendar.",
+      "file": "p90x-doubles.json",
+      "series": "P90X",
+      "variant": "Doubles",
+      "structureType": "MULTI_WEEK_SCHEDULE",
+      "durationWeeks": 13,
+      "daysPerWeek": 6,
+      "sessionMinutes": "60-120m",
+      "difficulty": "Advanced",
+      "equipment": [
+        "Pull-Up Bar",
+        "Dumbbell",
+        "Yoga Mat"
+      ],
+      "tags": [
+        "Doubles",
+        "High Volume",
+        "Conditioning",
+        "90-Day"
+      ],
+      "routineCount": 12,
+      "version": 1
+    },
+    {
+      "id": "p90x2-classic",
+      "name": "P90X2 Classic",
+      "description": "13-week athletic performance progression moving from Foundation core/balance work to Strength hypertrophy and Post-Activation Potentiation (P.A.P.).",
+      "file": "p90x2-classic.json",
+      "series": "P90X2",
+      "variant": "Classic",
+      "structureType": "MULTI_WEEK_SCHEDULE",
+      "durationWeeks": 13,
+      "daysPerWeek": 6,
+      "sessionMinutes": "50-70m",
+      "difficulty": "Advanced",
+      "equipment": [
+        "Pull-Up Bar",
+        "Dumbbell",
+        "Stability Ball",
+        "Medicine Ball",
+        "Foam Roller"
+      ],
+      "tags": [
+        "Athletic",
+        "P.A.P.",
+        "Mobility",
+        "90-Day"
+      ],
+      "routineCount": 12,
+      "version": 1
+    },
+    {
+      "id": "p90x3-classic",
+      "name": "P90X3 Classic",
+      "description": "90-day 30-minute-a-day athletic program balancing Eccentric strength, The Challenge, Agility X, Triometrics, CVX, MMX, and X3 Yoga.",
+      "file": "p90x3-classic.json",
+      "series": "P90X3",
+      "variant": "Classic",
+      "structureType": "MULTI_WEEK_SCHEDULE",
+      "durationWeeks": 13,
+      "daysPerWeek": 6,
+      "sessionMinutes": "30m",
+      "difficulty": "Intermediate",
+      "equipment": [
+        "Pull-Up Bar",
+        "Dumbbell",
+        "Yoga Mat"
+      ],
+      "tags": [
+        "30-Min",
+        "Athletic",
+        "Balanced",
+        "90-Day"
+      ],
+      "routineCount": 16,
+      "version": 1
+    },
+    {
+      "id": "p90x3-lean",
+      "name": "P90X3 Lean",
+      "description": "13-week 30-minute toning and fat-loss P90X3 schedule emphasizing Accelerator, CVX, Pilates X, and X3 Yoga alongside resistance training.",
+      "file": "p90x3-lean.json",
+      "series": "P90X3",
+      "variant": "Lean",
+      "structureType": "MULTI_WEEK_SCHEDULE",
+      "durationWeeks": 13,
+      "daysPerWeek": 6,
+      "sessionMinutes": "30m",
+      "difficulty": "Intermediate",
+      "equipment": [
+        "Pull-Up Bar",
+        "Dumbbell",
+        "Yoga Mat"
+      ],
+      "tags": [
+        "30-Min",
+        "Fat Loss",
+        "Core",
+        "90-Day"
+      ],
+      "routineCount": 13,
+      "version": 1
+    },
+    {
+      "id": "p90x3-mass",
+      "name": "P90X3 Mass",
+      "description": "13-week hypertrophy-focused 30-minute P90X3 split maximizing Eccentric Upper, Eccentric Lower, The Challenge, and Incinerator.",
+      "file": "p90x3-mass.json",
+      "series": "P90X3",
+      "variant": "Mass",
+      "structureType": "MULTI_WEEK_SCHEDULE",
+      "durationWeeks": 13,
+      "daysPerWeek": 6,
+      "sessionMinutes": "30m",
+      "difficulty": "Advanced",
+      "equipment": [
+        "Pull-Up Bar",
+        "Dumbbell",
+        "Yoga Mat"
+      ],
+      "tags": [
+        "30-Min",
+        "Hypertrophy",
+        "Strength",
+        "90-Day"
+      ],
+      "routineCount": 14,
+      "version": 1
+    },
+    {
+      "id": "p90x3-doubles",
+      "name": "P90X3 Doubles",
+      "description": "13-week two-a-day P90X3 progression combining morning strength workouts with afternoon cardio and core doubles in Blocks 2 and 3.",
+      "file": "p90x3-doubles.json",
+      "series": "P90X3",
+      "variant": "Doubles",
+      "structureType": "MULTI_WEEK_SCHEDULE",
+      "durationWeeks": 13,
+      "daysPerWeek": 6,
+      "sessionMinutes": "30-60m",
+      "difficulty": "Advanced",
+      "equipment": [
+        "Pull-Up Bar",
+        "Dumbbell",
+        "Yoga Mat"
+      ],
+      "tags": [
+        "30-Min",
+        "Doubles",
+        "High Volume",
+        "90-Day"
+      ],
+      "routineCount": 16,
+      "version": 1
+    },
+    {
+      "id": "p90x3-elite",
+      "name": "P90X3 Elite Block",
+      "description": "4-week post-90-day elite block pairing 5-move Complex Upper and Complex Lower P.A.P. circuits with Ab Ripper X3 add-ons.",
+      "file": "p90x3-elite.json",
+      "series": "P90X3",
+      "variant": "Elite",
+      "structureType": "MULTI_WEEK_SCHEDULE",
+      "durationWeeks": 4,
+      "daysPerWeek": 6,
+      "sessionMinutes": "30-45m",
+      "difficulty": "Advanced",
+      "equipment": [
+        "Pull-Up Bar",
+        "Dumbbell",
+        "Yoga Mat"
+      ],
+      "tags": [
+        "Elite",
+        "P.A.P.",
+        "Complexes",
+        "4-Week"
+      ],
+      "routineCount": 7,
+      "version": 1
+    }
+  ]
+}
