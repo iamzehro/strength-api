@@ -1,0 +1,1218 @@
+{
+  "format": "strength.bundle",
+  "schemaVersion": 1,
+  "exercises": [
+    {
+      "name": "Dumbbell Squat",
+      "aliases": [
+        "DB Squat",
+        "Two-Dumbbell Squat"
+      ],
+      "bodyParts": [
+        "Legs"
+      ],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "targetMuscles": [
+        "Quadriceps",
+        "Gluteus Maximus"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Erector Spinae",
+        "Core"
+      ],
+      "primaryMovementPattern": "Squat",
+      "category": "Free Weights",
+      "difficulty": "Intermediate",
+      "mechanics": "Compound",
+      "trackingType": "WEIGHT_REPS",
+      "instructions": [
+        "Stand with feet shoulder-width apart holding a pair of dumbbells at your sides or racked at your shoulders.",
+        "Brace your core, push your hips back, and bend your knees until thighs are parallel to the floor.",
+        "Drive through your mid-foot and heels to stand tall while keeping your chest proud."
+      ],
+      "formCues": [
+        "Keep knees tracking in line with toes",
+        "Maintain a neutral spine throughout the descent",
+        "Drive hips forward smoothly to lockout without hyperextending"
+      ],
+      "commonMistakes": [
+        "Allowing knees to cave inward on the ascent",
+        "Rounding the lower back at the bottom of the squat"
+      ]
+    },
+    {
+      "name": "Dumbbell Reverse Lunge",
+      "aliases": [
+        "DB Reverse Lunge",
+        "Weighted Reverse Lunge"
+      ],
+      "bodyParts": [
+        "Legs"
+      ],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "targetMuscles": [
+        "Quadriceps",
+        "Gluteus Maximus"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Adductors",
+        "Core"
+      ],
+      "primaryMovementPattern": "Lunge",
+      "category": "Free Weights",
+      "difficulty": "Intermediate",
+      "mechanics": "Compound",
+      "trackingType": "WEIGHT_REPS",
+      "instructions": [
+        "Stand upright holding dumbbells at your sides with feet hip-width apart.",
+        "Step one foot backward and lower both knees toward 90 degrees while keeping your torso upright.",
+        "Press through your front heel to return to the starting stance and alternate legs."
+      ],
+      "formCues": [
+        "Keep front shin mostly vertical at the bottom",
+        "Control the backward step without slamming the rear knee",
+        "Keep shoulders stacked over hips"
+      ],
+      "commonMistakes": [
+        "Leaning torso excessively forward over the front knee",
+        "Stepping too narrow like a tightrope and losing balance"
+      ]
+    },
+    {
+      "name": "Lateral Shuffle",
+      "aliases": [
+        "Side Shuffle",
+        "Agility Shuffle"
+      ],
+      "bodyParts": [
+        "Cardio",
+        "Legs"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "targetMuscles": [
+        "Quadriceps",
+        "Gluteus Medius",
+        "Calves"
+      ],
+      "secondaryMuscles": [
+        "Adductors",
+        "Core"
+      ],
+      "primaryMovementPattern": "Cardio / Conditioning",
+      "category": "Cardiovascular",
+      "difficulty": "Beginner",
+      "mechanics": "Compound",
+      "trackingType": "DURATION",
+      "instructions": [
+        "Drop into an athletic quarter-squat stance with chest lifted and arms ready.",
+        "Push off the trailing leg to shuffle quickly laterally without crossing your feet.",
+        "Touch down or plant outside foot and reverse direction rapidly for the full interval."
+      ],
+      "formCues": [
+        "Stay low in your athletic base without bobbing up and down",
+        "Keep feet quick and never click heels together",
+        "Push from the inside edge of the trailing foot"
+      ],
+      "commonMistakes": [
+        "Standing upright and losing lateral agility",
+        "Crossing feet during direction changes"
+      ]
+    },
+    {
+      "name": "Renegade Row",
+      "aliases": [
+        "Dumbbell Renegade Row",
+        "Plank Row"
+      ],
+      "bodyParts": [
+        "Back",
+        "Core"
+      ],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "targetMuscles": [
+        "Latissimus Dorsi",
+        "Rhomboids",
+        "Rectus Abdominis"
+      ],
+      "secondaryMuscles": [
+        "Transverse Abdominis",
+        "Anterior Deltoid",
+        "Biceps Brachii"
+      ],
+      "primaryMovementPattern": "Horizontal Pull",
+      "category": "Free Weights",
+      "difficulty": "Intermediate",
+      "mechanics": "Compound",
+      "trackingType": "WEIGHT_REPS",
+      "instructions": [
+        "Assume a high plank gripping two dumbbells beneath your shoulders with feet set wide for stability.",
+        "Brace your core and glutes to prevent hip sway, then row one dumbbell toward your hip.",
+        "Lower under control and alternate sides without rotating your torso."
+      ],
+      "formCues": [
+        "Widen stance to lock hips square to the floor",
+        "Press supporting palm firmly into the dumbbell",
+        "Pull elbow back toward the hip pocket"
+      ],
+      "commonMistakes": [
+        "Twisting hips upward on each row",
+        "Setting feet too close together"
+      ]
+    },
+    {
+      "name": "Bicycle Crunch",
+      "aliases": [
+        "Supine Bicycle Crunch",
+        "Air Bike Crunch"
+      ],
+      "bodyParts": [
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Yoga Mat"
+      ],
+      "targetMuscles": [
+        "Rectus Abdominis",
+        "Obliques"
+      ],
+      "secondaryMuscles": [
+        "Hip Flexors"
+      ],
+      "primaryMovementPattern": "Rotation / Anti-Rotation",
+      "category": "Core",
+      "difficulty": "Beginner",
+      "mechanics": "Isolation",
+      "trackingType": "BODYWEIGHT_REPS",
+      "instructions": [
+        "Lie supine with your lower back pressed into the floor, fingertips lightly behind your ears, and legs lifted.",
+        "Rotate your torso to bring one elbow toward the opposite knee while extending the other leg long.",
+        "Switch sides smoothly with controlled shoulder rotation rather than pulling on your neck."
+      ],
+      "formCues": [
+        "Lead the twist with your ribcage rather than your elbow",
+        "Keep lower back anchored against the mat",
+        "Fully extend the straightening leg on each rep"
+      ],
+      "commonMistakes": [
+        "Yanking the head forward with interlaced fingers",
+        "Rushing reps with momentum instead of controlled rotation"
+      ]
+    }
+  ],
+  "routines": [
+    {
+      "refKey": "the-prep-push",
+      "name": "THE PREP: Push",
+      "description": "35-minute preparatory push workout building shoulder stability, press mechanics, and push-up capacity for THE WORK.",
+      "category": "Upper Body",
+      "trackingMode": "STRENGTH",
+      "exercises": [
+        {
+          "exerciseName": "Push-Up",
+          "note": "Prep Push A \u2014 strict tempo push-ups.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10
+            }
+          ],
+          "groupKey": "prep-push-a",
+          "groupName": "Prep Push Circuit A",
+          "betweenExerciseRestSeconds": 15
+        },
+        {
+          "exerciseName": "Dumbbell Floor Press",
+          "note": "Prep Push A \u2014 elbows at 45 degrees.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            }
+          ],
+          "groupKey": "prep-push-a",
+          "groupName": "Prep Push Circuit A",
+          "betweenExerciseRestSeconds": 15
+        },
+        {
+          "exerciseName": "Standing Dumbbell Shoulder Press",
+          "note": "Prep Push A \u2014 brace glutes and core.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10
+            }
+          ],
+          "groupKey": "prep-push-a",
+          "groupName": "Prep Push Circuit A",
+          "betweenExerciseRestSeconds": 15
+        },
+        {
+          "exerciseName": "Dumbbell Lateral Raise",
+          "note": "Prep Push B.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            }
+          ],
+          "groupKey": "prep-push-b",
+          "groupName": "Prep Push Circuit B",
+          "betweenExerciseRestSeconds": 15
+        },
+        {
+          "exerciseName": "Overhead Dumbbell Tricep Extension",
+          "note": "Prep Push B.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            }
+          ],
+          "groupKey": "prep-push-b",
+          "groupName": "Prep Push Circuit B",
+          "betweenExerciseRestSeconds": 15
+        },
+        {
+          "exerciseName": "Plank Shoulder Tap",
+          "note": "Prep Push B \u2014 anti-rotation plank taps.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "durationSeconds": 30
+            },
+            {
+              "setType": "WORKING",
+              "durationSeconds": 30
+            },
+            {
+              "setType": "WORKING",
+              "durationSeconds": 30
+            }
+          ],
+          "groupKey": "prep-push-b",
+          "groupName": "Prep Push Circuit B",
+          "betweenExerciseRestSeconds": 15,
+          "trackingTypeOverride": "DURATION"
+        }
+      ]
+    },
+    {
+      "refKey": "the-prep-legs",
+      "name": "THE PREP: Legs",
+      "description": "35-minute preparatory lower-body strength workout focusing on squat depth, hinge mechanics, and split-stance balance.",
+      "category": "Lower Body",
+      "trackingMode": "STRENGTH",
+      "exercises": [
+        {
+          "exerciseName": "Dumbbell Squat",
+          "note": "Prep Legs A.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            }
+          ],
+          "groupKey": "prep-legs-a",
+          "groupName": "Prep Lower Block A",
+          "betweenExerciseRestSeconds": 15
+        },
+        {
+          "exerciseName": "Dumbbell Romanian Deadlift",
+          "note": "Prep Legs A.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            }
+          ],
+          "groupKey": "prep-legs-a",
+          "groupName": "Prep Lower Block A",
+          "betweenExerciseRestSeconds": 15
+        },
+        {
+          "exerciseName": "Dumbbell Reverse Lunge",
+          "note": "Prep Legs A \u2014 10 total alternating.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10
+            }
+          ],
+          "groupKey": "prep-legs-a",
+          "groupName": "Prep Lower Block A",
+          "betweenExerciseRestSeconds": 15
+        },
+        {
+          "exerciseName": "Dumbbell Split Squat",
+          "note": "Prep Legs B \u2014 10 per leg.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10
+            }
+          ],
+          "groupKey": "prep-legs-b",
+          "groupName": "Prep Lower Block B",
+          "betweenExerciseRestSeconds": 15
+        },
+        {
+          "exerciseName": "Single-Leg Glute Bridge",
+          "note": "Prep Legs B \u2014 pause at top.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            }
+          ],
+          "groupKey": "prep-legs-b",
+          "groupName": "Prep Lower Block B",
+          "betweenExerciseRestSeconds": 15
+        },
+        {
+          "exerciseName": "Wall Sit",
+          "note": "Prep Legs B \u2014 isometric quad finisher.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "durationSeconds": 45
+            },
+            {
+              "setType": "WORKING",
+              "durationSeconds": 45
+            },
+            {
+              "setType": "WORKING",
+              "durationSeconds": 45
+            }
+          ],
+          "groupKey": "prep-legs-b",
+          "groupName": "Prep Lower Block B",
+          "betweenExerciseRestSeconds": 15
+        }
+      ]
+    },
+    {
+      "refKey": "the-prep-endurance-agility",
+      "name": "THE PREP: Endurance & Agility",
+      "description": "30-minute foundational footwork, lateral agility, and low-impact athletic conditioning.",
+      "category": "Conditioning",
+      "trackingMode": "STRENGTH",
+      "exercises": [
+        {
+          "exerciseName": "High Knees",
+          "note": "Prep Agility Circuit 1.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 30,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "durationSeconds": 30
+            },
+            {
+              "setType": "WORKING",
+              "durationSeconds": 30
+            },
+            {
+              "setType": "WORKING",
+              "durationSeconds": 30
+            }
+          ],
+          "groupKey": "prep-ea-1",
+          "groupName": "Prep Agility Circuit 1",
+          "betweenExerciseRestSeconds": 15
+        },
+        {
+          "exerciseName": "Lateral Shuffle",
+          "note": "Prep Agility Circuit 1.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 30,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "durationSeconds": 30
+            },
+            {
+              "setType": "WORKING",
+              "durationSeconds": 30
+            },
+            {
+              "setType": "WORKING",
+              "durationSeconds": 30
+            }
+          ],
+          "groupKey": "prep-ea-1",
+          "groupName": "Prep Agility Circuit 1",
+          "betweenExerciseRestSeconds": 15
+        },
+        {
+          "exerciseName": "Skater Jump",
+          "note": "Prep Agility Circuit 1.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 30,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "durationSeconds": 30
+            },
+            {
+              "setType": "WORKING",
+              "durationSeconds": 30
+            },
+            {
+              "setType": "WORKING",
+              "durationSeconds": 30
+            }
+          ],
+          "groupKey": "prep-ea-1",
+          "groupName": "Prep Agility Circuit 1",
+          "betweenExerciseRestSeconds": 15,
+          "trackingTypeOverride": "DURATION"
+        },
+        {
+          "exerciseName": "Jumping Jack",
+          "note": "Prep Agility Circuit 2.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 30,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "durationSeconds": 30
+            },
+            {
+              "setType": "WORKING",
+              "durationSeconds": 30
+            },
+            {
+              "setType": "WORKING",
+              "durationSeconds": 30
+            }
+          ],
+          "groupKey": "prep-ea-2",
+          "groupName": "Prep Agility Circuit 2",
+          "betweenExerciseRestSeconds": 15,
+          "trackingTypeOverride": "DURATION"
+        },
+        {
+          "exerciseName": "Mountain Climber",
+          "note": "Prep Agility Circuit 2.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 30,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "durationSeconds": 30
+            },
+            {
+              "setType": "WORKING",
+              "durationSeconds": 30
+            },
+            {
+              "setType": "WORKING",
+              "durationSeconds": 30
+            }
+          ],
+          "groupKey": "prep-ea-2",
+          "groupName": "Prep Agility Circuit 2",
+          "betweenExerciseRestSeconds": 15,
+          "trackingTypeOverride": "DURATION"
+        },
+        {
+          "exerciseName": "Bear Crawl Shoulder Tap",
+          "note": "Prep Agility Circuit 2 \u2014 hover knees 1 inch off floor.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 30,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "durationSeconds": 30
+            },
+            {
+              "setType": "WORKING",
+              "durationSeconds": 30
+            },
+            {
+              "setType": "WORKING",
+              "durationSeconds": 30
+            }
+          ],
+          "groupKey": "prep-ea-2",
+          "groupName": "Prep Agility Circuit 2",
+          "betweenExerciseRestSeconds": 15,
+          "trackingTypeOverride": "DURATION"
+        }
+      ]
+    },
+    {
+      "refKey": "the-prep-pull",
+      "name": "THE PREP: Pull",
+      "description": "35-minute preparatory pull session developing scapular control, rows, assisted/strict pull-ups, and biceps endurance.",
+      "category": "Upper Body",
+      "trackingMode": "STRENGTH",
+      "exercises": [
+        {
+          "exerciseName": "Band-Assisted Pull-Up",
+          "note": "Prep Pull A \u2014 substitute strict Pull-Ups if ready.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 8
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8
+            }
+          ],
+          "groupKey": "prep-pull-a",
+          "groupName": "Prep Pull Block A",
+          "betweenExerciseRestSeconds": 15
+        },
+        {
+          "exerciseName": "Dumbbell Bent-Over Row",
+          "note": "Prep Pull A.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            }
+          ],
+          "groupKey": "prep-pull-a",
+          "groupName": "Prep Pull Block A",
+          "betweenExerciseRestSeconds": 15
+        },
+        {
+          "exerciseName": "Band Pull-Apart",
+          "note": "Prep Pull A \u2014 rear delts & posture.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 15
+            }
+          ],
+          "groupKey": "prep-pull-a",
+          "groupName": "Prep Pull Block A",
+          "betweenExerciseRestSeconds": 15
+        },
+        {
+          "exerciseName": "Single-Arm Dumbbell Row",
+          "note": "Prep Pull B \u2014 12 per side.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            }
+          ],
+          "groupKey": "prep-pull-b",
+          "groupName": "Prep Pull Block B",
+          "betweenExerciseRestSeconds": 15
+        },
+        {
+          "exerciseName": "Dumbbell Hammer Curl",
+          "note": "Prep Pull B.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            }
+          ],
+          "groupKey": "prep-pull-b",
+          "groupName": "Prep Pull Block B",
+          "betweenExerciseRestSeconds": 15
+        },
+        {
+          "exerciseName": "Active Scapular Hang",
+          "note": "Prep Pull B \u2014 grip & shoulder health.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "durationSeconds": 30
+            },
+            {
+              "setType": "WORKING",
+              "durationSeconds": 30
+            },
+            {
+              "setType": "WORKING",
+              "durationSeconds": 30
+            }
+          ],
+          "groupKey": "prep-pull-b",
+          "groupName": "Prep Pull Block B",
+          "betweenExerciseRestSeconds": 15
+        }
+      ]
+    },
+    {
+      "refKey": "the-prep-full-body",
+      "name": "THE PREP: Full Body",
+      "description": "35-minute total-body functional strength flow pairing dumbbell thrusters, hinges, rows, and core stability.",
+      "category": "Full Body",
+      "trackingMode": "STRENGTH",
+      "exercises": [
+        {
+          "exerciseName": "Dumbbell Thruster",
+          "note": "Prep Full Body A.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10
+            }
+          ],
+          "groupKey": "prep-fb-a",
+          "groupName": "Prep Full Body Circuit A",
+          "betweenExerciseRestSeconds": 15
+        },
+        {
+          "exerciseName": "Renegade Row",
+          "note": "Prep Full Body A.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10
+            }
+          ],
+          "groupKey": "prep-fb-a",
+          "groupName": "Prep Full Body Circuit A",
+          "betweenExerciseRestSeconds": 15
+        },
+        {
+          "exerciseName": "Weighted Sumo Squat",
+          "note": "Prep Full Body A.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            }
+          ],
+          "groupKey": "prep-fb-a",
+          "groupName": "Prep Full Body Circuit A",
+          "betweenExerciseRestSeconds": 15
+        },
+        {
+          "exerciseName": "Dumbbell Swing",
+          "note": "Prep Full Body B \u2014 crisp hip snap.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 15
+            }
+          ],
+          "groupKey": "prep-fb-b",
+          "groupName": "Prep Full Body Circuit B",
+          "betweenExerciseRestSeconds": 15
+        },
+        {
+          "exerciseName": "Bird Dog",
+          "note": "Prep Full Body B \u2014 slow cross-body extension.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            }
+          ],
+          "groupKey": "prep-fb-b",
+          "groupName": "Prep Full Body Circuit B",
+          "betweenExerciseRestSeconds": 15
+        },
+        {
+          "exerciseName": "Plank",
+          "note": "Prep Full Body B.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "durationSeconds": 45
+            },
+            {
+              "setType": "WORKING",
+              "durationSeconds": 45
+            },
+            {
+              "setType": "WORKING",
+              "durationSeconds": 45
+            }
+          ],
+          "groupKey": "prep-fb-b",
+          "groupName": "Prep Full Body Circuit B",
+          "betweenExerciseRestSeconds": 15
+        }
+      ]
+    },
+    {
+      "refKey": "the-prep-cardio-core",
+      "name": "THE PREP: Cardio & Core",
+      "description": "30-minute conditioning and core ramp-up circuit preparing the engine for 6 Weeks of THE WORK.",
+      "category": "Conditioning",
+      "trackingMode": "STRENGTH",
+      "exercises": [
+        {
+          "exerciseName": "Fast Feet",
+          "note": "Cardio & Core Circuit 1.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 30,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "durationSeconds": 30
+            },
+            {
+              "setType": "WORKING",
+              "durationSeconds": 30
+            },
+            {
+              "setType": "WORKING",
+              "durationSeconds": 30
+            }
+          ],
+          "groupKey": "prep-cc-1",
+          "groupName": "Prep Cardio & Core Circuit 1",
+          "betweenExerciseRestSeconds": 10
+        },
+        {
+          "exerciseName": "Sprawl",
+          "note": "Cardio & Core Circuit 1.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 30,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "durationSeconds": 30
+            },
+            {
+              "setType": "WORKING",
+              "durationSeconds": 30
+            },
+            {
+              "setType": "WORKING",
+              "durationSeconds": 30
+            }
+          ],
+          "groupKey": "prep-cc-1",
+          "groupName": "Prep Cardio & Core Circuit 1",
+          "betweenExerciseRestSeconds": 10,
+          "trackingTypeOverride": "DURATION"
+        },
+        {
+          "exerciseName": "Bicycle Crunch",
+          "note": "Cardio & Core Circuit 1.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 30,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 20
+            },
+            {
+              "setType": "WORKING",
+              "reps": 20
+            },
+            {
+              "setType": "WORKING",
+              "reps": 20
+            }
+          ],
+          "groupKey": "prep-cc-1",
+          "groupName": "Prep Cardio & Core Circuit 1",
+          "betweenExerciseRestSeconds": 10
+        },
+        {
+          "exerciseName": "Squat Jack",
+          "note": "Cardio & Core Circuit 2.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 30,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "durationSeconds": 30
+            },
+            {
+              "setType": "WORKING",
+              "durationSeconds": 30
+            },
+            {
+              "setType": "WORKING",
+              "durationSeconds": 30
+            }
+          ],
+          "groupKey": "prep-cc-2",
+          "groupName": "Prep Cardio & Core Circuit 2",
+          "betweenExerciseRestSeconds": 10,
+          "trackingTypeOverride": "DURATION"
+        },
+        {
+          "exerciseName": "Dead Bug",
+          "note": "Cardio & Core Circuit 2 \u2014 press lower back into mat.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 30,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 16
+            },
+            {
+              "setType": "WORKING",
+              "reps": 16
+            },
+            {
+              "setType": "WORKING",
+              "reps": 16
+            }
+          ],
+          "groupKey": "prep-cc-2",
+          "groupName": "Prep Cardio & Core Circuit 2",
+          "betweenExerciseRestSeconds": 10
+        },
+        {
+          "exerciseName": "Side Plank",
+          "note": "Cardio & Core Circuit 2 \u2014 alternate sides.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 30,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "durationSeconds": 30
+            },
+            {
+              "setType": "WORKING",
+              "durationSeconds": 30
+            },
+            {
+              "setType": "WORKING",
+              "durationSeconds": 30
+            }
+          ],
+          "groupKey": "prep-cc-2",
+          "groupName": "Prep Cardio & Core Circuit 2",
+          "betweenExerciseRestSeconds": 10
+        }
+      ]
+    },
+    {
+      "refKey": "the-prep-range-repair",
+      "name": "THE PREP: Range & Repair",
+      "description": "30-minute guided mobility and dynamic recovery routine opening hips, ankles, and thoracic spine.",
+      "category": "Mobility",
+      "trackingMode": "GUIDED",
+      "targetDurationMinutes": 30,
+      "exercises": []
+    }
+  ],
+  "programs": [
+    {
+      "name": "4 Weeks of THE PREP",
+      "description": "4-week 6-day/week functional strength and athletic conditioning ramp-up designed to prepare your joints, grip, and engine for 6 Weeks of THE WORK.",
+      "structureType": "MULTI_WEEK_SCHEDULE",
+      "phaseBlocks": [
+        {
+          "blockName": "Weeks 1\u20132 \u2014 Foundation",
+          "repeatWeeks": 2,
+          "weekDays": [
+            {
+              "dayOffset": 0,
+              "routineRef": "the-prep-push",
+              "fallbackTitle": "Push",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 1,
+              "routineRef": "the-prep-legs",
+              "fallbackTitle": "Legs",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 2,
+              "routineRef": "the-prep-endurance-agility",
+              "fallbackTitle": "Endurance & Agility",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 3,
+              "routineRef": "the-prep-range-repair",
+              "fallbackTitle": "Range & Repair",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 4,
+              "routineRef": "the-prep-pull",
+              "fallbackTitle": "Pull",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 5,
+              "routineRef": "the-prep-full-body",
+              "fallbackTitle": "Full Body",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 6,
+              "isRestDay": true,
+              "fallbackTitle": "Rest Day",
+              "notes": ""
+            }
+          ]
+        },
+        {
+          "blockName": "Weeks 3\u20134 \u2014 Ramp-Up",
+          "repeatWeeks": 2,
+          "weekDays": [
+            {
+              "dayOffset": 0,
+              "routineRef": "the-prep-push",
+              "fallbackTitle": "Push",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 1,
+              "routineRef": "the-prep-legs",
+              "fallbackTitle": "Legs",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 2,
+              "routineRef": "the-prep-cardio-core",
+              "fallbackTitle": "Cardio & Core",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 3,
+              "routineRef": "the-prep-range-repair",
+              "fallbackTitle": "Range & Repair",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 4,
+              "routineRef": "the-prep-pull",
+              "fallbackTitle": "Pull",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 5,
+              "routineRef": "the-prep-full-body",
+              "fallbackTitle": "Full Body",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 6,
+              "isRestDay": true,
+              "fallbackTitle": "Rest Day",
+              "notes": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T11:45:13Z",
+  "updatedAt": "2026-12-06T06:36:00Z",
   "programs": [
     {
       "id": "p90x-classic",
@@ -237,6 +237,246 @@
       ],
       "routineCount": 7,
       "version": 2
+    },
+    {
+      "id": "body-beast-huge",
+      "name": "Body Beast: Huge",
+      "description": "12-week old-school hypertrophy progression using Dynamic Set Training (Single, Super, Giant, Progressive, Force & Drop Sets) across Build, Bulk, and Beast phases.",
+      "file": "body-beast-huge.json",
+      "series": "Body Beast",
+      "variant": "Huge",
+      "structureType": "MULTI_WEEK_SCHEDULE",
+      "durationWeeks": 12,
+      "daysPerWeek": 6,
+      "sessionMinutes": "35-50m",
+      "difficulty": "Advanced",
+      "equipment": [
+        "Dumbbell",
+        "EZ-Bar",
+        "Bench",
+        "Pull-Up Bar",
+        "Stability Ball"
+      ],
+      "tags": [
+        "Hypertrophy",
+        "Drop Sets",
+        "Home Gym",
+        "12-Week"
+      ],
+      "routineCount": 11,
+      "version": 1
+    },
+    {
+      "id": "body-beast-lean",
+      "name": "Body Beast: Lean",
+      "description": "12-week lean-mass Body Beast schedule pairing Dynamic Set hypertrophy lifts with Beast: Cardio, Beast: Total Body, and Beast: Abs.",
+      "file": "body-beast-lean.json",
+      "series": "Body Beast",
+      "variant": "Lean",
+      "structureType": "MULTI_WEEK_SCHEDULE",
+      "durationWeeks": 12,
+      "daysPerWeek": 6,
+      "sessionMinutes": "35-50m",
+      "difficulty": "Intermediate",
+      "equipment": [
+        "Dumbbell",
+        "EZ-Bar",
+        "Bench",
+        "Pull-Up Bar",
+        "Stability Ball"
+      ],
+      "tags": [
+        "Hypertrophy",
+        "Fat Loss",
+        "Drop Sets",
+        "12-Week"
+      ],
+      "routineCount": 12,
+      "version": 1
+    },
+    {
+      "id": "body-beast-tempo",
+      "name": "Body Beast: Tempo Block",
+      "description": "4-week time-under-tension specialization block pairing Tempo: Chest & Tris and Tempo: Back & Bis with Build legs, shoulders, cardio, and abs.",
+      "file": "body-beast-tempo.json",
+      "series": "Body Beast",
+      "variant": "Tempo",
+      "structureType": "MULTI_WEEK_SCHEDULE",
+      "durationWeeks": 4,
+      "daysPerWeek": 6,
+      "sessionMinutes": "35-50m",
+      "difficulty": "Advanced",
+      "equipment": [
+        "Dumbbell",
+        "EZ-Bar",
+        "Bench",
+        "Pull-Up Bar",
+        "Stability Ball"
+      ],
+      "tags": [
+        "Hypertrophy",
+        "Tempo",
+        "4-Week"
+      ],
+      "routineCount": 6,
+      "version": 1
+    },
+    {
+      "id": "liift4",
+      "name": "LIIFT4",
+      "description": "8-week 4-day/week dumbbell lifting, HIIT conditioning, and core schedule alternating 50/50 and Circuit splits before a 2-week Shred phase.",
+      "file": "liift4.json",
+      "series": "LIIFT4",
+      "variant": "Classic",
+      "structureType": "MULTI_WEEK_SCHEDULE",
+      "durationWeeks": 8,
+      "daysPerWeek": 4,
+      "sessionMinutes": "30-40m",
+      "difficulty": "Intermediate",
+      "equipment": [
+        "Dumbbell",
+        "Yoga Mat"
+      ],
+      "tags": [
+        "HIIT",
+        "Hypertrophy",
+        "4-Day",
+        "Core"
+      ],
+      "routineCount": 10,
+      "version": 1
+    },
+    {
+      "id": "liift-more",
+      "name": "LIIFT MORE",
+      "description": "8-week 5-day/week hypertrophy-focused sequel to LIIFT4 adding bench volume, heavier compound supersets, HIIT finishers, and core across two 4-week phases.",
+      "file": "liift-more.json",
+      "series": "LIIFT MORE",
+      "variant": "Classic",
+      "structureType": "MULTI_WEEK_SCHEDULE",
+      "durationWeeks": 8,
+      "daysPerWeek": 5,
+      "sessionMinutes": "35-45m",
+      "difficulty": "Intermediate",
+      "equipment": [
+        "Dumbbell",
+        "Bench",
+        "Yoga Mat"
+      ],
+      "tags": [
+        "Hypertrophy",
+        "HIIT",
+        "5-Day",
+        "Home Gym"
+      ],
+      "routineCount": 10,
+      "version": 1
+    },
+    {
+      "id": "body-beast-liift4-hybrid",
+      "name": "Body Beast + LIIFT4 Hybrid",
+      "description": "8-week 5-day/week hybrid combining Body Beast Build & Bulk upper-body hypertrophy with LIIFT4 HIIT, Shoulders Intervals, and Legs.",
+      "file": "body-beast-liift4-hybrid.json",
+      "series": "Hybrids",
+      "variant": "Hybrid",
+      "structureType": "MULTI_WEEK_SCHEDULE",
+      "durationWeeks": 8,
+      "daysPerWeek": 5,
+      "sessionMinutes": "35-50m",
+      "difficulty": "Advanced",
+      "equipment": [
+        "Dumbbell",
+        "EZ-Bar",
+        "Bench",
+        "Pull-Up Bar",
+        "Yoga Mat"
+      ],
+      "tags": [
+        "Hybrid",
+        "Hypertrophy",
+        "HIIT",
+        "5-Day"
+      ],
+      "routineCount": 10,
+      "version": 1
+    },
+    {
+      "id": "dig-deeper",
+      "name": "Dig Deeper",
+      "description": "12-week 5-day/week dumbbell bodybuilding and body-recomposition program progressing from Foundational Circuits (Wks 1-4) to Sculpt & Define (Wks 5-8) and No Excuses heavy splits (Wks 9-12).",
+      "file": "dig-deeper.json",
+      "series": "Dig Deeper",
+      "variant": "Classic",
+      "structureType": "MULTI_WEEK_SCHEDULE",
+      "durationWeeks": 12,
+      "daysPerWeek": 5,
+      "sessionMinutes": "35-45m",
+      "difficulty": "Advanced",
+      "equipment": [
+        "Dumbbell",
+        "Bench"
+      ],
+      "tags": [
+        "Hypertrophy",
+        "Drop Sets",
+        "12-Week",
+        "Home Gym"
+      ],
+      "routineCount": 15,
+      "version": 1
+    },
+    {
+      "id": "six-weeks-of-the-work",
+      "name": "6 Weeks of THE WORK",
+      "description": "6-week 6-day/week functional athletic training program combining Push, Pull, Legs, Endurance & Agility, Isometrics, Full Body Tempo, Range & Repair, and bi-weekly Crucible benchmarks.",
+      "file": "six-weeks-of-the-work.json",
+      "series": "THE WORK",
+      "variant": "6 Weeks",
+      "structureType": "MULTI_WEEK_SCHEDULE",
+      "durationWeeks": 6,
+      "daysPerWeek": 6,
+      "sessionMinutes": "40-50m",
+      "difficulty": "Advanced",
+      "equipment": [
+        "Dumbbell",
+        "Pull-Up Bar",
+        "Resistance Band",
+        "Yoga Mat"
+      ],
+      "tags": [
+        "Athletic",
+        "Functional",
+        "Conditioning",
+        "6-Week"
+      ],
+      "routineCount": 8,
+      "version": 1
+    },
+    {
+      "id": "four-weeks-of-the-prep",
+      "name": "4 Weeks of THE PREP",
+      "description": "4-week 6-day/week functional strength and athletic conditioning ramp-up designed to prepare your joints, grip, and engine for 6 Weeks of THE WORK.",
+      "file": "four-weeks-of-the-prep.json",
+      "series": "THE WORK",
+      "variant": "4 Weeks Prep",
+      "structureType": "MULTI_WEEK_SCHEDULE",
+      "durationWeeks": 4,
+      "daysPerWeek": 6,
+      "sessionMinutes": "30-40m",
+      "difficulty": "Intermediate",
+      "equipment": [
+        "Dumbbell",
+        "Pull-Up Bar",
+        "Resistance Band",
+        "Yoga Mat"
+      ],
+      "tags": [
+        "Athletic",
+        "Functional",
+        "4-Week"
+      ],
+      "routineCount": 7,
+      "version": 1
     }
   ]
 }

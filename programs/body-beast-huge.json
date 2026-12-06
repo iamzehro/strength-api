@@ -1,0 +1,2238 @@
+{
+  "format": "strength.bundle",
+  "schemaVersion": 1,
+  "exercises": [
+    {
+      "name": "Dumbbell Squat",
+      "aliases": [
+        "DB Squat",
+        "Two-Dumbbell Squat"
+      ],
+      "bodyParts": [
+        "Legs"
+      ],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "targetMuscles": [
+        "Quadriceps",
+        "Gluteus Maximus"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Erector Spinae",
+        "Core"
+      ],
+      "primaryMovementPattern": "Squat",
+      "category": "Free Weights",
+      "difficulty": "Intermediate",
+      "mechanics": "Compound",
+      "trackingType": "WEIGHT_REPS",
+      "instructions": [
+        "Stand with feet shoulder-width apart holding a pair of dumbbells at your sides or racked at your shoulders.",
+        "Brace your core, push your hips back, and bend your knees until thighs are parallel to the floor.",
+        "Drive through your mid-foot and heels to stand tall while keeping your chest proud."
+      ],
+      "formCues": [
+        "Keep knees tracking in line with toes",
+        "Maintain a neutral spine throughout the descent",
+        "Drive hips forward smoothly to lockout without hyperextending"
+      ],
+      "commonMistakes": [
+        "Allowing knees to cave inward on the ascent",
+        "Rounding the lower back at the bottom of the squat"
+      ]
+    }
+  ],
+  "routines": [
+    {
+      "refKey": "build-chest-tris",
+      "name": "Build: Chest/Tris",
+      "description": "Classic hypertrophy chest and triceps workout using Single Sets, Super Sets, Giant Sets, and Drop Sets.",
+      "category": "Upper Body",
+      "trackingMode": "STRENGTH",
+      "exercises": [
+        {
+          "exerciseName": "Dumbbell Bench Press",
+          "note": "Single Set + Drop Set (15-12-8-8D).",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8
+            },
+            {
+              "setType": "DROP",
+              "reps": 8
+            }
+          ]
+        },
+        {
+          "exerciseName": "Incline Dumbbell Fly",
+          "note": "Incline Super Set \u2014 keep slight elbow bend.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8
+            }
+          ],
+          "groupKey": "bb-bct-ss1",
+          "groupName": "Incline Fly / Press Super Set",
+          "betweenExerciseRestSeconds": 10
+        },
+        {
+          "exerciseName": "Incline Dumbbell Press",
+          "note": "Incline Super Set + Drop Set on final round.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8
+            },
+            {
+              "setType": "DROP",
+              "reps": 8
+            }
+          ],
+          "groupKey": "bb-bct-ss1",
+          "groupName": "Incline Fly / Press Super Set",
+          "betweenExerciseRestSeconds": 10
+        },
+        {
+          "exerciseName": "Close-Grip Barbell Bench Press",
+          "note": "Chest Giant Set \u2014 narrow close-grip dumbbell or EZ-bar press.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8
+            }
+          ],
+          "groupKey": "bb-bct-gs1",
+          "groupName": "Chest Giant Set",
+          "betweenExerciseRestSeconds": 10
+        },
+        {
+          "exerciseName": "Decline Dumbbell Bench Press",
+          "note": "Chest Giant Set \u2014 controlled decline press.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8
+            }
+          ],
+          "groupKey": "bb-bct-gs1",
+          "groupName": "Chest Giant Set",
+          "betweenExerciseRestSeconds": 10
+        },
+        {
+          "exerciseName": "Push-Up",
+          "note": "Chest Giant Set \u2014 max controlled reps to finish round.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8
+            }
+          ],
+          "groupKey": "bb-bct-gs1",
+          "groupName": "Chest Giant Set",
+          "betweenExerciseRestSeconds": 10
+        },
+        {
+          "exerciseName": "EZ-Bar Skull Crusher",
+          "note": "Single Set + Drop Set \u2014 keep elbows pinned.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8
+            },
+            {
+              "setType": "DROP",
+              "reps": 8
+            }
+          ]
+        },
+        {
+          "exerciseName": "Single-Arm Overhead Dumbbell Tricep Extension",
+          "note": "Tricep Super Set \u2014 full stretch overhead.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8
+            }
+          ],
+          "groupKey": "bb-bct-ss2",
+          "groupName": "Tricep Extension / Kickback Super Set",
+          "betweenExerciseRestSeconds": 10
+        },
+        {
+          "exerciseName": "Dumbbell Tricep Kickback",
+          "note": "Tricep Super Set + Drop Set on final round.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8
+            },
+            {
+              "setType": "DROP",
+              "reps": 8
+            }
+          ],
+          "groupKey": "bb-bct-ss2",
+          "groupName": "Tricep Extension / Kickback Super Set",
+          "betweenExerciseRestSeconds": 10
+        },
+        {
+          "exerciseName": "Bench Dip",
+          "note": "60-second burnout \u2014 Dips to near failure.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 15,
+              "targetRepsMax": 20
+            },
+            {
+              "setType": "WORKING",
+              "reps": 15,
+              "targetRepsMax": 20
+            },
+            {
+              "setType": "WORKING",
+              "reps": 15,
+              "targetRepsMax": 20
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "refKey": "build-legs",
+      "name": "Build: Legs",
+      "description": "Lower-body hypertrophy session combining dumbbell squats, lunges, RDLs, and calf supersets.",
+      "category": "Lower Body",
+      "trackingMode": "STRENGTH",
+      "exercises": [
+        {
+          "exerciseName": "Dumbbell Squat",
+          "note": "Single Set + Drop Set \u2014 Sumo/Squat stance.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8
+            },
+            {
+              "setType": "DROP",
+              "reps": 8
+            }
+          ]
+        },
+        {
+          "exerciseName": "Dumbbell Walking Lunge",
+          "note": "Alternating Lunge Super Set.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8
+            }
+          ],
+          "groupKey": "bb-bl-ss1",
+          "groupName": "Lunge & Step-Up Super Set",
+          "betweenExerciseRestSeconds": 15
+        },
+        {
+          "exerciseName": "Dumbbell Step-Up",
+          "note": "Drive through heel on bench/box.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8
+            }
+          ],
+          "groupKey": "bb-bl-ss1",
+          "groupName": "Lunge & Step-Up Super Set",
+          "betweenExerciseRestSeconds": 15
+        },
+        {
+          "exerciseName": "Dumbbell Bulgarian Split Squat",
+          "note": "Legs Giant Set \u2014 rear foot elevated.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8
+            }
+          ],
+          "groupKey": "bb-bl-gs1",
+          "groupName": "Legs Giant Set",
+          "betweenExerciseRestSeconds": 15
+        },
+        {
+          "exerciseName": "Dumbbell Romanian Deadlift",
+          "note": "Legs Giant Set \u2014 stiff-leg hamstring hinge + Drop Set.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8
+            },
+            {
+              "setType": "DROP",
+              "reps": 8
+            }
+          ],
+          "groupKey": "bb-bl-gs1",
+          "groupName": "Legs Giant Set",
+          "betweenExerciseRestSeconds": 15
+        },
+        {
+          "exerciseName": "Weighted Sumo Squat",
+          "note": "Legs Giant Set \u2014 wide stance dumbbell sumo squat.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8
+            }
+          ],
+          "groupKey": "bb-bl-gs1",
+          "groupName": "Legs Giant Set",
+          "betweenExerciseRestSeconds": 15
+        },
+        {
+          "exerciseName": "Single-Leg Dumbbell Calf Raise",
+          "note": "Calf Super Set + Drop Set.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8
+            },
+            {
+              "setType": "DROP",
+              "reps": 8
+            }
+          ],
+          "groupKey": "bb-bl-ss2",
+          "groupName": "Calf Super Set",
+          "betweenExerciseRestSeconds": 10
+        },
+        {
+          "exerciseName": "Seated Calf Raise",
+          "note": "Calf Super Set \u2014 dumbbells resting on knees.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 20
+            },
+            {
+              "setType": "WORKING",
+              "reps": 20
+            }
+          ],
+          "groupKey": "bb-bl-ss2",
+          "groupName": "Calf Super Set",
+          "betweenExerciseRestSeconds": 10
+        }
+      ]
+    },
+    {
+      "refKey": "build-back-bis",
+      "name": "Build: Back/Bis",
+      "description": "Back thickness and biceps volume pairing pullovers, pull-ups, heavy rows, and EZ-bar curls.",
+      "category": "Upper Body",
+      "trackingMode": "STRENGTH",
+      "exercises": [
+        {
+          "exerciseName": "Dumbbell Romanian Deadlift",
+          "note": "Single Set + Drop Set \u2014 Dumbbell Deadlift.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8
+            },
+            {
+              "setType": "DROP",
+              "reps": 8
+            }
+          ]
+        },
+        {
+          "exerciseName": "Dumbbell Pullover",
+          "note": "Back Super Set + Drop Set.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8
+            },
+            {
+              "setType": "DROP",
+              "reps": 8
+            }
+          ],
+          "groupKey": "bb-bbb-ss1",
+          "groupName": "Pullover / Pull-Up Super Set",
+          "betweenExerciseRestSeconds": 15
+        },
+        {
+          "exerciseName": "Pull-Up",
+          "note": "Back Super Set \u2014 Wide/Standard Pull-Ups (assist as needed).",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10
+            }
+          ],
+          "groupKey": "bb-bbb-ss1",
+          "groupName": "Pullover / Pull-Up Super Set",
+          "betweenExerciseRestSeconds": 15
+        },
+        {
+          "exerciseName": "Reverse-Grip Barbell Row",
+          "note": "Back Row Giant Set \u2014 EZ-bar or barbell underhand row.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8
+            }
+          ],
+          "groupKey": "bb-bbb-gs1",
+          "groupName": "Back Row Giant Set",
+          "betweenExerciseRestSeconds": 10
+        },
+        {
+          "exerciseName": "Dumbbell Bent-Over Row",
+          "note": "Back Row Giant Set \u2014 double dumbbell bent-over row.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8
+            }
+          ],
+          "groupKey": "bb-bbb-gs1",
+          "groupName": "Back Row Giant Set",
+          "betweenExerciseRestSeconds": 10
+        },
+        {
+          "exerciseName": "Single-Arm Dumbbell Row",
+          "note": "Back Row Giant Set \u2014 brace on bench.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8
+            }
+          ],
+          "groupKey": "bb-bbb-gs1",
+          "groupName": "Back Row Giant Set",
+          "betweenExerciseRestSeconds": 10
+        },
+        {
+          "exerciseName": "EZ-Bar Curl",
+          "note": "Wide-Grip EZ-Bar Curl Single Set + Drop Set.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8
+            },
+            {
+              "setType": "DROP",
+              "reps": 8
+            }
+          ]
+        },
+        {
+          "exerciseName": "1-1-2 Hammer Curl",
+          "note": "Biceps Super Set \u2014 left, right, then both.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8
+            }
+          ],
+          "groupKey": "bb-bbb-ss2",
+          "groupName": "Hammer / Concentration Super Set",
+          "betweenExerciseRestSeconds": 10
+        },
+        {
+          "exerciseName": "Concentration Curl",
+          "note": "Biceps Super Set + Drop Set.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8
+            },
+            {
+              "setType": "DROP",
+              "reps": 8
+            }
+          ],
+          "groupKey": "bb-bbb-ss2",
+          "groupName": "Hammer / Concentration Super Set",
+          "betweenExerciseRestSeconds": 10
+        }
+      ]
+    },
+    {
+      "refKey": "build-shoulders",
+      "name": "Build: Shoulders",
+      "description": "3D deltoid and trap hypertrophy built around pressing, raises, upright rows, and shrugs.",
+      "category": "Upper Body",
+      "trackingMode": "STRENGTH",
+      "exercises": [
+        {
+          "exerciseName": "Dumbbell Shoulder Press",
+          "note": "Single Set + Drop Set \u2014 seated or standing.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8
+            },
+            {
+              "setType": "DROP",
+              "reps": 8
+            }
+          ]
+        },
+        {
+          "exerciseName": "Dumbbell Lateral Raise",
+          "note": "Shoulder Super Set + Drop Set.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8
+            },
+            {
+              "setType": "DROP",
+              "reps": 8
+            }
+          ],
+          "groupKey": "bb-bs-ss1",
+          "groupName": "Lateral Raise / Upright Row Super Set",
+          "betweenExerciseRestSeconds": 10
+        },
+        {
+          "exerciseName": "EZ-Bar Upright Row",
+          "note": "Shoulder Super Set + Drop Set \u2014 pull elbows high.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8
+            },
+            {
+              "setType": "DROP",
+              "reps": 8
+            }
+          ],
+          "groupKey": "bb-bs-ss1",
+          "groupName": "Lateral Raise / Upright Row Super Set",
+          "betweenExerciseRestSeconds": 10
+        },
+        {
+          "exerciseName": "Arnold Press",
+          "note": "Shoulder Giant Set \u2014 full rotation press.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8
+            }
+          ],
+          "groupKey": "bb-bs-gs1",
+          "groupName": "Shoulder Giant Set",
+          "betweenExerciseRestSeconds": 10
+        },
+        {
+          "exerciseName": "Dumbbell Front Raise",
+          "note": "Shoulder Giant Set \u2014 alternating or simultaneous.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8
+            }
+          ],
+          "groupKey": "bb-bs-gs1",
+          "groupName": "Shoulder Giant Set",
+          "betweenExerciseRestSeconds": 10
+        },
+        {
+          "exerciseName": "Bent-Over Dumbbell Rear Delt Fly",
+          "note": "Shoulder Giant Set + Drop Set \u2014 target posterior delts.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8
+            },
+            {
+              "setType": "DROP",
+              "reps": 8
+            }
+          ],
+          "groupKey": "bb-bs-gs1",
+          "groupName": "Shoulder Giant Set",
+          "betweenExerciseRestSeconds": 10
+        },
+        {
+          "exerciseName": "Dumbbell Shrug",
+          "note": "Trap Super Set + Drop Set \u2014 pause at top.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8
+            },
+            {
+              "setType": "DROP",
+              "reps": 8
+            }
+          ],
+          "groupKey": "bb-bs-ss2",
+          "groupName": "Shrug / Scap Trap Super Set",
+          "betweenExerciseRestSeconds": 10
+        },
+        {
+          "exerciseName": "Plate Front Raise-to-Twist",
+          "note": "Trap Super Set \u2014 Sagi Six-Way / Six-Point Shoulder finisher.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8
+            }
+          ],
+          "groupKey": "bb-bs-ss2",
+          "groupName": "Shrug / Scap Trap Super Set",
+          "betweenExerciseRestSeconds": 10
+        }
+      ]
+    },
+    {
+      "refKey": "bulk-chest",
+      "name": "Bulk: Chest",
+      "description": "Phase 2 chest overload utilizing Super Sets, 5x5 Force Sets, and Progressive Pyramid Sets.",
+      "category": "Upper Body",
+      "trackingMode": "STRENGTH",
+      "exercises": [
+        {
+          "exerciseName": "Incline Dumbbell Fly",
+          "note": "Incline Super Set.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8
+            }
+          ],
+          "groupKey": "bb-kc-ss1",
+          "groupName": "Incline Fly / Press Super Set",
+          "betweenExerciseRestSeconds": 10
+        },
+        {
+          "exerciseName": "Incline Dumbbell Press",
+          "note": "Incline Super Set + Drop Set.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8
+            },
+            {
+              "setType": "DROP",
+              "reps": 8
+            }
+          ],
+          "groupKey": "bb-kc-ss1",
+          "groupName": "Incline Fly / Press Super Set",
+          "betweenExerciseRestSeconds": 10
+        },
+        {
+          "exerciseName": "Dumbbell Bench Press",
+          "note": "Force Set \u2014 5x5 heavy with 10s rest.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 10,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 5
+            },
+            {
+              "setType": "WORKING",
+              "reps": 5
+            },
+            {
+              "setType": "WORKING",
+              "reps": 5
+            },
+            {
+              "setType": "WORKING",
+              "reps": 5
+            },
+            {
+              "setType": "WORKING",
+              "reps": 5
+            }
+          ]
+        },
+        {
+          "exerciseName": "Decline Dumbbell Bench Press",
+          "note": "Progressive Set \u2014 pyramid weight up then back down.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 15
+            }
+          ]
+        },
+        {
+          "exerciseName": "Dumbbell Squeeze Press",
+          "note": "Single Set + Drop Set \u2014 crush dumbbells together.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8
+            },
+            {
+              "setType": "DROP",
+              "reps": 8
+            }
+          ]
+        },
+        {
+          "exerciseName": "Push-Up",
+          "note": "Chest burnout \u2014 decline or rotation push-ups.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 15
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "refKey": "bulk-legs",
+      "name": "Bulk: Legs",
+      "description": "High-intensity lower-body hypertrophy featuring Progressive Squats and 5x5 Force Split Squats.",
+      "category": "Lower Body",
+      "trackingMode": "STRENGTH",
+      "exercises": [
+        {
+          "exerciseName": "Dumbbell Squat",
+          "note": "Progressive Set \u2014 pyramid load up and down.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 15
+            }
+          ]
+        },
+        {
+          "exerciseName": "Dumbbell Bulgarian Split Squat",
+          "note": "Force Set \u2014 5x5 per leg with 10s rest.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 10,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 5
+            },
+            {
+              "setType": "WORKING",
+              "reps": 5
+            },
+            {
+              "setType": "WORKING",
+              "reps": 5
+            },
+            {
+              "setType": "WORKING",
+              "reps": 5
+            },
+            {
+              "setType": "WORKING",
+              "reps": 5
+            }
+          ]
+        },
+        {
+          "exerciseName": "Dumbbell Romanian Deadlift",
+          "note": "Posterior Super Set + Drop Set.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8
+            },
+            {
+              "setType": "DROP",
+              "reps": 8
+            }
+          ],
+          "groupKey": "bb-kl-ss1",
+          "groupName": "RDL / Sumo Squat Super Set",
+          "betweenExerciseRestSeconds": 10
+        },
+        {
+          "exerciseName": "Weighted Sumo Squat",
+          "note": "Posterior Super Set \u2014 deep sumo squat.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8
+            }
+          ],
+          "groupKey": "bb-kl-ss1",
+          "groupName": "RDL / Sumo Squat Super Set",
+          "betweenExerciseRestSeconds": 10
+        },
+        {
+          "exerciseName": "Single-Leg Dumbbell Calf Raise",
+          "note": "Calf Super Set + Drop Set.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8
+            },
+            {
+              "setType": "DROP",
+              "reps": 8
+            }
+          ],
+          "groupKey": "bb-kl-ss2",
+          "groupName": "Calf Super Set",
+          "betweenExerciseRestSeconds": 10
+        },
+        {
+          "exerciseName": "Standing Calf Raise",
+          "note": "Calf Super Set \u2014 high-rep burn.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 30
+            },
+            {
+              "setType": "WORKING",
+              "reps": 30
+            }
+          ],
+          "groupKey": "bb-kl-ss2",
+          "groupName": "Calf Super Set",
+          "betweenExerciseRestSeconds": 10
+        }
+      ]
+    },
+    {
+      "refKey": "bulk-back",
+      "name": "Bulk: Back",
+      "description": "Back hypertrophy combining Pullover/Pull-Up supersets, 5x5 Force Rows, and Progressive Rows.",
+      "category": "Upper Body",
+      "trackingMode": "STRENGTH",
+      "exercises": [
+        {
+          "exerciseName": "Dumbbell Pullover",
+          "note": "Back Super Set + Drop Set.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8
+            },
+            {
+              "setType": "DROP",
+              "reps": 8
+            }
+          ],
+          "groupKey": "bb-kb-ss1",
+          "groupName": "Pullover / Pull-Up Super Set",
+          "betweenExerciseRestSeconds": 10
+        },
+        {
+          "exerciseName": "Pull-Up",
+          "note": "Back Super Set \u2014 full hang.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10
+            }
+          ],
+          "groupKey": "bb-kb-ss1",
+          "groupName": "Pullover / Pull-Up Super Set",
+          "betweenExerciseRestSeconds": 10
+        },
+        {
+          "exerciseName": "Single-Arm Dumbbell Row",
+          "note": "Force Set \u2014 5x5 per arm with 10s rest.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 10,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 5
+            },
+            {
+              "setType": "WORKING",
+              "reps": 5
+            },
+            {
+              "setType": "WORKING",
+              "reps": 5
+            },
+            {
+              "setType": "WORKING",
+              "reps": 5
+            },
+            {
+              "setType": "WORKING",
+              "reps": 5
+            }
+          ]
+        },
+        {
+          "exerciseName": "Reverse-Grip Barbell Row",
+          "note": "Progressive Set \u2014 underhand EZ-bar or barbell row.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 15
+            }
+          ]
+        },
+        {
+          "exerciseName": "Romanian Deadlift",
+          "note": "Single Set + Drop Set \u2014 heavy hinge.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8
+            },
+            {
+              "setType": "DROP",
+              "reps": 8
+            }
+          ]
+        },
+        {
+          "exerciseName": "Chin-Up",
+          "note": "Upper Back & Trap Super Set.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10
+            }
+          ],
+          "groupKey": "bb-kb-ss2",
+          "groupName": "Chin-Up / Shrug Super Set",
+          "betweenExerciseRestSeconds": 10
+        },
+        {
+          "exerciseName": "Dumbbell Shrug",
+          "note": "Upper Back & Trap Super Set + Drop Set.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8
+            },
+            {
+              "setType": "DROP",
+              "reps": 8
+            }
+          ],
+          "groupKey": "bb-kb-ss2",
+          "groupName": "Chin-Up / Shrug Super Set",
+          "betweenExerciseRestSeconds": 10
+        }
+      ]
+    },
+    {
+      "refKey": "bulk-arms",
+      "name": "Bulk: Arms",
+      "description": "Dedicated biceps and triceps overload using Progressive Sets, 5x5 Force Sets, EZ-Bar 21s, and Supersets.",
+      "category": "Arms",
+      "trackingMode": "STRENGTH",
+      "exercises": [
+        {
+          "exerciseName": "Dumbbell Biceps Curl",
+          "note": "Progressive Set \u2014 standing alternating/simultaneous curls.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 15
+            }
+          ]
+        },
+        {
+          "exerciseName": "Close-Grip Barbell Bench Press",
+          "note": "Tricep Super Set.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8
+            }
+          ],
+          "groupKey": "bb-ka-ss1",
+          "groupName": "Close-Grip Press / Skull Crusher Super Set",
+          "betweenExerciseRestSeconds": 10
+        },
+        {
+          "exerciseName": "EZ-Bar Skull Crusher",
+          "note": "Tricep Super Set + Drop Set.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8
+            },
+            {
+              "setType": "DROP",
+              "reps": 8
+            }
+          ],
+          "groupKey": "bb-ka-ss1",
+          "groupName": "Close-Grip Press / Skull Crusher Super Set",
+          "betweenExerciseRestSeconds": 10
+        },
+        {
+          "exerciseName": "Dumbbell Hammer Curl",
+          "note": "Force Set \u2014 5x5 heavy hammer curls with 10s rest.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 10,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 5
+            },
+            {
+              "setType": "WORKING",
+              "reps": 5
+            },
+            {
+              "setType": "WORKING",
+              "reps": 5
+            },
+            {
+              "setType": "WORKING",
+              "reps": 5
+            },
+            {
+              "setType": "WORKING",
+              "reps": 5
+            }
+          ]
+        },
+        {
+          "exerciseName": "Overhead Dumbbell Tricep Extension",
+          "note": "Progressive Set \u2014 seated single-dumbbell overhead extension.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 15
+            }
+          ]
+        },
+        {
+          "exerciseName": "EZ-Bar 21s",
+          "note": "7 lower-half + 7 upper-half + 7 full-ROM reps.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 21
+            },
+            {
+              "setType": "WORKING",
+              "reps": 21
+            },
+            {
+              "setType": "WORKING",
+              "reps": 21
+            }
+          ]
+        },
+        {
+          "exerciseName": "Concentration Curl",
+          "note": "Arm Finisher Super Set.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8
+            }
+          ],
+          "groupKey": "bb-ka-ss2",
+          "groupName": "Concentration / Kickback Super Set",
+          "betweenExerciseRestSeconds": 10
+        },
+        {
+          "exerciseName": "Dumbbell Tricep Kickback",
+          "note": "Arm Finisher Super Set + Drop Set.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8
+            },
+            {
+              "setType": "DROP",
+              "reps": 8
+            }
+          ],
+          "groupKey": "bb-ka-ss2",
+          "groupName": "Concentration / Kickback Super Set",
+          "betweenExerciseRestSeconds": 10
+        }
+      ]
+    },
+    {
+      "refKey": "bulk-shoulders",
+      "name": "Bulk: Shoulders",
+      "description": "Shoulder specialization using Progressive Shoulder Press, 5x5 Force Arnold Press, and Lateral/Shrug Supersets.",
+      "category": "Upper Body",
+      "trackingMode": "STRENGTH",
+      "exercises": [
+        {
+          "exerciseName": "Dumbbell Shoulder Press",
+          "note": "Progressive Set \u2014 pyramid load up and down.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 15
+            }
+          ]
+        },
+        {
+          "exerciseName": "Dumbbell Lateral Raise",
+          "note": "Medial Delt Super Set + Drop Set.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8
+            },
+            {
+              "setType": "DROP",
+              "reps": 8
+            }
+          ],
+          "groupKey": "bb-ks-ss1",
+          "groupName": "Lateral Raise / Upright Row Super Set",
+          "betweenExerciseRestSeconds": 10
+        },
+        {
+          "exerciseName": "Single-Arm Dumbbell Upright Row",
+          "note": "Medial Delt Super Set \u2014 controlled upright pull.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8
+            }
+          ],
+          "groupKey": "bb-ks-ss1",
+          "groupName": "Lateral Raise / Upright Row Super Set",
+          "betweenExerciseRestSeconds": 10
+        },
+        {
+          "exerciseName": "Arnold Press",
+          "note": "Force Set \u2014 5x5 with 10s rest.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 10,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 5
+            },
+            {
+              "setType": "WORKING",
+              "reps": 5
+            },
+            {
+              "setType": "WORKING",
+              "reps": 5
+            },
+            {
+              "setType": "WORKING",
+              "reps": 5
+            },
+            {
+              "setType": "WORKING",
+              "reps": 5
+            }
+          ]
+        },
+        {
+          "exerciseName": "Bent-Over Dumbbell Rear Delt Fly",
+          "note": "Single Set + Drop Set \u2014 squeeze rear delts.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8
+            },
+            {
+              "setType": "DROP",
+              "reps": 8
+            }
+          ]
+        },
+        {
+          "exerciseName": "Dumbbell Front Raise",
+          "note": "Trap & Front Delt Super Set.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8
+            }
+          ],
+          "groupKey": "bb-ks-ss2",
+          "groupName": "Front Raise / Shrug Super Set",
+          "betweenExerciseRestSeconds": 10
+        },
+        {
+          "exerciseName": "Barbell Shrug",
+          "note": "Trap & Front Delt Super Set + Drop Set.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8
+            },
+            {
+              "setType": "DROP",
+              "reps": 8
+            }
+          ],
+          "groupKey": "bb-ks-ss2",
+          "groupName": "Front Raise / Shrug Super Set",
+          "betweenExerciseRestSeconds": 10
+        }
+      ]
+    },
+    {
+      "refKey": "beast-abs",
+      "name": "Beast: Abs",
+      "description": "11-minute continuous core circuit pairing stability ball crunches, twists, planks, and lower-ab work.",
+      "category": "Core",
+      "trackingMode": "STRENGTH",
+      "exercises": [
+        {
+          "exerciseName": "Stability Ball Crunch",
+          "note": "Full spinal flexion over stability ball.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 0,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 20
+            }
+          ],
+          "groupKey": "bb-abs-c",
+          "groupName": "Beast Abs Circuit",
+          "betweenExerciseRestSeconds": 0
+        },
+        {
+          "exerciseName": "Reverse Crunch",
+          "note": "Curl pelvis off mat with control.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 0,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 20
+            }
+          ],
+          "groupKey": "bb-abs-c",
+          "groupName": "Beast Abs Circuit",
+          "betweenExerciseRestSeconds": 0
+        },
+        {
+          "exerciseName": "Scissor Kicks",
+          "note": "Keep lower back pressed into floor.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 0,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 30
+            }
+          ],
+          "groupKey": "bb-abs-c",
+          "groupName": "Beast Abs Circuit",
+          "betweenExerciseRestSeconds": 0
+        },
+        {
+          "exerciseName": "Flutter Kicks",
+          "note": "Small rapid kicks with braced core.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 0,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 30
+            }
+          ],
+          "groupKey": "bb-abs-c",
+          "groupName": "Beast Abs Circuit",
+          "betweenExerciseRestSeconds": 0
+        },
+        {
+          "exerciseName": "Plank",
+          "note": "Rigid forearm plank hold.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 0,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "durationSeconds": 45
+            }
+          ],
+          "groupKey": "bb-abs-c",
+          "groupName": "Beast Abs Circuit",
+          "betweenExerciseRestSeconds": 0
+        },
+        {
+          "exerciseName": "Side Plank",
+          "note": "Hold 15s each side or 30s alternating.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 0,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "durationSeconds": 30
+            }
+          ],
+          "groupKey": "bb-abs-c",
+          "groupName": "Beast Abs Circuit",
+          "betweenExerciseRestSeconds": 0
+        },
+        {
+          "exerciseName": "Russian Twist",
+          "note": "Oblique rotation \u2014 bodyweight or light dumbbell.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 0,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 20
+            }
+          ],
+          "groupKey": "bb-abs-c",
+          "groupName": "Beast Abs Circuit",
+          "betweenExerciseRestSeconds": 0
+        },
+        {
+          "exerciseName": "V-Up",
+          "note": "Finisher \u2014 meet hands to toes.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 0,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 15
+            }
+          ],
+          "groupKey": "bb-abs-c",
+          "groupName": "Beast Abs Circuit",
+          "betweenExerciseRestSeconds": 0
+        }
+      ]
+    },
+    {
+      "refKey": "beast-cardio",
+      "name": "Beast: Cardio",
+      "description": "30-minute metabolic plyometric and agility conditioning session designed to burn fat without losing lean mass.",
+      "category": "Conditioning",
+      "trackingMode": "GUIDED",
+      "targetDurationMinutes": 30,
+      "exercises": []
+    }
+  ],
+  "programs": [
+    {
+      "name": "Body Beast: Huge",
+      "description": "12-week old-school hypertrophy progression using Dynamic Set Training (Single, Super, Giant, Progressive, Force & Drop Sets) across Build, Bulk, and Beast phases.",
+      "structureType": "MULTI_WEEK_SCHEDULE",
+      "phaseBlocks": [
+        {
+          "blockName": "Block 1 \u2014 Build (Weeks 1\u20133)",
+          "repeatWeeks": 3,
+          "weekDays": [
+            {
+              "dayOffset": 0,
+              "routineRef": "build-chest-tris",
+              "fallbackTitle": "Build: Chest/Tris",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 1,
+              "routineRef": "build-legs",
+              "fallbackTitle": "Build: Legs",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 2,
+              "routineRef": "build-back-bis",
+              "fallbackTitle": "Build: Back/Bis",
+              "isRestDay": false,
+              "sessions": [
+                {
+                  "routineRef": "build-back-bis",
+                  "fallbackTitle": "Build: Back/Bis",
+                  "label": "Main"
+                },
+                {
+                  "routineRef": "beast-abs",
+                  "fallbackTitle": "Beast: Abs",
+                  "label": "Add-on",
+                  "notes": "11m core finisher"
+                }
+              ]
+            },
+            {
+              "dayOffset": 3,
+              "routineRef": "beast-cardio",
+              "fallbackTitle": "Beast: Cardio",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 4,
+              "routineRef": "build-shoulders",
+              "fallbackTitle": "Build: Shoulders",
+              "isRestDay": false,
+              "sessions": [
+                {
+                  "routineRef": "build-shoulders",
+                  "fallbackTitle": "Build: Shoulders",
+                  "label": "Main"
+                },
+                {
+                  "routineRef": "beast-abs",
+                  "fallbackTitle": "Beast: Abs",
+                  "label": "Add-on",
+                  "notes": "11m core finisher"
+                }
+              ]
+            },
+            {
+              "dayOffset": 5,
+              "routineRef": "build-legs",
+              "fallbackTitle": "Build: Legs",
+              "isRestDay": false,
+              "notes": "Optional extra leg or catch-up day; Huge Phase 1 repeats Build split."
+            },
+            {
+              "dayOffset": 6,
+              "isRestDay": true,
+              "fallbackTitle": "Rest Day",
+              "notes": ""
+            }
+          ]
+        },
+        {
+          "blockName": "Block 2 \u2014 Bulk (Weeks 4\u20139)",
+          "repeatWeeks": 6,
+          "weekDays": [
+            {
+              "dayOffset": 0,
+              "routineRef": "bulk-chest",
+              "fallbackTitle": "Bulk: Chest",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 1,
+              "routineRef": "bulk-legs",
+              "fallbackTitle": "Bulk: Legs",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 2,
+              "routineRef": "bulk-back",
+              "fallbackTitle": "Bulk: Back",
+              "isRestDay": false,
+              "sessions": [
+                {
+                  "routineRef": "bulk-back",
+                  "fallbackTitle": "Bulk: Back",
+                  "label": "Main"
+                },
+                {
+                  "routineRef": "beast-abs",
+                  "fallbackTitle": "Beast: Abs",
+                  "label": "Add-on",
+                  "notes": "11m core finisher"
+                }
+              ]
+            },
+            {
+              "dayOffset": 3,
+              "routineRef": "bulk-arms",
+              "fallbackTitle": "Bulk: Arms",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 4,
+              "routineRef": "bulk-shoulders",
+              "fallbackTitle": "Bulk: Shoulders",
+              "isRestDay": false,
+              "sessions": [
+                {
+                  "routineRef": "bulk-shoulders",
+                  "fallbackTitle": "Bulk: Shoulders",
+                  "label": "Main"
+                },
+                {
+                  "routineRef": "beast-abs",
+                  "fallbackTitle": "Beast: Abs",
+                  "label": "Add-on",
+                  "notes": "11m core finisher"
+                }
+              ]
+            },
+            {
+              "dayOffset": 5,
+              "routineRef": "bulk-chest",
+              "fallbackTitle": "Bulk: Chest",
+              "isRestDay": false,
+              "notes": "6th day volume rotation (Bulk: Chest / Back / Arms)"
+            },
+            {
+              "dayOffset": 6,
+              "isRestDay": true,
+              "fallbackTitle": "Rest Day",
+              "notes": ""
+            }
+          ]
+        },
+        {
+          "blockName": "Block 3 \u2014 Beast (Weeks 10\u201312)",
+          "repeatWeeks": 3,
+          "weekDays": [
+            {
+              "dayOffset": 0,
+              "routineRef": "bulk-chest",
+              "fallbackTitle": "Bulk: Chest",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 1,
+              "routineRef": "bulk-legs",
+              "fallbackTitle": "Bulk: Legs",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 2,
+              "routineRef": "bulk-back",
+              "fallbackTitle": "Bulk: Back",
+              "isRestDay": false,
+              "sessions": [
+                {
+                  "routineRef": "bulk-back",
+                  "fallbackTitle": "Bulk: Back",
+                  "label": "Main"
+                },
+                {
+                  "routineRef": "beast-abs",
+                  "fallbackTitle": "Beast: Abs",
+                  "label": "Add-on",
+                  "notes": "11m core finisher"
+                }
+              ]
+            },
+            {
+              "dayOffset": 3,
+              "routineRef": "bulk-arms",
+              "fallbackTitle": "Bulk: Arms",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 4,
+              "routineRef": "bulk-shoulders",
+              "fallbackTitle": "Bulk: Shoulders",
+              "isRestDay": false,
+              "sessions": [
+                {
+                  "routineRef": "bulk-shoulders",
+                  "fallbackTitle": "Bulk: Shoulders",
+                  "label": "Main"
+                },
+                {
+                  "routineRef": "beast-abs",
+                  "fallbackTitle": "Beast: Abs",
+                  "label": "Add-on",
+                  "notes": "11m core finisher"
+                }
+              ]
+            },
+            {
+              "dayOffset": 5,
+              "routineRef": "build-chest-tris",
+              "fallbackTitle": "Build: Chest/Tris",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 6,
+              "isRestDay": true,
+              "fallbackTitle": "Rest Day",
+              "notes": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

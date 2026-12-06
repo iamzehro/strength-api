@@ -1,0 +1,2458 @@
+{
+  "format": "strength.bundle",
+  "schemaVersion": 1,
+  "exercises": [
+    {
+      "name": "Dumbbell Squat",
+      "aliases": [
+        "DB Squat",
+        "Two-Dumbbell Squat"
+      ],
+      "bodyParts": [
+        "Legs"
+      ],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "targetMuscles": [
+        "Quadriceps",
+        "Gluteus Maximus"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Erector Spinae",
+        "Core"
+      ],
+      "primaryMovementPattern": "Squat",
+      "category": "Free Weights",
+      "difficulty": "Intermediate",
+      "mechanics": "Compound",
+      "trackingType": "WEIGHT_REPS",
+      "instructions": [
+        "Stand with feet shoulder-width apart holding a pair of dumbbells at your sides or racked at your shoulders.",
+        "Brace your core, push your hips back, and bend your knees until thighs are parallel to the floor.",
+        "Drive through your mid-foot and heels to stand tall while keeping your chest proud."
+      ],
+      "formCues": [
+        "Keep knees tracking in line with toes",
+        "Maintain a neutral spine throughout the descent",
+        "Drive hips forward smoothly to lockout without hyperextending"
+      ],
+      "commonMistakes": [
+        "Allowing knees to cave inward on the ascent",
+        "Rounding the lower back at the bottom of the squat"
+      ]
+    },
+    {
+      "name": "Dumbbell Reverse Lunge",
+      "aliases": [
+        "DB Reverse Lunge",
+        "Weighted Reverse Lunge"
+      ],
+      "bodyParts": [
+        "Legs"
+      ],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "targetMuscles": [
+        "Quadriceps",
+        "Gluteus Maximus"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Adductors",
+        "Core"
+      ],
+      "primaryMovementPattern": "Lunge",
+      "category": "Free Weights",
+      "difficulty": "Intermediate",
+      "mechanics": "Compound",
+      "trackingType": "WEIGHT_REPS",
+      "instructions": [
+        "Stand upright holding dumbbells at your sides with feet hip-width apart.",
+        "Step one foot backward and lower both knees toward 90 degrees while keeping your torso upright.",
+        "Press through your front heel to return to the starting stance and alternate legs."
+      ],
+      "formCues": [
+        "Keep front shin mostly vertical at the bottom",
+        "Control the backward step without slamming the rear knee",
+        "Keep shoulders stacked over hips"
+      ],
+      "commonMistakes": [
+        "Leaning torso excessively forward over the front knee",
+        "Stepping too narrow like a tightrope and losing balance"
+      ]
+    },
+    {
+      "name": "Renegade Row",
+      "aliases": [
+        "Dumbbell Renegade Row",
+        "Plank Row"
+      ],
+      "bodyParts": [
+        "Back",
+        "Core"
+      ],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "targetMuscles": [
+        "Latissimus Dorsi",
+        "Rhomboids",
+        "Rectus Abdominis"
+      ],
+      "secondaryMuscles": [
+        "Transverse Abdominis",
+        "Anterior Deltoid",
+        "Biceps Brachii"
+      ],
+      "primaryMovementPattern": "Horizontal Pull",
+      "category": "Free Weights",
+      "difficulty": "Intermediate",
+      "mechanics": "Compound",
+      "trackingType": "WEIGHT_REPS",
+      "instructions": [
+        "Assume a high plank gripping two dumbbells beneath your shoulders with feet set wide for stability.",
+        "Brace your core and glutes to prevent hip sway, then row one dumbbell toward your hip.",
+        "Lower under control and alternate sides without rotating your torso."
+      ],
+      "formCues": [
+        "Widen stance to lock hips square to the floor",
+        "Press supporting palm firmly into the dumbbell",
+        "Pull elbow back toward the hip pocket"
+      ],
+      "commonMistakes": [
+        "Twisting hips upward on each row",
+        "Setting feet too close together"
+      ]
+    },
+    {
+      "name": "Bicycle Crunch",
+      "aliases": [
+        "Supine Bicycle Crunch",
+        "Air Bike Crunch"
+      ],
+      "bodyParts": [
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Yoga Mat"
+      ],
+      "targetMuscles": [
+        "Rectus Abdominis",
+        "Obliques"
+      ],
+      "secondaryMuscles": [
+        "Hip Flexors"
+      ],
+      "primaryMovementPattern": "Rotation / Anti-Rotation",
+      "category": "Core",
+      "difficulty": "Beginner",
+      "mechanics": "Isolation",
+      "trackingType": "BODYWEIGHT_REPS",
+      "instructions": [
+        "Lie supine with your lower back pressed into the floor, fingertips lightly behind your ears, and legs lifted.",
+        "Rotate your torso to bring one elbow toward the opposite knee while extending the other leg long.",
+        "Switch sides smoothly with controlled shoulder rotation rather than pulling on your neck."
+      ],
+      "formCues": [
+        "Lead the twist with your ribcage rather than your elbow",
+        "Keep lower back anchored against the mat",
+        "Fully extend the straightening leg on each rep"
+      ],
+      "commonMistakes": [
+        "Yanking the head forward with interlaced fingers",
+        "Rushing reps with momentum instead of controlled rotation"
+      ]
+    }
+  ],
+  "routines": [
+    {
+      "refKey": "dd-c1-total-body",
+      "name": "Dig Deeper: Total Body Circuit",
+      "description": "Collection 1 foundational time-under-tension full-body circuit building muscular endurance and movement control.",
+      "category": "Full Body",
+      "trackingMode": "STRENGTH",
+      "exercises": [
+        {
+          "exerciseName": "Dumbbell Squat",
+          "note": "Circuit 1 \u2014 controlled 3s eccentric.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            }
+          ],
+          "groupKey": "dd-c1tb-1",
+          "groupName": "Collection 1 Total Body Circuit A",
+          "betweenExerciseRestSeconds": 15
+        },
+        {
+          "exerciseName": "Dumbbell Bench Press",
+          "note": "Circuit 1 \u2014 full range flat press.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            }
+          ],
+          "groupKey": "dd-c1tb-1",
+          "groupName": "Collection 1 Total Body Circuit A",
+          "betweenExerciseRestSeconds": 15
+        },
+        {
+          "exerciseName": "Dumbbell Bent-Over Row",
+          "note": "Circuit 1 \u2014 pause at top.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            }
+          ],
+          "groupKey": "dd-c1tb-1",
+          "groupName": "Collection 1 Total Body Circuit A",
+          "betweenExerciseRestSeconds": 15
+        },
+        {
+          "exerciseName": "Dumbbell Shoulder Press",
+          "note": "Circuit 1 \u2014 strict overhead press.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            }
+          ],
+          "groupKey": "dd-c1tb-1",
+          "groupName": "Collection 1 Total Body Circuit A",
+          "betweenExerciseRestSeconds": 15
+        },
+        {
+          "exerciseName": "Dumbbell Romanian Deadlift",
+          "note": "Circuit 2 \u2014 hamstring hinge.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            }
+          ],
+          "groupKey": "dd-c1tb-2",
+          "groupName": "Collection 1 Total Body Circuit B",
+          "betweenExerciseRestSeconds": 15
+        },
+        {
+          "exerciseName": "Dumbbell Reverse Lunge",
+          "note": "Circuit 2 \u2014 alternating lunges.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            }
+          ],
+          "groupKey": "dd-c1tb-2",
+          "groupName": "Collection 1 Total Body Circuit B",
+          "betweenExerciseRestSeconds": 15
+        },
+        {
+          "exerciseName": "Dumbbell Biceps Curl",
+          "note": "Circuit 2 \u2014 controlled curls.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            }
+          ],
+          "groupKey": "dd-c1tb-2",
+          "groupName": "Collection 1 Total Body Circuit B",
+          "betweenExerciseRestSeconds": 15
+        },
+        {
+          "exerciseName": "Plank",
+          "note": "Circuit 2 \u2014 core brace finisher.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "durationSeconds": 45
+            },
+            {
+              "setType": "WORKING",
+              "durationSeconds": 45
+            },
+            {
+              "setType": "WORKING",
+              "durationSeconds": 45
+            }
+          ],
+          "groupKey": "dd-c1tb-2",
+          "groupName": "Collection 1 Total Body Circuit B",
+          "betweenExerciseRestSeconds": 15
+        }
+      ]
+    },
+    {
+      "refKey": "dd-c1-upper",
+      "name": "Dig Deeper: Upper Body Circuit",
+      "description": "Collection 1 upper-body circuit pairing chest, back, shoulders, and arms in steady 3-round flows.",
+      "category": "Upper Body",
+      "trackingMode": "STRENGTH",
+      "exercises": [
+        {
+          "exerciseName": "Incline Dumbbell Press",
+          "note": "Upper Circuit A.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            }
+          ],
+          "groupKey": "dd-c1u-1",
+          "groupName": "Upper Body Circuit A",
+          "betweenExerciseRestSeconds": 15
+        },
+        {
+          "exerciseName": "Single-Arm Dumbbell Row",
+          "note": "Upper Circuit A \u2014 12 per arm.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            }
+          ],
+          "groupKey": "dd-c1u-1",
+          "groupName": "Upper Body Circuit A",
+          "betweenExerciseRestSeconds": 15
+        },
+        {
+          "exerciseName": "Arnold Press",
+          "note": "Upper Circuit A \u2014 smooth rotation.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            }
+          ],
+          "groupKey": "dd-c1u-1",
+          "groupName": "Upper Body Circuit A",
+          "betweenExerciseRestSeconds": 15
+        },
+        {
+          "exerciseName": "Flat Dumbbell Fly",
+          "note": "Upper Circuit B.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            }
+          ],
+          "groupKey": "dd-c1u-2",
+          "groupName": "Upper Body Circuit B",
+          "betweenExerciseRestSeconds": 15
+        },
+        {
+          "exerciseName": "Dumbbell Hammer Curl",
+          "note": "Upper Circuit B.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            }
+          ],
+          "groupKey": "dd-c1u-2",
+          "groupName": "Upper Body Circuit B",
+          "betweenExerciseRestSeconds": 15
+        },
+        {
+          "exerciseName": "Dumbbell Skull Crusher",
+          "note": "Upper Circuit B.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            }
+          ],
+          "groupKey": "dd-c1u-2",
+          "groupName": "Upper Body Circuit B",
+          "betweenExerciseRestSeconds": 15
+        }
+      ]
+    },
+    {
+      "refKey": "dd-c1-lower",
+      "name": "Dig Deeper: Lower Body Circuit",
+      "description": "Collection 1 lower-body strength circuit emphasizing deep tempo squats, split squats, RDLs, and calves.",
+      "category": "Lower Body",
+      "trackingMode": "STRENGTH",
+      "exercises": [
+        {
+          "exerciseName": "Weighted Sumo Squat",
+          "note": "Lower Circuit A.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            }
+          ],
+          "groupKey": "dd-c1l-1",
+          "groupName": "Lower Body Circuit A",
+          "betweenExerciseRestSeconds": 15
+        },
+        {
+          "exerciseName": "Dumbbell Walking Lunge",
+          "note": "Lower Circuit A.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            }
+          ],
+          "groupKey": "dd-c1l-1",
+          "groupName": "Lower Body Circuit A",
+          "betweenExerciseRestSeconds": 15
+        },
+        {
+          "exerciseName": "Dumbbell Romanian Deadlift",
+          "note": "Lower Circuit A.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            }
+          ],
+          "groupKey": "dd-c1l-1",
+          "groupName": "Lower Body Circuit A",
+          "betweenExerciseRestSeconds": 15
+        },
+        {
+          "exerciseName": "Dumbbell Bulgarian Split Squat",
+          "note": "Lower Circuit B \u2014 10 per leg.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10
+            }
+          ],
+          "groupKey": "dd-c1l-2",
+          "groupName": "Lower Body Circuit B",
+          "betweenExerciseRestSeconds": 15
+        },
+        {
+          "exerciseName": "Dumbbell Hip Thrust",
+          "note": "Lower Circuit B \u2014 2s glute squeeze.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 15
+            }
+          ],
+          "groupKey": "dd-c1l-2",
+          "groupName": "Lower Body Circuit B",
+          "betweenExerciseRestSeconds": 15
+        },
+        {
+          "exerciseName": "Single-Leg Dumbbell Calf Raise",
+          "note": "Lower Circuit B.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 15
+            }
+          ],
+          "groupKey": "dd-c1l-2",
+          "groupName": "Lower Body Circuit B",
+          "betweenExerciseRestSeconds": 15
+        }
+      ]
+    },
+    {
+      "refKey": "dd-c1-upper-core",
+      "name": "Dig Deeper: Upper & Core Circuit",
+      "description": "Collection 1 push-up, pull, shoulder, and core circuit reinforcing trunk stability.",
+      "category": "Upper Body",
+      "trackingMode": "STRENGTH",
+      "exercises": [
+        {
+          "exerciseName": "Push-Up",
+          "note": "Upper & Core Circuit A.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            }
+          ],
+          "groupKey": "dd-c1uc-1",
+          "groupName": "Upper & Core Circuit A",
+          "betweenExerciseRestSeconds": 15
+        },
+        {
+          "exerciseName": "Renegade Row",
+          "note": "Upper & Core Circuit A.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10
+            }
+          ],
+          "groupKey": "dd-c1uc-1",
+          "groupName": "Upper & Core Circuit A",
+          "betweenExerciseRestSeconds": 15
+        },
+        {
+          "exerciseName": "Dumbbell Lateral Raise",
+          "note": "Upper & Core Circuit A.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            }
+          ],
+          "groupKey": "dd-c1uc-1",
+          "groupName": "Upper & Core Circuit A",
+          "betweenExerciseRestSeconds": 15
+        },
+        {
+          "exerciseName": "Bicycle Crunch",
+          "note": "Core Circuit B.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 30,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 20
+            },
+            {
+              "setType": "WORKING",
+              "reps": 20
+            },
+            {
+              "setType": "WORKING",
+              "reps": 20
+            }
+          ],
+          "groupKey": "dd-c1uc-2",
+          "groupName": "Core Finisher Circuit",
+          "betweenExerciseRestSeconds": 10
+        },
+        {
+          "exerciseName": "Reverse Crunch",
+          "note": "Core Circuit B.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 30,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 15
+            }
+          ],
+          "groupKey": "dd-c1uc-2",
+          "groupName": "Core Finisher Circuit",
+          "betweenExerciseRestSeconds": 10
+        },
+        {
+          "exerciseName": "Side Plank",
+          "note": "Core Circuit B \u2014 alternate sides.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 30,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "durationSeconds": 30
+            },
+            {
+              "setType": "WORKING",
+              "durationSeconds": 30
+            },
+            {
+              "setType": "WORKING",
+              "durationSeconds": 30
+            }
+          ],
+          "groupKey": "dd-c1uc-2",
+          "groupName": "Core Finisher Circuit",
+          "betweenExerciseRestSeconds": 10
+        }
+      ]
+    },
+    {
+      "refKey": "dd-steady-state",
+      "name": "Dig Deeper: Steady State Cardio",
+      "description": "35-minute low-impact aerobic steady-state conditioning designed to improve recovery and fat oxidation without draining strength gains.",
+      "category": "Conditioning",
+      "trackingMode": "GUIDED",
+      "targetDurationMinutes": 35,
+      "exercises": []
+    },
+    {
+      "refKey": "dd-c2-chest-tri",
+      "name": "Dig Deeper: Sculpt Chest & Triceps",
+      "description": "Collection 2 hypertrophy supersets and trisets targeting chest fullness and tricep definition.",
+      "category": "Upper Body",
+      "trackingMode": "STRENGTH",
+      "exercises": [
+        {
+          "exerciseName": "Dumbbell Bench Press",
+          "note": "Superset 1 \u2014 heavy flat press.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10
+            }
+          ],
+          "groupKey": "dd-c2ct-1",
+          "groupName": "Superset 1: Bench Press / Fly",
+          "betweenExerciseRestSeconds": 10
+        },
+        {
+          "exerciseName": "Flat Dumbbell Fly",
+          "note": "Superset 1 \u2014 deep stretch.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            }
+          ],
+          "groupKey": "dd-c2ct-1",
+          "groupName": "Superset 1: Bench Press / Fly",
+          "betweenExerciseRestSeconds": 10
+        },
+        {
+          "exerciseName": "Incline Dumbbell Press",
+          "note": "Superset 2 \u2014 incline press.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10
+            }
+          ],
+          "groupKey": "dd-c2ct-2",
+          "groupName": "Superset 2: Incline Press / Squeeze Press",
+          "betweenExerciseRestSeconds": 10
+        },
+        {
+          "exerciseName": "Dumbbell Squeeze Press",
+          "note": "Superset 2 \u2014 constant inward pressure.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            }
+          ],
+          "groupKey": "dd-c2ct-2",
+          "groupName": "Superset 2: Incline Press / Squeeze Press",
+          "betweenExerciseRestSeconds": 10
+        },
+        {
+          "exerciseName": "Dumbbell Skull Crusher",
+          "note": "Triset \u2014 triceps.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            }
+          ],
+          "groupKey": "dd-c2ct-3",
+          "groupName": "Triceps Triset",
+          "betweenExerciseRestSeconds": 10
+        },
+        {
+          "exerciseName": "Overhead Dumbbell Tricep Extension",
+          "note": "Triset \u2014 overhead stretch.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            }
+          ],
+          "groupKey": "dd-c2ct-3",
+          "groupName": "Triceps Triset",
+          "betweenExerciseRestSeconds": 10
+        },
+        {
+          "exerciseName": "Dumbbell Tricep Kickback",
+          "note": "Triset \u2014 peak contraction.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            }
+          ],
+          "groupKey": "dd-c2ct-3",
+          "groupName": "Triceps Triset",
+          "betweenExerciseRestSeconds": 10
+        }
+      ]
+    },
+    {
+      "refKey": "dd-c2-back-bi",
+      "name": "Dig Deeper: Sculpt Back & Biceps",
+      "description": "Collection 2 back-and-biceps supersets for V-taper width and arm density.",
+      "category": "Upper Body",
+      "trackingMode": "STRENGTH",
+      "exercises": [
+        {
+          "exerciseName": "Chest-Supported Dumbbell Row",
+          "note": "Superset 1 \u2014 prone bench row.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10
+            }
+          ],
+          "groupKey": "dd-c2bb-1",
+          "groupName": "Superset 1: Supported Row / Pullover",
+          "betweenExerciseRestSeconds": 10
+        },
+        {
+          "exerciseName": "Dumbbell Pullover",
+          "note": "Superset 1 \u2014 stretch lats overhead.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            }
+          ],
+          "groupKey": "dd-c2bb-1",
+          "groupName": "Superset 1: Supported Row / Pullover",
+          "betweenExerciseRestSeconds": 10
+        },
+        {
+          "exerciseName": "Single-Arm Dumbbell Row",
+          "note": "Superset 2 \u2014 heavy unilateral row.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10
+            }
+          ],
+          "groupKey": "dd-c2bb-2",
+          "groupName": "Superset 2: Single-Arm Row / Rear Delt Fly",
+          "betweenExerciseRestSeconds": 10
+        },
+        {
+          "exerciseName": "Chest-Supported Rear Delt Fly",
+          "note": "Superset 2 \u2014 upper back & rear delts.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            }
+          ],
+          "groupKey": "dd-c2bb-2",
+          "groupName": "Superset 2: Single-Arm Row / Rear Delt Fly",
+          "betweenExerciseRestSeconds": 10
+        },
+        {
+          "exerciseName": "Dumbbell Biceps Curl",
+          "note": "Biceps Triset.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            }
+          ],
+          "groupKey": "dd-c2bb-3",
+          "groupName": "Biceps Triset",
+          "betweenExerciseRestSeconds": 10
+        },
+        {
+          "exerciseName": "Dumbbell Hammer Curl",
+          "note": "Biceps Triset.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            }
+          ],
+          "groupKey": "dd-c2bb-3",
+          "groupName": "Biceps Triset",
+          "betweenExerciseRestSeconds": 10
+        },
+        {
+          "exerciseName": "Concentration Curl",
+          "note": "Biceps Triset.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            }
+          ],
+          "groupKey": "dd-c2bb-3",
+          "groupName": "Biceps Triset",
+          "betweenExerciseRestSeconds": 10
+        }
+      ]
+    },
+    {
+      "refKey": "dd-c2-lower",
+      "name": "Dig Deeper: Sculpt Lower Body",
+      "description": "Collection 2 quad, hamstring, glute, and calf hypertrophy supersets.",
+      "category": "Lower Body",
+      "trackingMode": "STRENGTH",
+      "exercises": [
+        {
+          "exerciseName": "Dumbbell Squat",
+          "note": "Superset 1 \u2014 quad focus.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10
+            }
+          ],
+          "groupKey": "dd-c2l-1",
+          "groupName": "Superset 1: Squat / Reverse Lunge",
+          "betweenExerciseRestSeconds": 15
+        },
+        {
+          "exerciseName": "Dumbbell Reverse Lunge",
+          "note": "Superset 1 \u2014 controlled descent.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            }
+          ],
+          "groupKey": "dd-c2l-1",
+          "groupName": "Superset 1: Squat / Reverse Lunge",
+          "betweenExerciseRestSeconds": 15
+        },
+        {
+          "exerciseName": "Dumbbell Romanian Deadlift",
+          "note": "Superset 2 \u2014 posterior chain.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10
+            }
+          ],
+          "groupKey": "dd-c2l-2",
+          "groupName": "Superset 2: RDL / Hip Thrust",
+          "betweenExerciseRestSeconds": 15
+        },
+        {
+          "exerciseName": "Dumbbell Hip Thrust",
+          "note": "Superset 2 \u2014 glute bridge on bench.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            }
+          ],
+          "groupKey": "dd-c2l-2",
+          "groupName": "Superset 2: RDL / Hip Thrust",
+          "betweenExerciseRestSeconds": 15
+        },
+        {
+          "exerciseName": "Dumbbell Bulgarian Split Squat",
+          "note": "Superset 3 \u2014 split squat + calf raise.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10
+            }
+          ],
+          "groupKey": "dd-c2l-3",
+          "groupName": "Superset 3: Split Squat / Calf Raise",
+          "betweenExerciseRestSeconds": 10
+        },
+        {
+          "exerciseName": "Single-Leg Dumbbell Calf Raise",
+          "note": "Superset 3 \u2014 full pause at top.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 15
+            }
+          ],
+          "groupKey": "dd-c2l-3",
+          "groupName": "Superset 3: Split Squat / Calf Raise",
+          "betweenExerciseRestSeconds": 10
+        }
+      ]
+    },
+    {
+      "refKey": "dd-c2-shoulders-core",
+      "name": "Dig Deeper: Sculpt Shoulders & Core",
+      "description": "Collection 2 deltoid hypertrophy trisets and core stabilization finishers.",
+      "category": "Upper Body",
+      "trackingMode": "STRENGTH",
+      "exercises": [
+        {
+          "exerciseName": "Dumbbell Shoulder Press",
+          "note": "Shoulder Triset 1.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10
+            }
+          ],
+          "groupKey": "dd-c2sc-1",
+          "groupName": "Shoulder Triset 1",
+          "betweenExerciseRestSeconds": 10
+        },
+        {
+          "exerciseName": "Dumbbell Lateral Raise",
+          "note": "Shoulder Triset 1.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            }
+          ],
+          "groupKey": "dd-c2sc-1",
+          "groupName": "Shoulder Triset 1",
+          "betweenExerciseRestSeconds": 10
+        },
+        {
+          "exerciseName": "Dumbbell Front Raise",
+          "note": "Shoulder Triset 1.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            }
+          ],
+          "groupKey": "dd-c2sc-1",
+          "groupName": "Shoulder Triset 1",
+          "betweenExerciseRestSeconds": 10
+        },
+        {
+          "exerciseName": "Bent-Over Dumbbell Rear Delt Fly",
+          "note": "Superset 2 \u2014 rear delts & traps.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            }
+          ],
+          "groupKey": "dd-c2sc-2",
+          "groupName": "Superset 2: Rear Delt / Shrug",
+          "betweenExerciseRestSeconds": 10
+        },
+        {
+          "exerciseName": "Dumbbell Shrug",
+          "note": "Superset 2 \u2014 2s squeeze at top.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 15
+            }
+          ],
+          "groupKey": "dd-c2sc-2",
+          "groupName": "Superset 2: Rear Delt / Shrug",
+          "betweenExerciseRestSeconds": 10
+        },
+        {
+          "exerciseName": "V-Up",
+          "note": "Core Superset.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 30,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 15
+            }
+          ],
+          "groupKey": "dd-c2sc-3",
+          "groupName": "Core Finisher",
+          "betweenExerciseRestSeconds": 10
+        },
+        {
+          "exerciseName": "Plank",
+          "note": "Core Superset.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 30,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "durationSeconds": 45
+            },
+            {
+              "setType": "WORKING",
+              "durationSeconds": 45
+            },
+            {
+              "setType": "WORKING",
+              "durationSeconds": 45
+            }
+          ],
+          "groupKey": "dd-c2sc-3",
+          "groupName": "Core Finisher",
+          "betweenExerciseRestSeconds": 10
+        }
+      ]
+    },
+    {
+      "refKey": "dd-c2-total-body",
+      "name": "Dig Deeper: Sculpt Total Body",
+      "description": "Collection 2 full-body sculpting trisets hitting upper push/pull and lower-body strength.",
+      "category": "Full Body",
+      "trackingMode": "STRENGTH",
+      "exercises": [
+        {
+          "exerciseName": "Incline Dumbbell Press",
+          "note": "Total Body Triset 1.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10
+            }
+          ],
+          "groupKey": "dd-c2tb-1",
+          "groupName": "Total Body Triset 1",
+          "betweenExerciseRestSeconds": 15
+        },
+        {
+          "exerciseName": "Dumbbell Bent-Over Row",
+          "note": "Total Body Triset 1.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10
+            }
+          ],
+          "groupKey": "dd-c2tb-1",
+          "groupName": "Total Body Triset 1",
+          "betweenExerciseRestSeconds": 15
+        },
+        {
+          "exerciseName": "Dumbbell Step-Up",
+          "note": "Total Body Triset 1.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10
+            }
+          ],
+          "groupKey": "dd-c2tb-1",
+          "groupName": "Total Body Triset 1",
+          "betweenExerciseRestSeconds": 15
+        },
+        {
+          "exerciseName": "Arnold Press",
+          "note": "Total Body Triset 2.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10
+            }
+          ],
+          "groupKey": "dd-c2tb-2",
+          "groupName": "Total Body Triset 2",
+          "betweenExerciseRestSeconds": 15
+        },
+        {
+          "exerciseName": "Dumbbell Romanian Deadlift",
+          "note": "Total Body Triset 2.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10
+            }
+          ],
+          "groupKey": "dd-c2tb-2",
+          "groupName": "Total Body Triset 2",
+          "betweenExerciseRestSeconds": 15
+        },
+        {
+          "exerciseName": "Weighted Sumo Squat",
+          "note": "Total Body Triset 2.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            }
+          ],
+          "groupKey": "dd-c2tb-2",
+          "groupName": "Total Body Triset 2",
+          "betweenExerciseRestSeconds": 15
+        }
+      ]
+    },
+    {
+      "refKey": "dd-c3-chest",
+      "name": "Dig Deeper: No Excuses Chest",
+      "description": "Collection 3 heavy chest bodybuilding split using straight hypertrophy sets and drop-set finishers.",
+      "category": "Upper Body",
+      "trackingMode": "STRENGTH",
+      "exercises": [
+        {
+          "exerciseName": "Dumbbell Bench Press",
+          "note": "Heavy flat press + Drop Set.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8
+            },
+            {
+              "setType": "DROP",
+              "reps": 8
+            }
+          ]
+        },
+        {
+          "exerciseName": "Incline Dumbbell Press",
+          "note": "Incline press + Drop Set.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8
+            },
+            {
+              "setType": "DROP",
+              "reps": 8
+            }
+          ]
+        },
+        {
+          "exerciseName": "Incline Dumbbell Fly",
+          "note": "Incline fly superset with squeeze press.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            }
+          ],
+          "groupKey": "dd-c3c-1",
+          "groupName": "Fly / Squeeze Finisher",
+          "betweenExerciseRestSeconds": 10
+        },
+        {
+          "exerciseName": "Dumbbell Squeeze Press",
+          "note": "Constant tension press.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            }
+          ],
+          "groupKey": "dd-c3c-1",
+          "groupName": "Fly / Squeeze Finisher",
+          "betweenExerciseRestSeconds": 10
+        },
+        {
+          "exerciseName": "Decline Dumbbell Bench Press",
+          "note": "Controlled lower-chest overload.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "refKey": "dd-c3-back",
+      "name": "Dig Deeper: No Excuses Back",
+      "description": "Collection 3 heavy back split targeting lats, mid-back thickness, and traps.",
+      "category": "Upper Body",
+      "trackingMode": "STRENGTH",
+      "exercises": [
+        {
+          "exerciseName": "Dumbbell Bent-Over Row",
+          "note": "Heavy bent-over row + Drop Set.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8
+            },
+            {
+              "setType": "DROP",
+              "reps": 8
+            }
+          ]
+        },
+        {
+          "exerciseName": "Single-Arm Dumbbell Row",
+          "note": "Brace on bench + Drop Set.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8
+            },
+            {
+              "setType": "DROP",
+              "reps": 8
+            }
+          ]
+        },
+        {
+          "exerciseName": "Chest-Supported Dumbbell Row",
+          "note": "Back superset \u2014 mid-back squeeze.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            }
+          ],
+          "groupKey": "dd-c3b-1",
+          "groupName": "Row / Pullover Superset",
+          "betweenExerciseRestSeconds": 10
+        },
+        {
+          "exerciseName": "Dumbbell Pullover",
+          "note": "Back superset \u2014 deep lat stretch.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            }
+          ],
+          "groupKey": "dd-c3b-1",
+          "groupName": "Row / Pullover Superset",
+          "betweenExerciseRestSeconds": 10
+        },
+        {
+          "exerciseName": "Dumbbell Shrug",
+          "note": "Heavy traps + Drop Set.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10
+            },
+            {
+              "setType": "DROP",
+              "reps": 10
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "refKey": "dd-c3-legs",
+      "name": "Dig Deeper: No Excuses Legs",
+      "description": "Collection 3 heavy lower-body hypertrophy day with straight sets, drop sets, and calf supersets.",
+      "category": "Lower Body",
+      "trackingMode": "STRENGTH",
+      "exercises": [
+        {
+          "exerciseName": "Dumbbell Squat",
+          "note": "Heavy squat + Drop Set.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 75,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8
+            },
+            {
+              "setType": "DROP",
+              "reps": 8
+            }
+          ]
+        },
+        {
+          "exerciseName": "Dumbbell Romanian Deadlift",
+          "note": "Heavy RDL + Drop Set.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 75,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8
+            },
+            {
+              "setType": "DROP",
+              "reps": 8
+            }
+          ]
+        },
+        {
+          "exerciseName": "Dumbbell Bulgarian Split Squat",
+          "note": "Unilateral quad/glute overload.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10
+            }
+          ]
+        },
+        {
+          "exerciseName": "Dumbbell Hip Thrust",
+          "note": "Glute finisher.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            }
+          ],
+          "groupKey": "dd-c3l-1",
+          "groupName": "Hip Thrust / Calf Superset",
+          "betweenExerciseRestSeconds": 10
+        },
+        {
+          "exerciseName": "Single-Leg Dumbbell Calf Raise",
+          "note": "Calf raise + Drop Set.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 15
+            },
+            {
+              "setType": "DROP",
+              "reps": 15
+            }
+          ],
+          "groupKey": "dd-c3l-1",
+          "groupName": "Hip Thrust / Calf Superset",
+          "betweenExerciseRestSeconds": 10
+        }
+      ]
+    },
+    {
+      "refKey": "dd-c3-shoulders",
+      "name": "Dig Deeper: No Excuses Shoulders",
+      "description": "Collection 3 heavy deltoid split built around overhead pressing, lateral drop sets, and rear delts.",
+      "category": "Upper Body",
+      "trackingMode": "STRENGTH",
+      "exercises": [
+        {
+          "exerciseName": "Dumbbell Shoulder Press",
+          "note": "Seated overhead press + Drop Set.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8
+            },
+            {
+              "setType": "DROP",
+              "reps": 8
+            }
+          ]
+        },
+        {
+          "exerciseName": "Dumbbell Lateral Raise",
+          "note": "Lateral raise + Drop Set.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10
+            },
+            {
+              "setType": "DROP",
+              "reps": 10
+            }
+          ]
+        },
+        {
+          "exerciseName": "Arnold Press",
+          "note": "Shoulder superset \u2014 front & lateral delts.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10
+            }
+          ],
+          "groupKey": "dd-c3s-1",
+          "groupName": "Arnold / Rear Delt Superset",
+          "betweenExerciseRestSeconds": 10
+        },
+        {
+          "exerciseName": "Bent-Over Dumbbell Rear Delt Fly",
+          "note": "Shoulder superset \u2014 posterior delts.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            }
+          ],
+          "groupKey": "dd-c3s-1",
+          "groupName": "Arnold / Rear Delt Superset",
+          "betweenExerciseRestSeconds": 10
+        },
+        {
+          "exerciseName": "Dumbbell Upright Row",
+          "note": "Controlled trap/delt pull.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "refKey": "dd-c3-arms-abs",
+      "name": "Dig Deeper: No Excuses Arms & Abs",
+      "description": "Collection 3 dedicated biceps, triceps, and core hypertrophy split with drop sets and supersets.",
+      "category": "Arms",
+      "trackingMode": "STRENGTH",
+      "exercises": [
+        {
+          "exerciseName": "Dumbbell Biceps Curl",
+          "note": "Arm Superset 1 + Drop Set.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8
+            },
+            {
+              "setType": "DROP",
+              "reps": 8
+            }
+          ],
+          "groupKey": "dd-c3aa-1",
+          "groupName": "Superset 1: Biceps Curl / Skull Crusher",
+          "betweenExerciseRestSeconds": 10
+        },
+        {
+          "exerciseName": "Dumbbell Skull Crusher",
+          "note": "Arm Superset 1 + Drop Set.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8
+            },
+            {
+              "setType": "DROP",
+              "reps": 8
+            }
+          ],
+          "groupKey": "dd-c3aa-1",
+          "groupName": "Superset 1: Biceps Curl / Skull Crusher",
+          "betweenExerciseRestSeconds": 10
+        },
+        {
+          "exerciseName": "Dumbbell Hammer Curl",
+          "note": "Arm Superset 2.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10
+            }
+          ],
+          "groupKey": "dd-c3aa-2",
+          "groupName": "Superset 2: Hammer Curl / Overhead Ext",
+          "betweenExerciseRestSeconds": 10
+        },
+        {
+          "exerciseName": "Overhead Dumbbell Tricep Extension",
+          "note": "Arm Superset 2.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10
+            }
+          ],
+          "groupKey": "dd-c3aa-2",
+          "groupName": "Superset 2: Hammer Curl / Overhead Ext",
+          "betweenExerciseRestSeconds": 10
+        },
+        {
+          "exerciseName": "Concentration Curl",
+          "note": "Isolation finisher.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            }
+          ],
+          "groupKey": "dd-c3aa-3",
+          "groupName": "Superset 3: Concentration / Kickback",
+          "betweenExerciseRestSeconds": 10
+        },
+        {
+          "exerciseName": "Dumbbell Tricep Kickback",
+          "note": "Isolation finisher.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            }
+          ],
+          "groupKey": "dd-c3aa-3",
+          "groupName": "Superset 3: Concentration / Kickback",
+          "betweenExerciseRestSeconds": 10
+        },
+        {
+          "exerciseName": "Bicycle Crunch",
+          "note": "Abs finisher.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 30,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 20
+            },
+            {
+              "setType": "WORKING",
+              "reps": 20
+            }
+          ],
+          "groupKey": "dd-c3aa-4",
+          "groupName": "Core Finisher",
+          "betweenExerciseRestSeconds": 10
+        },
+        {
+          "exerciseName": "Plank",
+          "note": "Abs finisher.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 30,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "durationSeconds": 45
+            },
+            {
+              "setType": "WORKING",
+              "durationSeconds": 45
+            }
+          ],
+          "groupKey": "dd-c3aa-4",
+          "groupName": "Core Finisher",
+          "betweenExerciseRestSeconds": 10
+        }
+      ]
+    }
+  ],
+  "programs": [
+    {
+      "name": "Dig Deeper",
+      "description": "12-week 5-day/week dumbbell bodybuilding and body-recomposition program progressing from Foundational Circuits (Wks 1\u20134) to Sculpt & Define (Wks 5\u20138) and No Excuses heavy splits (Wks 9\u201312).",
+      "structureType": "MULTI_WEEK_SCHEDULE",
+      "phaseBlocks": [
+        {
+          "blockName": "Collection 1 \u2014 Foundational Circuit (Weeks 1\u20134)",
+          "repeatWeeks": 4,
+          "weekDays": [
+            {
+              "dayOffset": 0,
+              "routineRef": "dd-c1-total-body",
+              "fallbackTitle": "Total Body Circuit",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 1,
+              "routineRef": "dd-c1-upper",
+              "fallbackTitle": "Upper Body Circuit",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 2,
+              "routineRef": "dd-c1-lower",
+              "fallbackTitle": "Lower Body Circuit",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 3,
+              "routineRef": "dd-steady-state",
+              "fallbackTitle": "Steady State Cardio",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 4,
+              "routineRef": "dd-c1-upper-core",
+              "fallbackTitle": "Upper & Core Circuit",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 5,
+              "isRestDay": true,
+              "fallbackTitle": "Rest Day",
+              "notes": ""
+            },
+            {
+              "dayOffset": 6,
+              "isRestDay": true,
+              "fallbackTitle": "Rest Day",
+              "notes": ""
+            }
+          ]
+        },
+        {
+          "blockName": "Collection 2 \u2014 Sculpt & Define (Weeks 5\u20138)",
+          "repeatWeeks": 4,
+          "weekDays": [
+            {
+              "dayOffset": 0,
+              "routineRef": "dd-c2-chest-tri",
+              "fallbackTitle": "Sculpt Chest & Triceps",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 1,
+              "routineRef": "dd-c2-back-bi",
+              "fallbackTitle": "Sculpt Back & Biceps",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 2,
+              "routineRef": "dd-c2-lower",
+              "fallbackTitle": "Sculpt Lower Body",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 3,
+              "routineRef": "dd-c2-shoulders-core",
+              "fallbackTitle": "Sculpt Shoulders & Core",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 4,
+              "routineRef": "dd-c2-total-body",
+              "fallbackTitle": "Sculpt Total Body",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 5,
+              "isRestDay": true,
+              "fallbackTitle": "Rest Day",
+              "notes": ""
+            },
+            {
+              "dayOffset": 6,
+              "isRestDay": true,
+              "fallbackTitle": "Rest Day",
+              "notes": ""
+            }
+          ]
+        },
+        {
+          "blockName": "Collection 3 \u2014 No Excuses (Weeks 9\u201312)",
+          "repeatWeeks": 4,
+          "weekDays": [
+            {
+              "dayOffset": 0,
+              "routineRef": "dd-c3-chest",
+              "fallbackTitle": "No Excuses Chest",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 1,
+              "routineRef": "dd-c3-back",
+              "fallbackTitle": "No Excuses Back",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 2,
+              "routineRef": "dd-c3-legs",
+              "fallbackTitle": "No Excuses Legs",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 3,
+              "routineRef": "dd-c3-shoulders",
+              "fallbackTitle": "No Excuses Shoulders",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 4,
+              "routineRef": "dd-c3-arms-abs",
+              "fallbackTitle": "No Excuses Arms & Abs",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 5,
+              "isRestDay": true,
+              "fallbackTitle": "Rest Day",
+              "notes": ""
+            },
+            {
+              "dayOffset": 6,
+              "isRestDay": true,
+              "fallbackTitle": "Rest Day",
+              "notes": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
