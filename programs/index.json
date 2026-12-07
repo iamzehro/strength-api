@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T06:36:00Z",
+  "updatedAt": "2026-12-07T04:00:00Z",
   "programs": [
     {
       "id": "p90x-classic",
@@ -25,8 +25,8 @@
         "90-Day",
         "Home Gym"
       ],
-      "routineCount": 11,
-      "version": 2
+      "version": 3,
+      "routineCount": 11
     },
     {
       "id": "p90x-lean",
@@ -51,8 +51,8 @@
         "Core",
         "90-Day"
       ],
-      "routineCount": 10,
-      "version": 2
+      "version": 3,
+      "routineCount": 11
     },
     {
       "id": "p90x-doubles",
@@ -77,8 +77,8 @@
         "Conditioning",
         "90-Day"
       ],
-      "routineCount": 12,
-      "version": 2
+      "version": 3,
+      "routineCount": 12
     },
     {
       "id": "p90x2-classic",
@@ -105,8 +105,8 @@
         "Mobility",
         "90-Day"
       ],
-      "routineCount": 12,
-      "version": 2
+      "version": 3,
+      "routineCount": 12
     },
     {
       "id": "p90x3-classic",
@@ -131,8 +131,8 @@
         "Balanced",
         "90-Day"
       ],
-      "routineCount": 16,
-      "version": 2
+      "version": 3,
+      "routineCount": 16
     },
     {
       "id": "p90x3-lean",
@@ -157,8 +157,8 @@
         "Core",
         "90-Day"
       ],
-      "routineCount": 13,
-      "version": 2
+      "version": 3,
+      "routineCount": 14
     },
     {
       "id": "p90x3-mass",
@@ -183,13 +183,13 @@
         "Strength",
         "90-Day"
       ],
-      "routineCount": 14,
-      "version": 2
+      "version": 3,
+      "routineCount": 13
     },
     {
       "id": "p90x3-doubles",
       "name": "P90X3 Doubles",
-      "description": "13-week two-a-day P90X3 progression combining morning strength workouts with afternoon cardio and core doubles in Blocks 2 and 3.",
+      "description": "13-week two-a-day P90X3 progression adding Cold Start warm-ups in Block 1, morning/evening doubles in Blocks 2-3, and Ab Ripper X3 pairings.",
       "file": "p90x3-doubles.json",
       "series": "P90X3",
       "variant": "Doubles",
@@ -209,13 +209,13 @@
         "High Volume",
         "90-Day"
       ],
-      "routineCount": 16,
-      "version": 2
+      "version": 3,
+      "routineCount": 18
     },
     {
       "id": "p90x3-elite",
       "name": "P90X3 Elite Block",
-      "description": "4-week post-90-day elite block pairing 5-move Complex Upper and Complex Lower P.A.P. circuits with Ab Ripper X3 add-ons.",
+      "description": "4-week post-90-day elite block pairing 5-move Complex Upper and Complex Lower P.A.P. circuits with Ab Ripper X3 add-ons and Week 17 Elite Week.",
       "file": "p90x3-elite.json",
       "series": "P90X3",
       "variant": "Elite",
@@ -235,8 +235,8 @@
         "Complexes",
         "4-Week"
       ],
-      "routineCount": 7,
-      "version": 2
+      "version": 3,
+      "routineCount": 9
     },
     {
       "id": "body-beast-huge",
@@ -263,8 +263,8 @@
         "Home Gym",
         "12-Week"
       ],
-      "routineCount": 11,
-      "version": 1
+      "version": 2,
+      "routineCount": 11
     },
     {
       "id": "body-beast-lean",
@@ -291,8 +291,8 @@
         "Drop Sets",
         "12-Week"
       ],
-      "routineCount": 12,
-      "version": 1
+      "version": 2,
+      "routineCount": 12
     },
     {
       "id": "body-beast-tempo",
@@ -318,8 +318,8 @@
         "Tempo",
         "4-Week"
       ],
-      "routineCount": 6,
-      "version": 1
+      "version": 2,
+      "routineCount": 6
     },
     {
       "id": "liift4",
@@ -343,13 +343,13 @@
         "4-Day",
         "Core"
       ],
-      "routineCount": 10,
-      "version": 1
+      "version": 2,
+      "routineCount": 10
     },
     {
       "id": "liift-more",
       "name": "LIIFT MORE",
-      "description": "8-week 5-day/week hypertrophy-focused sequel to LIIFT4 adding bench volume, heavier compound supersets, HIIT finishers, and core across two 4-week phases.",
+      "description": "8-week 5-day/week hypertrophy sequel to LIIFT4 alternating LIFT (Quad/Triple Sets + Burnout) and LIFT/HIIT (Supersets + HIIT) weekly across Phase 1 and Phase 2 splits.",
       "file": "liift-more.json",
       "series": "LIIFT MORE",
       "variant": "Classic",
@@ -369,8 +369,8 @@
         "5-Day",
         "Home Gym"
       ],
-      "routineCount": 10,
-      "version": 1
+      "version": 2,
+      "routineCount": 20
     },
     {
       "id": "body-beast-liift4-hybrid",
@@ -397,20 +397,20 @@
         "HIIT",
         "5-Day"
       ],
-      "routineCount": 10,
-      "version": 1
+      "version": 2,
+      "routineCount": 10
     },
     {
       "id": "dig-deeper",
       "name": "Dig Deeper",
-      "description": "12-week 5-day/week dumbbell bodybuilding and body-recomposition program progressing from Foundational Circuits (Wks 1-4) to Sculpt & Define (Wks 5-8) and No Excuses heavy splits (Wks 9-12).",
+      "description": "12-week dumbbell bodybuilding and recomposition program progressing from Dynamic Circuits (Wks 1–4) to Sculpt & Define (Wks 5–8) and The Build heavy splits (Wks 9–12), plus weekly Steady State Cardio.",
       "file": "dig-deeper.json",
       "series": "Dig Deeper",
       "variant": "Classic",
       "structureType": "MULTI_WEEK_SCHEDULE",
       "durationWeeks": 12,
-      "daysPerWeek": 5,
-      "sessionMinutes": "35-45m",
+      "daysPerWeek": 6,
+      "sessionMinutes": "35-55m",
       "difficulty": "Advanced",
       "equipment": [
         "Dumbbell",
@@ -422,13 +422,13 @@
         "12-Week",
         "Home Gym"
       ],
-      "routineCount": 15,
-      "version": 1
+      "version": 2,
+      "routineCount": 18
     },
     {
       "id": "six-weeks-of-the-work",
       "name": "6 Weeks of THE WORK",
-      "description": "6-week 6-day/week functional athletic training program combining Push, Pull, Legs, Endurance & Agility, Isometrics, Full Body Tempo, Range & Repair, and bi-weekly Crucible benchmarks.",
+      "description": "6-week 6-day/week functional athletic training program alternating Odd-Week strength splits with Even-Week Total Body Push/Pull, Strength & Power, Cardio & Core, Isometrics, and bi-weekly Crucible benchmarks.",
       "file": "six-weeks-of-the-work.json",
       "series": "THE WORK",
       "variant": "6 Weeks",
@@ -449,13 +449,13 @@
         "Conditioning",
         "6-Week"
       ],
-      "routineCount": 8,
-      "version": 1
+      "version": 2,
+      "routineCount": 11
     },
     {
       "id": "four-weeks-of-the-prep",
       "name": "4 Weeks of THE PREP",
-      "description": "4-week 6-day/week functional strength and athletic conditioning ramp-up designed to prepare your joints, grip, and engine for 6 Weeks of THE WORK.",
+      "description": "4-week 6-day/week functional strength and athletic conditioning ramp-up mirroring THE WORK's 2-week alternating split with scaled 30–40 minute volume and 25-rep Crucible.",
       "file": "four-weeks-of-the-prep.json",
       "series": "THE WORK",
       "variant": "4 Weeks Prep",
@@ -475,8 +475,8 @@
         "Functional",
         "4-Week"
       ],
-      "routineCount": 7,
-      "version": 1
+      "version": 2,
+      "routineCount": 11
     }
   ]
 }
