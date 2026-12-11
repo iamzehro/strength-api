@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 2,
+  "catalogVersion": 3,
   "exercises": [
     {
       "name": "Bodyweight Squat",
@@ -360,7 +360,7 @@
       "instructions": [
         "Lie face down on the leg curl bench with your knees just off the edge of the pad and the roller resting above your heels.",
         "Grip the handles and press your pelvis into the bench.",
-        "Curl the pad smoothly toward your glutes, pause briefly, and lower under a 2\u20133 second eccentric."
+        "Curl the pad smoothly toward your glutes, pause briefly, and lower under a 2–3 second eccentric."
       ],
       "formCues": [
         "Drive your hips firmly into the bench so your lower back stays neutral",
@@ -402,7 +402,7 @@
       "trackingType": "WEIGHT_REPS",
       "instructions": [
         "Position the balls of your feet on the footplate under the shoulder pads with heels hanging freely.",
-        "Lower your heels slowly into a deep stretch at the bottom and pause for 1\u20132 seconds.",
+        "Lower your heels slowly into a deep stretch at the bottom and pause for 1–2 seconds.",
         "Drive straight up onto your big toes as high as possible, pause at the peak, and repeat."
       ],
       "formCues": [
@@ -696,7 +696,7 @@
       ],
       "formCues": [
         "Power comes from a crisp hip snap, not shoulder raising",
-        "Hinge late\u2014wait for arms to reconnect with your torso",
+        "Hinge late—wait for arms to reconnect with your torso",
         "Stand into a tight plank at the top of every swing"
       ],
       "commonMistakes": [
@@ -875,7 +875,7 @@
         "Drive your toes into the footplate and curl with your hamstrings to pull back to the upright position."
       ],
       "formCues": [
-        "Keep hips extended straight\u2014do not break at the waist",
+        "Keep hips extended straight—do not break at the waist",
         "Press toes hard into the plate to engage hamstrings",
         "Control the descent as far as strength allows"
       ],
@@ -921,7 +921,7 @@
         "Squeeze your glutes and hamstrings to raise your torso back until aligned with your legs."
       ],
       "formCues": [
-        "Stop at a neutral straight line\u2014avoid arching backward at the top",
+        "Stop at a neutral straight line—avoid arching backward at the top",
         "Keep your chin tucked neutrally in line with your spine",
         "Initiate the upward movement by squeezing glutes"
       ],
@@ -1340,7 +1340,7 @@
       "mechanics": "Compound",
       "trackingType": "WEIGHT_REPS",
       "instructions": [
-        "Set an incline bench to 30\u201345 degrees, retract your shoulder blades, and plant your feet solidly.",
+        "Set an incline bench to 30–45 degrees, retract your shoulder blades, and plant your feet solidly.",
         "Unrack the barbell with a slightly wider-than-shoulder grip.",
         "Lower the bar under control to your upper chest just below the collarbone.",
         "Press upward in a smooth line back over your shoulder joint."
@@ -1351,7 +1351,7 @@
         "Keep shoulder blades pinned back rather than rolling forward"
       ],
       "commonMistakes": [
-        "Setting the incline too steep (>45\u00b0) and turning it into a shoulder press",
+        "Setting the incline too steep (>45°) and turning it into a shoulder press",
         "Flaring elbows wide or bouncing off the upper chest"
       ],
       "alternatives": [
@@ -1719,7 +1719,7 @@
       "mechanics": "Compound",
       "trackingType": "WEIGHT_REPS",
       "instructions": [
-        "Sit tall on an upright bench (or stand) holding dumbbells at ear level with elbows angled slightly forward (~30\u00b0).",
+        "Sit tall on an upright bench (or stand) holding dumbbells at ear level with elbows angled slightly forward (~30°).",
         "Brace your core and keep your ribcage down.",
         "Press the dumbbells straight overhead until arms are nearly locked out, then lower smoothly to ear level."
       ],
@@ -1770,7 +1770,7 @@
         "Reverse the rotation cleanly on the way down back to the chest."
       ],
       "formCues": [
-        "Keep the rotation smooth and continuous\u2014not jerky",
+        "Keep the rotation smooth and continuous—not jerky",
         "Maintain an upright torso without leaning back",
         "Control the lowering phase all the way to eye/chin level"
       ],
@@ -1859,12 +1859,12 @@
       "trackingType": "WEIGHT_REPS",
       "instructions": [
         "Stand tall holding dumbbells at your sides with a soft bend in your elbows and slight forward torso lean.",
-        "Sweep the dumbbells outward in the scapular plane (~20\u201330\u00b0 forward of your sides) until arms reach shoulder height.",
+        "Sweep the dumbbells outward in the scapular plane (~20–30° forward of your sides) until arms reach shoulder height.",
         "Pause briefly at the top and lower smoothly under a 2-second eccentric."
       ],
       "formCues": [
         "Push the dumbbells toward the side walls, not straight up",
-        "Keep traps relaxed\u2014avoid shrugging toward your ears",
+        "Keep traps relaxed—avoid shrugging toward your ears",
         "Stop around shoulder height to keep tension on the side delts"
       ],
       "commonMistakes": [
@@ -1908,7 +1908,7 @@
       "formCues": [
         "Lead with the outer elbow/forearm rather than bending the wrist",
         "Keep shoulder blade down away from your ear",
-        "Maintain constant tension at the bottom\u2014don't rest the stack"
+        "Maintain constant tension at the bottom—don't rest the stack"
       ],
       "commonMistakes": [
         "Rotating the torso open toward the cable",
@@ -2141,7 +2141,7 @@
       "trackingType": "WEIGHT_REPS",
       "instructions": [
         "Lock your thighs firmly under the knee pad and grip the wide bar outside shoulder width.",
-        "Lean your torso back slightly (~10\u201315\u00b0) with chest lifted.",
+        "Lean your torso back slightly (~10–15°) with chest lifted.",
         "Pull the bar down to your upper chest by driving elbows toward your sides, then return smoothly to full overhead stretch."
       ],
       "formCues": [
@@ -2192,7 +2192,7 @@
         "Squeeze your shoulder blades together for 1 second, then extend arms forward into a controlled upper-back stretch."
       ],
       "formCues": [
-        "Keep your torso upright\u2014don't rock back and forth",
+        "Keep your torso upright—don't rock back and forth",
         "Pull elbows back past your torso and squeeze shoulder blades",
         "Let shoulder blades protract slightly at full stretch"
       ],
@@ -2433,7 +2433,7 @@
         "Pause for 1 second at peak contraction and lower into a full trap stretch."
       ],
       "formCues": [
-        "Pull shoulders straight up\u2014never roll them in circles",
+        "Pull shoulders straight up—never roll them in circles",
         "Keep elbows straight without curling the bar",
         "Hold the top squeeze for one full second"
       ],
@@ -2480,7 +2480,7 @@
       ],
       "formCues": [
         "Thumbs finish pointing behind you in a double-bicep pose",
-        "Keep ribs down\u2014do not lean backward for leverage",
+        "Keep ribs down—do not lean backward for leverage",
         "Control the return slowly"
       ],
       "commonMistakes": [
@@ -2709,7 +2709,7 @@
       "formCues": [
         "Keep elbows stationary at your sides",
         "Squeeze hard at peak flexion for a beat",
-        "Maintain constant tension at the bottom\u2014don't touch the stack"
+        "Maintain constant tension at the bottom—don't touch the stack"
       ],
       "commonMistakes": [
         "Leaning backward as you pull the cable upward",
@@ -2977,7 +2977,7 @@
         "Lower smoothly without swinging backward."
       ],
       "formCues": [
-        "Posteriorly tilt your pelvis at the top\u2014curl tailbone toward ribs",
+        "Posteriorly tilt your pelvis at the top—curl tailbone toward ribs",
         "Avoid swinging by keeping lats subtly active",
         "Control the descent all the way back to vertical"
       ],
@@ -3023,7 +3023,7 @@
       ],
       "formCues": [
         "Rotate from your ribcage and shoulders, not just your arms",
-        "Keep your spine long\u2014avoid slumping your lower back",
+        "Keep your spine long—avoid slumping your lower back",
         "Move with controlled tempo on every twist"
       ],
       "commonMistakes": [
@@ -3065,11 +3065,11 @@
       "instructions": [
         "Start on all fours with hands directly under shoulders and knees under hips.",
         "Brace your core, then simultaneously reach one arm forward and extend the opposite leg straight back.",
-        "Pause for 1\u20132 seconds with a completely still lower back, return, and switch sides."
+        "Pause for 1–2 seconds with a completely still lower back, return, and switch sides."
       ],
       "formCues": [
         "Imagine balancing a glass of water on your lower back",
-        "Kick your heel straight back\u2014don't kick upward and arch",
+        "Kick your heel straight back—don't kick upward and arch",
         "Keep neck neutral looking straight down at the floor"
       ],
       "commonMistakes": [
@@ -3159,7 +3159,7 @@
         "Rotate your torso and pivot your back foot to sweep the handle diagonally across your body, then control the return."
       ],
       "formCues": [
-        "Keep arms relatively straight\u2014power comes from torso rotation",
+        "Keep arms relatively straight—power comes from torso rotation",
         "Pivot the back hip and foot smoothly to protect knees",
         "Control the return back to the stack"
       ],
@@ -3351,7 +3351,7 @@
       ],
       "formCues": [
         "Keep bicep near your ear and palm stacked over shoulder",
-        "Tuck ribs down\u2014avoid arching your lower back",
+        "Tuck ribs down—avoid arching your lower back",
         "Breathe smoothly behind a tight brace"
       ],
       "commonMistakes": [
@@ -3583,7 +3583,7 @@
         "Press explosively so your hands leave the floor (optional clap), then catch softly with bent elbows."
       ],
       "formCues": [
-        "Catch the landing with slightly bent elbows\u2014never locked",
+        "Catch the landing with slightly bent elbows—never locked",
         "Keep your core and glutes rigid like a steel plank",
         "Drive through the whole palm explosively"
       ],
@@ -3767,12 +3767,12 @@
       "mechanics": "Compound",
       "trackingType": "DISTANCE",
       "instructions": [
-        "Start on hands and toes with knees hovering 1\u20132 inches above the floor and back flat.",
+        "Start on hands and toes with knees hovering 1–2 inches above the floor and back flat.",
         "Simultaneously step your right hand and left foot forward a small distance.",
         "Alternate opposite hand and foot smoothly without letting your hips sway or rise."
       ],
       "formCues": [
-        "Keep knees just inches off the ground\u2014no high piking",
+        "Keep knees just inches off the ground—no high piking",
         "Move opposite hand and foot together",
         "Keep your back flat enough to balance a cup"
       ],
@@ -3963,7 +3963,7 @@
         "Alternate raising and slamming each arm rapidly to send continuous waves all the way to the anchor."
       ],
       "formCues": [
-        "Send waves all the way to the anchor\u2014not just at your hands",
+        "Send waves all the way to the anchor—not just at your hands",
         "Stay grounded in an athletic half-squat without bobbing",
         "Keep shoulders packed away from your ears"
       ],
@@ -4010,7 +4010,7 @@
         "Slide your hand around the bell to receive it softly in the front-rack position with wrist straight and elbow against your torso."
       ],
       "formCues": [
-        "Tame the arc\u2014keep the bell tight to your zipper",
+        "Tame the arc—keep the bell tight to your zipper",
         "Insert your hand through the handle smoothly so it doesn't bang your forearm",
         "Absorb the rack against a braced core"
       ],
@@ -4144,7 +4144,7 @@
         "Wall Ball",
         "Wall"
       ],
-      "category": "CrossFit",
+      "category": "Functional Fitness",
       "difficulty": "Intermediate",
       "mechanics": "Compound",
       "trackingType": "WEIGHT_REPS",
@@ -4156,7 +4156,7 @@
       "formCues": [
         "Keep the ball at chin/chest height rather than letting it drop to your waist",
         "Catch the ball with soft hands directly into your descent",
-        "Use your legs to launch the ball\u2014arms just guide it"
+        "Use your legs to launch the ball—arms just guide it"
       ],
       "commonMistakes": [
         "Standing too far from the wall and chasing the rebound",
@@ -4243,7 +4243,7 @@
       "mechanics": "Compound",
       "trackingType": "WEIGHT_REPS",
       "instructions": [
-        "Stand sideways 3\u20134 feet from a solid wall holding a medicine ball near your back hip.",
+        "Stand sideways 3–4 feet from a solid wall holding a medicine ball near your back hip.",
         "Load into your back hip, then snap your hips and torso toward the wall to hurl the ball powerfully with both hands.",
         "Catch the rebound smoothly into the loading hip and repeat."
       ],
@@ -4381,7 +4381,7 @@
         "Optionally hinge slightly forward from the hips for a deeper inner-thigh stretch."
       ],
       "formCues": [
-        "Sit tall on your sit bones\u2014prop on a folded mat if your lower back rounds",
+        "Sit tall on your sit bones—prop on a folded mat if your lower back rounds",
         "Relax knees down on each slow exhale"
       ],
       "commonMistakes": [
@@ -4606,7 +4606,7 @@
         "Control the bottom 1-second pause"
       ],
       "commonMistakes": [
-        "Setting the bench too upright (>45\u00b0)",
+        "Setting the bench too upright (>45°)",
         "Turning the fly into an incline dumbbell press"
       ],
       "alternatives": [
@@ -5001,7 +5001,7 @@
         "Pull the dumbbell back over your chest by driving with your pecs and lats."
       ],
       "formCues": [
-        "Keep your ribcage anchored down\u2014don't flare your lower back",
+        "Keep your ribcage anchored down—don't flare your lower back",
         "Lower only as far as shoulder mobility cleanly allows",
         "Initiate the pull by squeezing elbows slightly inward"
       ],
@@ -5093,7 +5093,7 @@
       ],
       "formCues": [
         "Use lighter loads and strict 3-second eccentrics",
-        "Stop just above the upper chest\u2014never drop onto the neck",
+        "Stop just above the upper chest—never drop onto the neck",
         "Keep wrists stacked directly over elbows"
       ],
       "commonMistakes": [
@@ -5138,7 +5138,7 @@
         "Pause for 1 second, then press explosively to lockout."
       ],
       "formCues": [
-        "Let triceps touch the floor softly\u2014never bounce elbows",
+        "Let triceps touch the floor softly—never bounce elbows",
         "Keep shoulder blades packed flat into the floor",
         "Drive smoothly from the dead-stop pause"
       ],
@@ -5409,12 +5409,12 @@
       "mechanics": "Compound",
       "trackingType": "WEIGHT_REPS",
       "instructions": [
-        "Set an incline bench to ~30\u201345 degrees and lie chest-down with feet braced behind you and dumbbells hanging vertically.",
+        "Set an incline bench to ~30–45 degrees and lie chest-down with feet braced behind you and dumbbells hanging vertically.",
         "Pull both dumbbells back toward your hips while driving shoulder blades together.",
         "Lower cleanly to full arm extension and scapular stretch."
       ],
       "formCues": [
-        "Keep your chest glued to the bench\u2014no lifting off the pad",
+        "Keep your chest glued to the bench—no lifting off the pad",
         "Pull elbows back toward your hips for lats or wider for upper back",
         "Pause for 1 second at peak squeeze"
       ],
@@ -5557,7 +5557,7 @@
         "Lower slowly to full arm extension without touching the floor."
       ],
       "formCues": [
-        "Eliminate all leg and lower-back momentum\u2014keep chest pinned",
+        "Eliminate all leg and lower-back momentum—keep chest pinned",
         "Pull until the bar taps the underside of the bench",
         "Extend arms completely at the bottom"
       ],
@@ -5599,14 +5599,14 @@
       "mechanics": "Compound",
       "trackingType": "WEIGHT_REPS",
       "instructions": [
-        "Grip a barbell with a shoulder-width underhand (supinated) grip and hinge forward only ~20\u201330 degrees.",
+        "Grip a barbell with a shoulder-width underhand (supinated) grip and hinge forward only ~20–30 degrees.",
         "Keep elbows tucked tightly against your sides as you row the bar straight into your lower abdomen/hip crease.",
         "Control the descent down your thighs to full arm extension."
       ],
       "formCues": [
-        "Keep torso slightly more upright (~70\u00b0) than a traditional bent-over row",
+        "Keep torso slightly more upright (~70°) than a traditional bent-over row",
         "Tuck elbows tightly to bias the lower lats",
-        "Keep wrists neutral\u2014don't curl the bar"
+        "Keep wrists neutral—don't curl the bar"
       ],
       "commonMistakes": [
         "Curling the weight up with your wrists and biceps",
@@ -5830,7 +5830,7 @@
         "Control the return up until arms align near your ears."
       ],
       "formCues": [
-        "Keep elbows locked in a gentle bend\u2014never push down like a tricep extension",
+        "Keep elbows locked in a gentle bend—never push down like a tricep extension",
         "Sweep the bar down using your lats",
         "Stop torso movement completely"
       ],
@@ -5917,7 +5917,7 @@
       "trackingType": "WEIGHT_REPS",
       "instructions": [
         "Attach a wide bar or wide neutral handle to a seated cable row and grip outside shoulder width.",
-        "Pull the bar toward your lower chest with elbows flared ~45\u201360 degrees to bias the upper back.",
+        "Pull the bar toward your lower chest with elbows flared ~45–60 degrees to bias the upper back.",
         "Squeeze shoulder blades firmly together and return slowly."
       ],
       "formCues": [
@@ -5967,7 +5967,7 @@
         "Reach smoothly forward into a controlled stretch."
       ],
       "formCues": [
-        "Keep ribs and hips square\u2014don't twist open",
+        "Keep ribs and hips square—don't twist open",
         "Drive your elbow past your hip",
         "Keep shoulder down away from your ear"
       ],
@@ -6102,7 +6102,7 @@
         "Hold peak squeeze for 1 second, then lower completely into a trap stretch."
       ],
       "formCues": [
-        "Elevate shoulders straight up\u2014avoid rolling",
+        "Elevate shoulders straight up—avoid rolling",
         "Keep arms long like hooks without bending elbows",
         "Pause at the top of every rep"
       ],
@@ -6147,7 +6147,7 @@
       "formCues": [
         "Keep dumbbells hovering cleanly beside your hips",
         "Pause at the top without bouncing",
-        "Keep chin neutral\u2014don't jut your head forward"
+        "Keep chin neutral—don't jut your head forward"
       ],
       "commonMistakes": [
         "Tilting the neck forward on heavy reps",
@@ -6242,7 +6242,7 @@
       "formCues": [
         "Hinge hips back rather than squatting down to the bar",
         "Pack lats tight before pulling off the pins",
-        "Lock out by squeezing glutes\u2014don't lean backward"
+        "Lock out by squeezing glutes—don't lean backward"
       ],
       "commonMistakes": [
         "Bouncing the barbell violently off the rack pins",
@@ -6616,7 +6616,7 @@
         "Drive explosively back to standing without bouncing."
       ],
       "formCues": [
-        "Stay tight during the pause\u2014never sink passively onto joints",
+        "Stay tight during the pause—never sink passively onto joints",
         "Count two full seconds at depth",
         "Explode straight up from the dead stop"
       ],
@@ -6665,7 +6665,7 @@
         "Pause briefly on the box, then drive explosively up through your heels."
       ],
       "formCues": [
-        "Sit back onto the box\u2014don't drop heavily onto it",
+        "Sit back onto the box—don't drop heavily onto it",
         "Keep shins nearly vertical",
         "Maintain a rigid braced torso during the pause"
       ],
@@ -7001,7 +7001,7 @@
         "Drive through your heels to lift hips to full horizontal alignment, pause 1 second, and lower cleanly."
       ],
       "formCues": [
-        "Keep chin tucked forward and eyes looking ahead\u2014not at the ceiling",
+        "Keep chin tucked forward and eyes looking ahead—not at the ceiling",
         "Maintain vertical shins at top lockout",
         "Posteriorly tilt pelvis at peak squeeze"
       ],
@@ -7093,7 +7093,7 @@
       "formCues": [
         "Keep arms completely straight like ropes attached to the cable",
         "Push hips straight back as far as hamstrings allow",
-        "Finish upright with glutes squeezed\u2014not leaning back"
+        "Finish upright with glutes squeezed—not leaning back"
       ],
       "commonMistakes": [
         "Pulling with the arms or bending elbows",
@@ -7227,7 +7227,7 @@
       ],
       "formCues": [
         "Keep torso tall and let the belt hang straight between your hips",
-        "Use hands lightly for balance\u2014don't pull yourself up",
+        "Use hands lightly for balance—don't pull yourself up",
         "Sit deep between your hips"
       ],
       "commonMistakes": [
@@ -7459,7 +7459,7 @@
       ],
       "formCues": [
         "Keep front foot and front knee pointing straight ahead",
-        "Keep hips squared forward\u2014don't twist open",
+        "Keep hips squared forward—don't twist open",
         "Sit weight into the front outer glute"
       ],
       "commonMistakes": [
@@ -7586,7 +7586,7 @@
         "Hold the contraction briefly before opening slowly back to the start."
       ],
       "formCues": [
-        "Control the opening stretch smoothly\u2014never let the stack slam",
+        "Control the opening stretch smoothly—never let the stack slam",
         "Keep pelvis anchored firmly in the seat",
         "Pause briefly when pads meet"
       ],
@@ -7630,8 +7630,8 @@
         "Squeeze the glute hard at peak extension and return cleanly without touching down."
       ],
       "formCues": [
-        "Keep lower back completely still\u2014move only from the hip joint",
-        "Slight 15\u00b0 external foot turn maximizes glute engagement",
+        "Keep lower back completely still—move only from the hip joint",
+        "Slight 15° external foot turn maximizes glute engagement",
         "Pause for 1 second at full hip extension"
       ],
       "commonMistakes": [
@@ -7713,12 +7713,12 @@
       "trackingType": "WEIGHT_REPS",
       "instructions": [
         "Sit on the seated calf raise machine with knees bent 90 degrees under the pad and balls of feet on the block.",
-        "Release the safety catch and lower heels into a deep stretch for a 1\u20132 second pause.",
+        "Release the safety catch and lower heels into a deep stretch for a 1–2 second pause.",
         "Drive up onto your big toes as high as possible and pause at the top."
       ],
       "formCues": [
-        "Pause 1\u20132 seconds at the bottom stretch on every rep",
-        "Move through full ankle range\u2014don't short-change the stretch",
+        "Pause 1–2 seconds at the bottom stretch on every rep",
+        "Move through full ankle range—don't short-change the stretch",
         "Push evenly through the ball of the big toe"
       ],
       "commonMistakes": [
@@ -7839,7 +7839,7 @@
       "mechanics": "Isolation",
       "trackingType": "BODYWEIGHT_REPS",
       "instructions": [
-        "Lean your glutes and upper back against a wall with heels planted 12\u201324 inches forward and legs straight.",
+        "Lean your glutes and upper back against a wall with heels planted 12–24 inches forward and legs straight.",
         "Pull your toes and forefoot upward toward your shins as high as possible.",
         "Pause briefly at peak shin contraction and lower smoothly."
       ],
@@ -8069,7 +8069,7 @@
         "Step laterally or diagonally forward taking controlled steps without letting knees collapse inward."
       ],
       "formCues": [
-        "Keep toes pointing straight ahead\u2014don't turn feet out",
+        "Keep toes pointing straight ahead—don't turn feet out",
         "Maintain constant band tension between steps",
         "Stay low in an athletic quarter-squat"
       ],
@@ -8113,7 +8113,7 @@
         "Pause briefly and return under control."
       ],
       "formCues": [
-        "Keep lower back quiet\u2014extend purely from the hip",
+        "Keep lower back quiet—extend purely from the hip",
         "Squeeze glute hard at peak backward reach",
         "Control the return against band snap"
       ],
@@ -8254,11 +8254,11 @@
       "trackingType": "WEIGHT_REPS",
       "instructions": [
         "Rack the barbell across your front shoulders with elbows slightly ahead of the bar.",
-        "Perform a crisp, vertical 3\u20134 inch quarter-squat dip with torso upright, then drive violently upward through hips and knees.",
+        "Perform a crisp, vertical 3–4 inch quarter-squat dip with torso upright, then drive violently upward through hips and knees.",
         "Finish pressing the bar cleanly overhead to lockout and lower smoothly back to shoulders."
       ],
       "formCues": [
-        "Dip straight down\u2014keep torso vertical like riding a wall",
+        "Dip straight down—keep torso vertical like riding a wall",
         "Drive explosively with the legs before pressing with arms",
         "Lock out overhead with head pushed through"
       ],
@@ -8430,7 +8430,7 @@
       "mechanics": "Isolation",
       "trackingType": "WEIGHT_REPS",
       "instructions": [
-        "Stand sideways next to a low cable pulley, hold the upright post firmly with your inside hand, and lean your body away at ~20\u201330 degrees.",
+        "Stand sideways next to a low cable pulley, hold the upright post firmly with your inside hand, and lean your body away at ~20–30 degrees.",
         "Grip the low handle with your outside hand across the front of your thigh.",
         "Raise your arm smoothly outward to shoulder level and lower slowly."
       ],
@@ -8479,7 +8479,7 @@
         "Lower smoothly back to thighs without swinging."
       ],
       "formCues": [
-        "Keep torso motionless\u2014avoid leaning backward",
+        "Keep torso motionless—avoid leaning backward",
         "Stop at shoulder height",
         "Lower on a controlled 2-second count"
       ],
@@ -8653,13 +8653,13 @@
       "mechanics": "Isolation",
       "trackingType": "WEIGHT_REPS",
       "instructions": [
-        "Lie chest-down on a low incline bench (~30\u00b0) holding light dumbbells hanging straight below your shoulders.",
+        "Lie chest-down on a low incline bench (~30°) holding light dumbbells hanging straight below your shoulders.",
         "Sweep arms wide out to the sides with soft elbows until aligned with your torso.",
         "Lower slowly without swinging."
       ],
       "formCues": [
         "Keep chest pressed into the bench at all times",
-        "Sweep outward in a wide arc\u2014don't row",
+        "Sweep outward in a wide arc—don't row",
         "Keep upper traps relaxed"
       ],
       "commonMistakes": [
@@ -8797,7 +8797,7 @@
       "formCues": [
         "Use a shoulder-width grip to keep shoulders comfortable",
         "Drive elbows outward and upward",
-        "Stop at chest height\u2014don't pull up to the chin"
+        "Stop at chest height—don't pull up to the chin"
       ],
       "commonMistakes": [
         "Using a narrow grip that pinches the shoulder joint",
@@ -9020,13 +9020,13 @@
       "mechanics": "Compound",
       "trackingType": "WEIGHT_REPS",
       "instructions": [
-        "Hold light dumbbells at your thighs, upright-row elbows to shoulder height (90\u00b0 elbow bend).",
+        "Hold light dumbbells at your thighs, upright-row elbows to shoulder height (90° elbow bend).",
         "Externally rotate your forearms upward until dumbbells sit beside your head, then press straight overhead.",
         "Reverse the exact sequence cleanly back to the start."
       ],
       "formCues": [
-        "Use light loads\u2014this is a shoulder health and rotator cuff builder",
-        "Move distinctly through upright row \u2192 external rotation \u2192 press",
+        "Use light loads—this is a shoulder health and rotator cuff builder",
+        "Move distinctly through upright row → external rotation → press",
         "Keep ribs tucked down"
       ],
       "commonMistakes": [
@@ -9424,7 +9424,7 @@
       ],
       "formCues": [
         "Keep triceps pressed firmly onto the pad throughout",
-        "Control the bottom stretch slowly\u2014never drop into elbow snap",
+        "Control the bottom stretch slowly—never drop into elbow snap",
         "Stop slightly before full vertical elbow collapse at the top"
       ],
       "commonMistakes": [
@@ -9470,7 +9470,7 @@
       ],
       "formCues": [
         "Keep upper arms glued to the pad",
-        "Lower slowly for 2\u20133 seconds into the stretch",
+        "Lower slowly for 2–3 seconds into the stretch",
         "Keep wrists neutral and straight"
       ],
       "commonMistakes": [
@@ -9552,12 +9552,12 @@
       "mechanics": "Isolation",
       "trackingType": "WEIGHT_REPS",
       "instructions": [
-        "Set an incline bench to ~45\u201360 degrees, sit back with shoulder blades pinned, and let arms hang vertically behind your torso.",
+        "Set an incline bench to ~45–60 degrees, sit back with shoulder blades pinned, and let arms hang vertically behind your torso.",
         "Keep upper arms pointing straight at the floor as you curl dumbbells up with palms rotating upward.",
         "Lower slowly into a deep long-head bicep stretch."
       ],
       "formCues": [
-        "Keep elbows pinned behind your torso\u2014don't swing them forward",
+        "Keep elbows pinned behind your torso—don't swing them forward",
         "Extend all the way down to a full stretch on every rep",
         "Keep head and shoulders resting against the pad"
       ],
@@ -9778,7 +9778,7 @@
         "Squeeze hard in a double-bicep pose and extend back slowly."
       ],
       "formCues": [
-        "Keep elbows pinned up at shoulder height\u2014don't drop them",
+        "Keep elbows pinned up at shoulder height—don't drop them",
         "Stand tall without leaning forward",
         "Hold peak squeeze for 1 second"
       ],
@@ -9824,7 +9824,7 @@
         "Lower slowly back to straight arms."
       ],
       "formCues": [
-        "Keep knuckles level with forearms\u2014avoid bending wrists backward",
+        "Keep knuckles level with forearms—avoid bending wrists backward",
         "Pin elbows snugly to your sides",
         "Control the eccentric slowly"
       ],
@@ -10301,11 +10301,11 @@
       "instructions": [
         "Hold a loaded wrist roller straight out in front of you at chest/shoulder height with palms facing down.",
         "Alternately twist your wrists forward to wind the cord all the way up until the plate meets the bar.",
-        "Unwind smoothly under strict control\u2014never let the weight free-spin down."
+        "Unwind smoothly under strict control—never let the weight free-spin down."
       ],
       "formCues": [
         "Keep arms extended or elbows lightly tucked if shoulders fatigue",
-        "Control the unwinding phase\u2014half the work is lowering slowly",
+        "Control the unwinding phase—half the work is lowering slowly",
         "Use smooth alternating wrist turns"
       ],
       "commonMistakes": [
@@ -10393,7 +10393,7 @@
       "mechanics": "Isolation",
       "trackingType": "WEIGHT_REPS",
       "instructions": [
-        "Lie on a flat bench holding an EZ-bar overhead with upper arms angled slightly back (~15\u00b0 behind vertical).",
+        "Lie on a flat bench holding an EZ-bar overhead with upper arms angled slightly back (~15° behind vertical).",
         "Keep upper arms locked in place as you bend your elbows to lower the bar smoothly behind your forehead/crown.",
         "Extend elbows cleanly back to full lockout while keeping constant tricep tension."
       ],
@@ -10442,7 +10442,7 @@
         "Press straight back to full elbow extension."
       ],
       "formCues": [
-        "Keep elbows pointing toward the ceiling\u2014don't flare outward",
+        "Keep elbows pointing toward the ceiling—don't flare outward",
         "Lower gently beside your ears for full range",
         "Lock out cleanly at the top"
       ],
@@ -10836,7 +10836,7 @@
         "Pause 1 second at full extension and lower smoothly to 90 degrees."
       ],
       "formCues": [
-        "Keep your upper arm high and parallel to the floor\u2014never let the elbow drop",
+        "Keep your upper arm high and parallel to the floor—never let the elbow drop",
         "Pause at full straight-arm lockout",
         "Use controlled weight without swinging"
       ],
@@ -11181,11 +11181,11 @@
       "trackingType": "WEIGHT_REPS",
       "instructions": [
         "Attach a rope to a high pulley, kneel two feet back, and hold the rope ends anchored beside your ears/forehead.",
-        "Keep hips stationary directly over your knees\u2014do not sit back onto your heels.",
+        "Keep hips stationary directly over your knees—do not sit back onto your heels.",
         "Round your thoracic spine downward, crunching your ribcage toward your pelvis, then uncurl slowly."
       ],
       "formCues": [
-        "Curl your ribs toward your belly button\u2014don't hinge at the hips",
+        "Curl your ribs toward your belly button—don't hinge at the hips",
         "Keep hips stacked vertically over your knees",
         "Hold the bottom crunch for 1 second"
       ],
@@ -11228,7 +11228,7 @@
         "Flex your upper spine downward crunching ribs toward pelvis, then return under control."
       ],
       "formCues": [
-        "Move solely through spinal flexion\u2014keep hips motionless",
+        "Move solely through spinal flexion—keep hips motionless",
         "Exhale forcefully as you crunch down",
         "Keep hands glued to your temples/shoulders"
       ],
@@ -11409,7 +11409,7 @@
       ],
       "formCues": [
         "Tuck your tailbone under before rolling out",
-        "Move hips and shoulders forward together\u2014don't leave hips behind",
+        "Move hips and shoulders forward together—don't leave hips behind",
         "Keep arms locked straight"
       ],
       "commonMistakes": [
@@ -11452,7 +11452,7 @@
       ],
       "formCues": [
         "Drape smoothly over the ball for a clean stretch before crunching",
-        "Lead with your chest upward\u2014don't pull on your neck",
+        "Lead with your chest upward—don't pull on your neck",
         "Keep feet planted wide for stability"
       ],
       "commonMistakes": [
@@ -11498,7 +11498,7 @@
       "formCues": [
         "Keep legs completely straight as hips rise",
         "Press firmly through your palms to stabilize shoulders",
-        "Stop neatly in a flat plank\u2014don't let hips sag"
+        "Stop neatly in a flat plank—don't let hips sag"
       ],
       "commonMistakes": [
         "Letting lower back sag on the return to plank",
@@ -11539,7 +11539,7 @@
       "instructions": [
         "Stand sideways to a chest-height cable pulley holding a single handle clasped at your sternum with both hands.",
         "Step away for tension in a balanced athletic stance.",
-        "Press both hands straight forward until arms lock out, resisting rotation toward the stack for 1\u20132 seconds, then return to chest."
+        "Press both hands straight forward until arms lock out, resisting rotation toward the stack for 1–2 seconds, then return to chest."
       ],
       "formCues": [
         "Keep hands centered directly in line with your sternum",
@@ -11583,7 +11583,7 @@
       "trackingType": "WEIGHT_REPS",
       "instructions": [
         "Anchor a resistance band at chest height, stand sideways holding the band at your sternum with both hands, and step out for tension.",
-        "Press your hands straight out in front of your chest, hold 1\u20132 seconds resisting rotation, and pull back cleanly."
+        "Press your hands straight out in front of your chest, hold 1–2 seconds resisting rotation, and pull back cleanly."
       ],
       "formCues": [
         "Keep shoulders square and hands centered",
@@ -11719,8 +11719,8 @@
         "Use the opposite oblique to pull straight back upright."
       ],
       "formCues": [
-        "Move strictly in one side-to-side plane\u2014imagine standing between two panes of glass",
-        "Hold only one dumbbell\u2014holding two cancels the load",
+        "Move strictly in one side-to-side plane—imagine standing between two panes of glass",
+        "Hold only one dumbbell—holding two cancels the load",
         "Control the stretch slowly"
       ],
       "commonMistakes": [
@@ -11856,7 +11856,7 @@
         "Hold steadily for the target duration."
       ],
       "formCues": [
-        "Position the plate across upper back/shoulder blades\u2014never the lower back",
+        "Position the plate across upper back/shoulder blades—never the lower back",
         "Pull elbows slightly toward toes to maximize tension",
         "Breathe steadily under load"
       ],
@@ -12220,12 +12220,12 @@
       "trackingType": "BODYWEIGHT_REPS",
       "instructions": [
         "Start in a downward-dog inverted V-pike with hips high and hands shoulder-width apart.",
-        "Bend elbows backward (~45\u00b0) to lower the crown of your head forward in front of your hands (forming a tripod).",
+        "Bend elbows backward (~45°) to lower the crown of your head forward in front of your hands (forming a tripod).",
         "Press back up and push your head through your arms to finish."
       ],
       "formCues": [
         "Shift forward as you descend so head lands ahead of your hands",
-        "Keep elbows tucked forward/in\u2014not flared wide",
+        "Keep elbows tucked forward/in—not flared wide",
         "Push head through the window at lockout"
       ],
       "commonMistakes": [
@@ -12555,7 +12555,7 @@
         "Press back up smoothly and turn rings out at lockout."
       ],
       "formCues": [
-        "Keep rings glued tightly to your torso\u2014don't let them drift wide",
+        "Keep rings glued tightly to your torso—don't let them drift wide",
         "Turn rings out slightly at the top for full stability",
         "Control the descent slowly"
       ],
@@ -12694,7 +12694,7 @@
       ],
       "formCues": [
         "Keep your back close to the bench as you lower",
-        "Keep shoulders rolled back and down\u2014never forward",
+        "Keep shoulders rolled back and down—never forward",
         "Stop at 90 degrees elbow bend to protect shoulders"
       ],
       "commonMistakes": [
@@ -12734,7 +12734,7 @@
       "trackingType": "BODYWEIGHT_REPS",
       "instructions": [
         "Hang from a pull-up bar with completely straight arms and relaxed shoulders near your ears.",
-        "Without bending your elbows at all, pull your shoulder blades down and slightly together so your body rises 2\u20134 inches.",
+        "Without bending your elbows at all, pull your shoulder blades down and slightly together so your body rises 2–4 inches.",
         "Pause 1 second at the top and lower smoothly back into a full passive hang."
       ],
       "formCues": [
@@ -12780,7 +12780,7 @@
       "trackingType": "BODYWEIGHT_REPS",
       "instructions": [
         "Use a box or small jump to start at the top of a pull-up with chin over the bar and chest close to the bar.",
-        "Hold briefly at the top, then lower yourself as slowly as possible (aim for 4\u20136 seconds) down to a full dead hang.",
+        "Hold briefly at the top, then lower yourself as slowly as possible (aim for 4–6 seconds) down to a full dead hang.",
         "Step back onto the box to reset for the next rep."
       ],
       "formCues": [
@@ -12920,7 +12920,7 @@
       "mechanics": "Compound",
       "trackingType": "BODYWEIGHT_REPS",
       "instructions": [
-        "Grip the pull-up bar with hands narrower than shoulder width (6\u20138 inches apart) and palms facing away.",
+        "Grip the pull-up bar with hands narrower than shoulder width (6–8 inches apart) and palms facing away.",
         "Pull smoothly until your chin clears the bar with elbows tucked forward.",
         "Lower back to a full dead hang."
       ],
@@ -13494,7 +13494,7 @@
         "Extend elbows slowly back to straight arms."
       ],
       "formCues": [
-        "Keep elbows pinned forward and high\u2014don't drop them into a row",
+        "Keep elbows pinned forward and high—don't drop them into a row",
         "Keep body rigid like a straight plank",
         "Step feet closer to the anchor for more resistance"
       ],
@@ -13628,7 +13628,7 @@
         "Squeeze pecs hard to sweep the rings back together under your chest."
       ],
       "formCues": [
-        "Brace abs maximally\u2014this demands intense core stability",
+        "Brace abs maximally—this demands intense core stability",
         "Keep a slight fixed elbow bend",
         "Start from knees before progressing to toes"
       ],
@@ -13765,7 +13765,7 @@
       ],
       "formCues": [
         "Keep torso angled slightly forward for balance",
-        "Touch the rear knee softly\u2014never slam it",
+        "Touch the rear knee softly—never slam it",
         "Keep front heel planted flat"
       ],
       "commonMistakes": [
@@ -13945,7 +13945,7 @@
         "Lower your torso forward as slowly as possible using your hamstrings, catch softly with hands, and push lightly back up."
       ],
       "formCues": [
-        "Do not bend at the hips\u2014keep glutes squeezed straight",
+        "Do not bend at the hips—keep glutes squeezed straight",
         "Fight the lowering phase smoothly as far as strength allows",
         "Catch with soft elbows and assist minimally back up"
       ],
@@ -13989,7 +13989,7 @@
         "Lean smoothly backward as far as quad strength allows, then pull straight back upright using your quads."
       ],
       "formCues": [
-        "Keep hips completely straight\u2014never break at the waist",
+        "Keep hips completely straight—never break at the waist",
         "Control the backward lean slowly",
         "Start with partial range and build depth over weeks"
       ],
@@ -14035,7 +14035,7 @@
         "Stop just above the bench without resting your hips and drive straight back up."
       ],
       "formCues": [
-        "Keep hips locked straight\u2014never pike at the waist",
+        "Keep hips locked straight—never pike at the waist",
         "Rest only your upper back/shoulders on the bench",
         "Lower as slowly as possible with full core brace"
       ],
@@ -14127,7 +14127,7 @@
       ],
       "formCues": [
         "Keep legs up near bar height throughout the sweeps",
-        "Control the side-to-side arc with obliques\u2014don't swing",
+        "Control the side-to-side arc with obliques—don't swing",
         "Bend knees slightly to scale down cleanly"
       ],
       "commonMistakes": [
@@ -14217,7 +14217,7 @@
       "formCues": [
         "Reach hands toward toes with straight knees and arms",
         "Keep lower back pressed down in the bottom hollow position",
-        "Control the descent\u2014don't flop back down"
+        "Control the descent—don't flop back down"
       ],
       "commonMistakes": [
         "Bending knees significantly during the fold",
@@ -14260,8 +14260,8 @@
         "Keep tension continuous so only one part of your back contacts the floor at a time."
       ],
       "formCues": [
-        "Lock your hollow body shape solid\u2014rock like a wooden rocking chair",
-        "Keep lower back pressed down\u2014never hear a thud",
+        "Lock your hollow body shape solid—rock like a wooden rocking chair",
+        "Keep lower back pressed down—never hear a thud",
         "Keep arms by ears and toes pointed"
       ],
       "commonMistakes": [
@@ -14304,7 +14304,7 @@
         "Stop right before your lower back lifts off the floor, then raise back to vertical."
       ],
       "formCues": [
-        "Keep lower back glued to the floor\u2014if it arches, stop sooner",
+        "Keep lower back glued to the floor—if it arches, stop sooner",
         "Exhale steadily as your legs lower",
         "Move slowly for 3 seconds down"
       ],
@@ -14348,7 +14348,7 @@
         "Lower your hips slowly back to the floor without swinging your legs."
       ],
       "formCues": [
-        "Focus on curling the pelvis off the mat\u2014not kicking feet upward",
+        "Focus on curling the pelvis off the mat—not kicking feet upward",
         "Lower hips gently without a thud",
         "Keep knees at a consistent angle"
       ],
@@ -14432,7 +14432,7 @@
       "trackingType": "BODYWEIGHT_REPS",
       "instructions": [
         "Lie on your back with shoulders slightly lifted (or head resting if needed) and lower back pressed flat into the floor.",
-        "Extend both legs straight out 4\u20136 inches above the floor.",
+        "Extend both legs straight out 4–6 inches above the floor.",
         "Kick legs alternately up and down in small rapid scissor-free motions while keeping lower back pinned."
       ],
       "formCues": [
@@ -14477,7 +14477,7 @@
       "mechanics": "Compound",
       "trackingType": "BODYWEIGHT_REPS",
       "instructions": [
-        "Lie on your back with lower back pressed flat against the mat and straight legs elevated ~6\u20138 inches.",
+        "Lie on your back with lower back pressed flat against the mat and straight legs elevated ~6–8 inches.",
         "Cross one straight leg smoothly over the other, open wide briefly, then cross the opposite leg on top.",
         "Maintain continuous core tension throughout."
       ],
@@ -14577,7 +14577,7 @@
       ],
       "formCues": [
         "Keep hips level and core braced tightly",
-        "Place hands directly back beneath your shoulders\u2014not ahead",
+        "Place hands directly back beneath your shoulders—not ahead",
         "Alternate leading arm evenly"
       ],
       "commonMistakes": [
@@ -14941,7 +14941,7 @@
         "Hold your legs horizontal in an L-shape for the target time."
       ],
       "formCues": [
-        "Depress shoulders maximally\u2014push the floor away",
+        "Depress shoulders maximally—push the floor away",
         "Point toes and squeeze quads tight to lock knees",
         "Lean torso slightly back behind hands for balance"
       ],
@@ -15124,12 +15124,12 @@
       "mechanics": "Compound",
       "trackingType": "DURATION",
       "instructions": [
-        "Place hands shoulder-width apart ~8\u201312 inches from a wall and kick smoothly up so your heels rest lightly on the wall.",
+        "Place hands shoulder-width apart ~8–12 inches from a wall and kick smoothly up so your heels rest lightly on the wall.",
         "Push the floor away tall through straight arms, lock ribs down, and squeeze glutes.",
         "Hold steadily while looking between your hands."
       ],
       "formCues": [
-        "Push tall out of your shoulders\u2014don't sink into joints",
+        "Push tall out of your shoulders—don't sink into joints",
         "Keep fingers spread wide gripping the floor",
         "Pull ribs down so lower back doesn't banana-arch"
       ],
@@ -15272,7 +15272,7 @@
       ],
       "formCues": [
         "Keep elbows locked straight and rings close to your hips",
-        "Depress shoulders down\u2014never sink between the rings",
+        "Depress shoulders down—never sink between the rings",
         "Squeeze abs and glutes tight"
       ],
       "commonMistakes": [
@@ -15314,7 +15314,7 @@
       "mechanics": "Compound",
       "trackingType": "DURATION",
       "instructions": [
-        "Establish a straight-arm Ring Support Hold, then externally rotate both hands until your palms face forward (45\u201390\u00b0 RTO).",
+        "Establish a straight-arm Ring Support Hold, then externally rotate both hands until your palms face forward (45–90° RTO).",
         "Keep elbows completely locked straight, shoulders pushed down, and core tight in a hollow line.",
         "Hold steadily without letting rings turn back inward."
       ],
@@ -15408,7 +15408,7 @@
       "mechanics": "Compound",
       "trackingType": "DURATION",
       "instructions": [
-        "From a Tuck Front Lever with straight arms, push your knees outward away from your chest until thighs are vertical (90\u00b0 hip angle) and back is flat.",
+        "From a Tuck Front Lever with straight arms, push your knees outward away from your chest until thighs are vertical (90° hip angle) and back is flat.",
         "Keep shoulders depressed and torso perfectly horizontal.",
         "Hold steadily without bending elbows."
       ],
@@ -15460,7 +15460,7 @@
         "Hold calmly with glutes squeezed."
       ],
       "formCues": [
-        "Keep hips level with your shoulders\u2014no sagging",
+        "Keep hips level with your shoulders—no sagging",
         "Lock knees and point toes wide",
         "Maintain locked straight elbows"
       ],
@@ -15650,7 +15650,7 @@
       "mechanics": "Compound",
       "trackingType": "DURATION",
       "instructions": [
-        "Assume a high plank with hands turned outward (~45\u00b0), protract your shoulder blades (round upper back slightly), and squeeze glutes.",
+        "Assume a high plank with hands turned outward (~45°), protract your shoulder blades (round upper back slightly), and squeeze glutes.",
         "Keep elbows locked completely straight and lean your shoulders steadily forward past your wrists.",
         "Hold the maximum sustainable lean for time."
       ],
@@ -15753,7 +15753,7 @@
         "Balance calmly using fingertips."
       ],
       "formCues": [
-        "Look slightly forward ahead of your hands\u2014not straight down",
+        "Look slightly forward ahead of your hands—not straight down",
         "Grip the floor actively with your fingertips",
         "Shift forward smoothly rather than jumping"
       ],
@@ -15845,10 +15845,10 @@
       "instructions": [
         "Set up in a compact forearm plank with fists clenched and elbows slightly ahead of shoulders.",
         "Simultaneously squeeze glutes, quads, and lats while pulling elbows toward toes and toes toward elbows (isometric crunch without moving).",
-        "Hold maximal full-body tension for short intense sets (10\u201330s)."
+        "Hold maximal full-body tension for short intense sets (10–30s)."
       ],
       "formCues": [
-        "Generate maximal full-body tension\u2014pull elbows toward toes",
+        "Generate maximal full-body tension—pull elbows toward toes",
         "Tuck tailbone strongly into posterior pelvic tilt",
         "Exhale sharply in short breaths while staying braced"
       ],
@@ -15895,7 +15895,7 @@
       ],
       "formCues": [
         "Bend top knee on the bench to make it easier, straight ankle for harder",
-        "Keep hips stacked straight\u2014don't drop toward the floor",
+        "Keep hips stacked straight—don't drop toward the floor",
         "Squeeze top inner thigh steadily"
       ],
       "commonMistakes": [
@@ -15988,7 +15988,7 @@
       ],
       "formCues": [
         "Keep your chest lifted and spine long",
-        "Bend knees to 90\u00b0 if your lower back starts to round",
+        "Bend knees to 90° if your lower back starts to round",
         "Breathe smoothly"
       ],
       "commonMistakes": [
@@ -16006,8 +16006,7 @@
       "name": "Wall Sit",
       "aliases": [
         "Isometric Wall Squat",
-        "Wall Squat",
-        "P90X Wall Squat"
+        "Wall Squat"
       ],
       "bodyParts": [
         "Legs"
@@ -16080,7 +16079,7 @@
         "Keep torso completely upright and hold for time."
       ],
       "formCues": [
-        "Keep torso vertical\u2014avoid leaning forward",
+        "Keep torso vertical—avoid leaning forward",
         "Press knees outward so shins stay vertical",
         "Keep heels planted flat"
       ],
@@ -16119,7 +16118,7 @@
         "Barbell",
         "Weight Plate"
       ],
-      "category": "CrossFit",
+      "category": "Functional Fitness",
       "difficulty": "Advanced",
       "mechanics": "Compound",
       "trackingType": "WEIGHT_REPS",
@@ -16167,7 +16166,7 @@
         "Barbell",
         "Weight Plate"
       ],
-      "category": "CrossFit",
+      "category": "Functional Fitness",
       "difficulty": "Advanced",
       "mechanics": "Compound",
       "trackingType": "WEIGHT_REPS",
@@ -16215,7 +16214,7 @@
         "Barbell",
         "Weight Plate"
       ],
-      "category": "CrossFit",
+      "category": "Functional Fitness",
       "difficulty": "Intermediate",
       "mechanics": "Compound",
       "trackingType": "WEIGHT_REPS",
@@ -16263,7 +16262,7 @@
         "Barbell",
         "Weight Plate"
       ],
-      "category": "CrossFit",
+      "category": "Functional Fitness",
       "difficulty": "Advanced",
       "mechanics": "Compound",
       "trackingType": "WEIGHT_REPS",
@@ -16312,7 +16311,7 @@
         "Barbell",
         "Weight Plate"
       ],
-      "category": "CrossFit",
+      "category": "Functional Fitness",
       "difficulty": "Intermediate",
       "mechanics": "Compound",
       "trackingType": "WEIGHT_REPS",
@@ -16322,7 +16321,7 @@
       ],
       "formCues": [
         "Pull elbows high and outside before snapping under",
-        "Stay tall\u2014zero knee re-dip on the catch",
+        "Stay tall—zero knee re-dip on the catch",
         "Keep bar very close to your torso"
       ],
       "commonMistakes": [
@@ -16360,7 +16359,7 @@
         "Barbell",
         "Weight Plate"
       ],
-      "category": "CrossFit",
+      "category": "Functional Fitness",
       "difficulty": "Intermediate",
       "mechanics": "Compound",
       "trackingType": "WEIGHT_REPS",
@@ -16370,7 +16369,7 @@
         "Control the bar back down cleanly."
       ],
       "formCues": [
-        "Keep arms completely straight\u2014elbows never bend until after peak shrug",
+        "Keep arms completely straight—elbows never bend until after peak shrug",
         "Stay balanced over mid-foot until explosion",
         "Finish tall on toes with shoulders shrugged"
       ],
@@ -16410,17 +16409,17 @@
         "Barbell",
         "Weight Plate"
       ],
-      "category": "CrossFit",
+      "category": "Functional Fitness",
       "difficulty": "Advanced",
       "mechanics": "Compound",
       "trackingType": "WEIGHT_REPS",
       "instructions": [
         "Perform a Squat or Power Clean from the floor to the front rack and stand tall.",
-        "Reset breath, dip vertically 3\u20134 inches, drive upward, and split or push under the bar to lock out overhead.",
+        "Reset breath, dip vertically 3–4 inches, drive upward, and split or push under the bar to lock out overhead.",
         "Recover feet cleanly to parallel before lowering."
       ],
       "formCues": [
-        "Treat it as two crisp lifts\u2014stabilize the rack before dipping to jerk",
+        "Treat it as two crisp lifts—stabilize the rack before dipping to jerk",
         "Dip straight down with vertical torso",
         "Punch aggressively under the bar to locked elbows"
       ],
@@ -16458,7 +16457,7 @@
         "Barbell",
         "Weight Plate"
       ],
-      "category": "CrossFit",
+      "category": "Functional Fitness",
       "difficulty": "Advanced",
       "mechanics": "Compound",
       "trackingType": "WEIGHT_REPS",
@@ -16506,7 +16505,7 @@
         "Barbell",
         "Weight Plate"
       ],
-      "category": "CrossFit",
+      "category": "Functional Fitness",
       "difficulty": "Advanced",
       "mechanics": "Compound",
       "trackingType": "WEIGHT_REPS",
@@ -16554,7 +16553,7 @@
         "Barbell",
         "Weight Plate"
       ],
-      "category": "CrossFit",
+      "category": "Functional Fitness",
       "difficulty": "Intermediate",
       "mechanics": "Compound",
       "trackingType": "WEIGHT_REPS",
@@ -16602,7 +16601,7 @@
         "Barbell",
         "Weight Plate"
       ],
-      "category": "CrossFit",
+      "category": "Functional Fitness",
       "difficulty": "Advanced",
       "mechanics": "Compound",
       "trackingType": "WEIGHT_REPS",
@@ -16651,7 +16650,7 @@
         "Barbell",
         "Weight Plate"
       ],
-      "category": "CrossFit",
+      "category": "Functional Fitness",
       "difficulty": "Intermediate",
       "mechanics": "Compound",
       "trackingType": "WEIGHT_REPS",
@@ -16699,7 +16698,7 @@
         "Barbell",
         "Weight Plate"
       ],
-      "category": "CrossFit",
+      "category": "Functional Fitness",
       "difficulty": "Intermediate",
       "mechanics": "Compound",
       "trackingType": "WEIGHT_REPS",
@@ -16747,7 +16746,7 @@
         "Squat Rack",
         "Weight Plate"
       ],
-      "category": "CrossFit",
+      "category": "Functional Fitness",
       "difficulty": "Advanced",
       "mechanics": "Compound",
       "trackingType": "WEIGHT_REPS",
@@ -16797,7 +16796,7 @@
         "Squat Rack",
         "Weight Plate"
       ],
-      "category": "CrossFit",
+      "category": "Functional Fitness",
       "difficulty": "Advanced",
       "mechanics": "Compound",
       "trackingType": "WEIGHT_REPS",
@@ -16845,7 +16844,7 @@
         "Barbell",
         "Weight Plate"
       ],
-      "category": "CrossFit",
+      "category": "Functional Fitness",
       "difficulty": "Intermediate",
       "mechanics": "Compound",
       "trackingType": "WEIGHT_REPS",
@@ -16855,7 +16854,7 @@
         "Drive explosively out of the bottom using leg momentum to press the bar smoothly overhead to lockout in one fluid motion."
       ],
       "formCues": [
-        "Keep elbows high during the squat\u2014never drop chest",
+        "Keep elbows high during the squat—never drop chest",
         "Use hip drive directly into the overhead press",
         "Pause briefly overhead to breathe between fast reps"
       ],
@@ -16893,7 +16892,7 @@
         "Barbell",
         "Weight Plate"
       ],
-      "category": "CrossFit",
+      "category": "Functional Fitness",
       "difficulty": "Advanced",
       "mechanics": "Compound",
       "trackingType": "WEIGHT_REPS",
@@ -16943,17 +16942,17 @@
         "Squat Rack",
         "Weight Plate"
       ],
-      "category": "CrossFit",
+      "category": "Functional Fitness",
       "difficulty": "Intermediate",
       "mechanics": "Compound",
       "trackingType": "WEIGHT_REPS",
       "instructions": [
-        "Start with the barbell in the front rack, dip straight down 3\u20134 inches, and drive explosively upward.",
+        "Start with the barbell in the front rack, dip straight down 3–4 inches, and drive explosively upward.",
         "As the bar launches off shoulders, rapidly re-bend knees into a quarter-squat catch while punching arms straight overhead.",
         "Stand tall with the bar locked overhead."
       ],
       "formCues": [
-        "Dip straight down\u2014keep heels flat",
+        "Dip straight down—keep heels flat",
         "Punch arms fast as you drop into the quarter-squat catch",
         "Hold the catch briefly before standing up"
       ],
@@ -16993,7 +16992,7 @@
         "Squat Rack",
         "Weight Plate"
       ],
-      "category": "CrossFit",
+      "category": "Functional Fitness",
       "difficulty": "Advanced",
       "mechanics": "Compound",
       "trackingType": "WEIGHT_REPS",
@@ -17003,7 +17002,7 @@
         "Lock arms solidly overhead, recover front foot first then back foot, and stand tall."
       ],
       "formCues": [
-        "Keep feet hip-width apart in the split\u2014never on a tightrope",
+        "Keep feet hip-width apart in the split—never on a tightrope",
         "Punch aggressively under the bar with straight elbows",
         "Recover the front foot half a step back first"
       ],
@@ -17042,7 +17041,7 @@
         "Barbell",
         "Weight Plate"
       ],
-      "category": "CrossFit",
+      "category": "Functional Fitness",
       "difficulty": "Intermediate",
       "mechanics": "Compound",
       "trackingType": "WEIGHT_REPS",
@@ -17091,7 +17090,7 @@
         "Squat Rack",
         "Weight Plate"
       ],
-      "category": "CrossFit",
+      "category": "Functional Fitness",
       "difficulty": "Intermediate",
       "mechanics": "Compound",
       "trackingType": "WEIGHT_REPS",
@@ -17142,7 +17141,7 @@
         "Squat Rack",
         "Weight Plate"
       ],
-      "category": "CrossFit",
+      "category": "Functional Fitness",
       "difficulty": "Advanced",
       "mechanics": "Compound",
       "trackingType": "WEIGHT_REPS",
@@ -17190,7 +17189,7 @@
         "Barbell",
         "Squat Rack"
       ],
-      "category": "CrossFit",
+      "category": "Functional Fitness",
       "difficulty": "Advanced",
       "mechanics": "Compound",
       "trackingType": "WEIGHT_REPS",
@@ -17237,7 +17236,7 @@
       "equipment": [
         "Pull-Up Bar"
       ],
-      "category": "CrossFit",
+      "category": "Functional Fitness",
       "difficulty": "Intermediate",
       "mechanics": "Compound",
       "trackingType": "BODYWEIGHT_REPS",
@@ -17247,7 +17246,7 @@
         "Push smoothly away at the top to flow directly back into the next arch."
       ],
       "formCues": [
-        "Generate the swing from your shoulders and core\u2014not bending knees wildly",
+        "Generate the swing from your shoulders and core—not bending knees wildly",
         "Push away from the bar at the top to link reps smoothly",
         "Master strict pull-ups before high-volume kipping"
       ],
@@ -17284,7 +17283,7 @@
       "equipment": [
         "Pull-Up Bar"
       ],
-      "category": "CrossFit",
+      "category": "Functional Fitness",
       "difficulty": "Advanced",
       "mechanics": "Compound",
       "trackingType": "BODYWEIGHT_REPS",
@@ -17331,7 +17330,7 @@
       "equipment": [
         "Pull-Up Bar"
       ],
-      "category": "CrossFit",
+      "category": "Functional Fitness",
       "difficulty": "Advanced",
       "mechanics": "Compound",
       "trackingType": "BODYWEIGHT_REPS",
@@ -17342,7 +17341,7 @@
       "formCues": [
         "Pull elbows violently back and down to bring chest to bar",
         "Use a slightly wider grip than normal chin-over-bar pull-ups",
-        "Avoid craning the chin\u2014lead with sternum"
+        "Avoid craning the chin—lead with sternum"
       ],
       "commonMistakes": [
         "Stopping at chin height",
@@ -17378,7 +17377,7 @@
       "equipment": [
         "Pull-Up Bar"
       ],
-      "category": "CrossFit",
+      "category": "Functional Fitness",
       "difficulty": "Advanced",
       "mechanics": "Compound",
       "trackingType": "BODYWEIGHT_REPS",
@@ -17425,7 +17424,7 @@
       "equipment": [
         "Gymnastic Rings"
       ],
-      "category": "CrossFit",
+      "category": "Functional Fitness",
       "difficulty": "Advanced",
       "mechanics": "Compound",
       "trackingType": "BODYWEIGHT_REPS",
@@ -17473,7 +17472,7 @@
       "equipment": [
         "Wall"
       ],
-      "category": "CrossFit",
+      "category": "Functional Fitness",
       "difficulty": "Advanced",
       "mechanics": "Compound",
       "trackingType": "BODYWEIGHT_REPS",
@@ -17484,7 +17483,7 @@
       ],
       "formCues": [
         "Touch head ahead of your hands forming a strong tripod",
-        "Keep glutes and abs squeezed tight\u2014no lower-back arch",
+        "Keep glutes and abs squeezed tight—no lower-back arch",
         "Press straight through to full locked arms"
       ],
       "commonMistakes": [
@@ -17520,7 +17519,7 @@
       "equipment": [
         "Wall"
       ],
-      "category": "CrossFit",
+      "category": "Functional Fitness",
       "difficulty": "Advanced",
       "mechanics": "Compound",
       "trackingType": "BODYWEIGHT_REPS",
@@ -17529,7 +17528,7 @@
         "Tuck knees cleanly toward your chest while keeping weight on hands, then kick feet explosively upward while pressing straight to lockout."
       ],
       "formCues": [
-        "Always control the descent into the tripod\u2014never crash onto your head",
+        "Always control the descent into the tripod—never crash onto your head",
         "Drive heels explosively up the wall as arms press",
         "Keep hands stacked in tripod position"
       ],
@@ -17567,7 +17566,7 @@
         "Wall",
         "Weight Plate"
       ],
-      "category": "CrossFit",
+      "category": "Functional Fitness",
       "difficulty": "Advanced",
       "mechanics": "Compound",
       "trackingType": "BODYWEIGHT_REPS",
@@ -17576,7 +17575,7 @@
         "Kick into a wall handstand, lower smoothly all the way down until head touches the floor between the supports, and press (strict or kipping) to lockout."
       ],
       "formCues": [
-        "Start with modest 2\u20134 inch deficits and build strength safely",
+        "Start with modest 2–4 inch deficits and build strength safely",
         "Maintain tripod hand-to-head geometry",
         "Control the deeper bottom stretch carefully"
       ],
@@ -17613,7 +17612,7 @@
       "equipment": [
         "Bodyweight"
       ],
-      "category": "CrossFit",
+      "category": "Functional Fitness",
       "difficulty": "Advanced",
       "mechanics": "Compound",
       "trackingType": "DISTANCE",
@@ -17659,7 +17658,7 @@
       "equipment": [
         "Pull-Up Bar"
       ],
-      "category": "CrossFit",
+      "category": "Functional Fitness",
       "difficulty": "Intermediate",
       "mechanics": "Compound",
       "trackingType": "BODYWEIGHT_REPS",
@@ -17704,7 +17703,7 @@
       "equipment": [
         "Pull-Up Bar"
       ],
-      "category": "CrossFit",
+      "category": "Functional Fitness",
       "difficulty": "Intermediate",
       "mechanics": "Compound",
       "trackingType": "BODYWEIGHT_REPS",
@@ -17794,7 +17793,7 @@
       "equipment": [
         "GHD"
       ],
-      "category": "CrossFit",
+      "category": "Functional Fitness",
       "difficulty": "Intermediate",
       "mechanics": "Compound",
       "trackingType": "BODYWEIGHT_REPS",
@@ -17803,7 +17802,7 @@
         "Lower torso backward smoothly to horizontal (or full range once conditioned), then violently snap knees straight to launch torso upright and touch the toe pads."
       ],
       "formCues": [
-        "Extend knees forcefully as you sit up\u2014quads power the hip snap",
+        "Extend knees forcefully as you sit up—quads power the hip snap",
         "Scale volume carefully if new to GHD eccentrics",
         "Keep spine controlled on the backward reach"
       ],
@@ -17837,7 +17836,7 @@
       "equipment": [
         "AbMat"
       ],
-      "category": "CrossFit",
+      "category": "Functional Fitness",
       "difficulty": "Beginner",
       "mechanics": "Isolation",
       "trackingType": "BODYWEIGHT_REPS",
@@ -17885,7 +17884,7 @@
       "equipment": [
         "Climbing Rope"
       ],
-      "category": "CrossFit",
+      "category": "Functional Fitness",
       "difficulty": "Intermediate",
       "mechanics": "Compound",
       "trackingType": "BODYWEIGHT_REPS",
@@ -17897,7 +17896,7 @@
       "formCues": [
         "Clamp tight with your feet so legs do 70% of the work",
         "Raise knees as high as possible before every foot lock",
-        "Always walk hands down slowly\u2014never slide down and burn palms"
+        "Always walk hands down slowly—never slide down and burn palms"
       ],
       "commonMistakes": [
         "Trying to pull purely with arms and burning out halfway up",
@@ -17931,7 +17930,7 @@
       "equipment": [
         "Climbing Rope"
       ],
-      "category": "CrossFit",
+      "category": "Functional Fitness",
       "difficulty": "Advanced",
       "mechanics": "Compound",
       "trackingType": "BODYWEIGHT_REPS",
@@ -17943,7 +17942,7 @@
       "formCues": [
         "Keep climbs brisk and controlled hand-over-hand",
         "Use controlled L-sit or hollow legs for stability",
-        "Descend hand-over-hand safely\u2014never drop"
+        "Descend hand-over-hand safely—never drop"
       ],
       "commonMistakes": [
         "Dropping fast down the rope",
@@ -17958,9 +17957,7 @@
     },
     {
       "name": "Wall Walk",
-      "aliases": [
-        "CrossFit Wall Walk"
-      ],
+      "aliases": [],
       "bodyParts": [
         "Shoulders",
         "Core",
@@ -17980,7 +17977,7 @@
       "equipment": [
         "Wall"
       ],
-      "category": "CrossFit",
+      "category": "Functional Fitness",
       "difficulty": "Intermediate",
       "mechanics": "Compound",
       "trackingType": "BODYWEIGHT_REPS",
@@ -17990,7 +17987,7 @@
         "Walk hands smoothly back out and feet down in reverse before lowering chest to the floor."
       ],
       "formCues": [
-        "Keep core braced tight\u2014avoid sagging hips into the wall",
+        "Keep core braced tight—avoid sagging hips into the wall",
         "Take small controlled hand steps",
         "Keep feet on the wall until hands walk cleanly back to the tape line"
       ],
@@ -18028,7 +18025,7 @@
       "equipment": [
         "Gymnastic Rings"
       ],
-      "category": "CrossFit",
+      "category": "Functional Fitness",
       "difficulty": "Intermediate",
       "mechanics": "Compound",
       "trackingType": "BODYWEIGHT_REPS",
@@ -18075,7 +18072,7 @@
       "equipment": [
         "Pegboard"
       ],
-      "category": "CrossFit",
+      "category": "Functional Fitness",
       "difficulty": "Advanced",
       "mechanics": "Compound",
       "trackingType": "BODYWEIGHT_REPS",
@@ -18087,7 +18084,7 @@
       "formCues": [
         "Stay tucked close to the board with bent-arm lock-offs",
         "Seat each peg completely to the hilt before shifting weight",
-        "Step down controlled\u2014never jump off from high"
+        "Step down controlled—never jump off from high"
       ],
       "commonMistakes": [
         "Hanging with straight arms and losing leverage",
@@ -18122,7 +18119,7 @@
       "equipment": [
         "Dumbbell"
       ],
-      "category": "CrossFit",
+      "category": "Functional Fitness",
       "difficulty": "Beginner",
       "mechanics": "Compound",
       "trackingType": "WEIGHT_REPS",
@@ -18170,7 +18167,7 @@
       "equipment": [
         "Dumbbell"
       ],
-      "category": "CrossFit",
+      "category": "Functional Fitness",
       "difficulty": "Intermediate",
       "mechanics": "Compound",
       "trackingType": "WEIGHT_REPS",
@@ -18181,7 +18178,7 @@
       ],
       "formCues": [
         "Keep your back completely flat when picking up off the floor",
-        "Keep the dumbbell tight to your zipper\u2014not swinging out",
+        "Keep the dumbbell tight to your zipper—not swinging out",
         "Lock elbow overhead with bicep by ear"
       ],
       "commonMistakes": [
@@ -18217,7 +18214,7 @@
       "equipment": [
         "Dumbbell"
       ],
-      "category": "CrossFit",
+      "category": "Functional Fitness",
       "difficulty": "Intermediate",
       "mechanics": "Compound",
       "trackingType": "WEIGHT_REPS",
@@ -18264,7 +18261,7 @@
       "equipment": [
         "Dumbbell"
       ],
-      "category": "CrossFit",
+      "category": "Functional Fitness",
       "difficulty": "Intermediate",
       "mechanics": "Compound",
       "trackingType": "WEIGHT_REPS",
@@ -18310,7 +18307,7 @@
       "equipment": [
         "Dumbbell"
       ],
-      "category": "CrossFit",
+      "category": "Functional Fitness",
       "difficulty": "Beginner",
       "mechanics": "Compound",
       "trackingType": "WEIGHT_REPS",
@@ -18358,7 +18355,7 @@
       "equipment": [
         "Dumbbell"
       ],
-      "category": "CrossFit",
+      "category": "Functional Fitness",
       "difficulty": "Intermediate",
       "mechanics": "Compound",
       "trackingType": "WEIGHT_REPS",
@@ -18370,7 +18367,7 @@
       "formCues": [
         "Keep feet wide and back flat when snapping up out of the burpee",
         "Use a crisp hip snap to swing dumbbells overhead",
-        "Avoid pressing out from shoulders\u2014snatch cleanly"
+        "Avoid pressing out from shoulders—snatch cleanly"
       ],
       "commonMistakes": [
         "Rounding the lower back on the swing-up",
@@ -18406,7 +18403,7 @@
       "equipment": [
         "Dumbbell"
       ],
-      "category": "CrossFit",
+      "category": "Functional Fitness",
       "difficulty": "Intermediate",
       "mechanics": "Compound",
       "trackingType": "WEIGHT_REPS",
@@ -18453,7 +18450,7 @@
         "Dumbbell",
         "Plyo Box"
       ],
-      "category": "CrossFit",
+      "category": "Functional Fitness",
       "difficulty": "Beginner",
       "mechanics": "Compound",
       "trackingType": "WEIGHT_REPS",
@@ -18500,7 +18497,7 @@
         "Dumbbell",
         "Plyo Box"
       ],
-      "category": "CrossFit",
+      "category": "Functional Fitness",
       "difficulty": "Intermediate",
       "mechanics": "Compound",
       "trackingType": "WEIGHT_REPS",
@@ -18546,7 +18543,7 @@
       "equipment": [
         "Plyo Box"
       ],
-      "category": "CrossFit",
+      "category": "Functional Fitness",
       "difficulty": "Intermediate",
       "mechanics": "Compound",
       "trackingType": "BODYWEIGHT_REPS",
@@ -18555,7 +18552,7 @@
         "Jump onto the top of the box with both feet simultaneously, step or jump cleanly down to the opposite side, and repeat."
       ],
       "formCues": [
-        "Stay low\u2014you don't need to stand tall on top unless required",
+        "Stay low—you don't need to stand tall on top unless required",
         "Land quietly on top with both feet",
         "Step down one foot at a time to protect Achilles tendons"
       ],
@@ -18593,7 +18590,7 @@
       "equipment": [
         "Plyo Box"
       ],
-      "category": "CrossFit",
+      "category": "Functional Fitness",
       "difficulty": "Intermediate",
       "mechanics": "Compound",
       "trackingType": "BODYWEIGHT_REPS",
@@ -18640,7 +18637,7 @@
       "equipment": [
         "Barbell"
       ],
-      "category": "CrossFit",
+      "category": "Functional Fitness",
       "difficulty": "Intermediate",
       "mechanics": "Compound",
       "trackingType": "BODYWEIGHT_REPS",
@@ -18688,7 +18685,7 @@
       "equipment": [
         "Barbell"
       ],
-      "category": "CrossFit",
+      "category": "Functional Fitness",
       "difficulty": "Intermediate",
       "mechanics": "Compound",
       "trackingType": "BODYWEIGHT_REPS",
@@ -18735,7 +18732,7 @@
       "equipment": [
         "Dumbbell"
       ],
-      "category": "CrossFit",
+      "category": "Functional Fitness",
       "difficulty": "Intermediate",
       "mechanics": "Compound",
       "trackingType": "WEIGHT_REPS",
@@ -18781,7 +18778,7 @@
       "equipment": [
         "Jump Rope"
       ],
-      "category": "CrossFit",
+      "category": "Functional Fitness",
       "difficulty": "Intermediate",
       "mechanics": "Compound",
       "trackingType": "BODYWEIGHT_REPS",
@@ -18791,8 +18788,8 @@
         "Land lightly on the balls of your feet and stay rhythmic."
       ],
       "formCues": [
-        "Keep elbows pinned near your ribs\u2014turn purely from the wrists",
-        "Jump upright (pogo hop)\u2014never tuck heels behind you",
+        "Keep elbows pinned near your ribs—turn purely from the wrists",
+        "Jump upright (pogo hop)—never tuck heels behind you",
         "Maintain steady breathing"
       ],
       "commonMistakes": [
@@ -18827,7 +18824,7 @@
       "equipment": [
         "Jump Rope"
       ],
-      "category": "CrossFit",
+      "category": "Functional Fitness",
       "difficulty": "Advanced",
       "mechanics": "Compound",
       "trackingType": "BODYWEIGHT_REPS",
@@ -18873,7 +18870,7 @@
       "equipment": [
         "Kettlebell"
       ],
-      "category": "CrossFit",
+      "category": "Functional Fitness",
       "difficulty": "Intermediate",
       "mechanics": "Compound",
       "trackingType": "WEIGHT_REPS",
@@ -18883,7 +18880,7 @@
         "Pull actively back down into the hinge."
       ],
       "formCues": [
-        "Finish overhead with ribs down\u2014don't overarch your lower back",
+        "Finish overhead with ribs down—don't overarch your lower back",
         "Power still comes from the hip snap, not shoulder raising",
         "Wait until arms hit hips before hinging"
       ],
@@ -19013,7 +19010,7 @@
       "equipment": [
         "Kettlebell"
       ],
-      "category": "CrossFit",
+      "category": "Functional Fitness",
       "difficulty": "Intermediate",
       "mechanics": "Compound",
       "trackingType": "WEIGHT_REPS",
@@ -19060,7 +19057,7 @@
       "equipment": [
         "Medicine Ball"
       ],
-      "category": "CrossFit",
+      "category": "Functional Fitness",
       "difficulty": "Beginner",
       "mechanics": "Compound",
       "trackingType": "WEIGHT_REPS",
@@ -19070,7 +19067,7 @@
         "Stand tall cleanly."
       ],
       "formCues": [
-        "Keep the ball's logo facing straight forward\u2014move your hands, not the ball",
+        "Keep the ball's logo facing straight forward—move your hands, not the ball",
         "Drop rapidly into a deep front squat catch",
         "Practice clean mechanics with light load"
       ],
@@ -19108,7 +19105,7 @@
       "equipment": [
         "Sandbag"
       ],
-      "category": "CrossFit",
+      "category": "Functional Fitness",
       "difficulty": "Intermediate",
       "mechanics": "Compound",
       "trackingType": "WEIGHT_REPS",
@@ -19154,7 +19151,7 @@
       "equipment": [
         "Sandbag"
       ],
-      "category": "CrossFit",
+      "category": "Functional Fitness",
       "difficulty": "Intermediate",
       "mechanics": "Compound",
       "trackingType": "WEIGHT_REPS",
@@ -19201,7 +19198,7 @@
       "equipment": [
         "Sandbag"
       ],
-      "category": "CrossFit",
+      "category": "Functional Fitness",
       "difficulty": "Beginner",
       "mechanics": "Compound",
       "trackingType": "DISTANCE",
@@ -19210,7 +19207,7 @@
         "Stand tall, lock ribs down, and walk briskly for the target distance while breathing behind a tight brace."
       ],
       "formCues": [
-        "Hug the bag high on your chest\u2014don't let it sag down onto thighs",
+        "Hug the bag high on your chest—don't let it sag down onto thighs",
         "Take short deliberate steps",
         "Keep shoulders pulled slightly back"
       ],
@@ -19247,7 +19244,7 @@
       "equipment": [
         "Sandbag"
       ],
-      "category": "CrossFit",
+      "category": "Functional Fitness",
       "difficulty": "Intermediate",
       "mechanics": "Compound",
       "trackingType": "WEIGHT_REPS",
@@ -19296,13 +19293,13 @@
         "Yoke",
         "Weight Plate"
       ],
-      "category": "CrossFit",
+      "category": "Functional Fitness",
       "difficulty": "Advanced",
       "mechanics": "Compound",
       "trackingType": "DISTANCE",
       "instructions": [
         "Set the yoke crossbar just below shoulder height, wedge your traps snugly underneath, and grip the uprights tightly pushing outward or forward.",
-        "Brace hard, lift the yoke just 1\u20132 inches off the floor, and take fast, short shuffling steps without letting it sway."
+        "Brace hard, lift the yoke just 1–2 inches off the floor, and take fast, short shuffling steps without letting it sway."
       ],
       "formCues": [
         "Take tiny rapid steps keeping center of gravity rock solid",
@@ -19343,7 +19340,7 @@
       "equipment": [
         "Tire"
       ],
-      "category": "CrossFit",
+      "category": "Functional Fitness",
       "difficulty": "Intermediate",
       "mechanics": "Compound",
       "trackingType": "WEIGHT_REPS",
@@ -19399,7 +19396,7 @@
         "Pack your shoulder blade down, brace your core to keep ribs level, and walk steadily for distance before switching arms."
       ],
       "formCues": [
-        "Keep ribs stacked directly over hips\u2014no side-leaning",
+        "Keep ribs stacked directly over hips—no side-leaning",
         "Keep wrist straight and elbow locked",
         "Breathe steadily behind a braced core"
       ],
@@ -19495,7 +19492,7 @@
         "Recover in exact reverse order: arms forward, hinge torso over hips, then bend knees."
       ],
       "formCues": [
-        "Sequence cleanly: Legs \u2192 Body \u2192 Arms on the drive; Arms \u2192 Body \u2192 Legs on recovery",
+        "Sequence cleanly: Legs → Body → Arms on the drive; Arms → Body → Legs on recovery",
         "Keep chain level and wrists flat",
         "Avoid rushing back up the slide"
       ],
@@ -19595,7 +19592,7 @@
         "Stand tall reaching arms straight back up to reset."
       ],
       "formCues": [
-        "Use body compression through abs and lats\u2014not just triceps",
+        "Use body compression through abs and lats—not just triceps",
         "Keep hands moving close past your outer thighs",
         "Maintain steady smooth rhythm"
       ],
@@ -19685,7 +19682,7 @@
       "mechanics": "Compound",
       "trackingType": "DISTANCE",
       "instructions": [
-        "Set desired pace and slight incline (0.5\u20131% mimics outdoor air resistance) and step onto the belt safely.",
+        "Set desired pace and slight incline (0.5–1% mimics outdoor air resistance) and step onto the belt safely.",
         "Maintain tall posture, light midfoot strikes under your hips, and relaxed arm swing."
       ],
       "formCues": [
@@ -19733,7 +19730,7 @@
       "trackingType": "DISTANCE",
       "instructions": [
         "Warm up thoroughly with dynamic mobility and progressive build-up strides.",
-        "Drive forcefully through knees and arms at near-maximal speed for short work intervals (10\u201330s or 40\u2013100m), then walk back to recover fully."
+        "Drive forcefully through knees and arms at near-maximal speed for short work intervals (10–30s or 40–100m), then walk back to recover fully."
       ],
       "formCues": [
         "Pump elbows sharply cheek-to-hip",
@@ -19778,7 +19775,7 @@
       "mechanics": "Compound",
       "trackingType": "DISTANCE",
       "instructions": [
-        "Adjust saddle height to hip level so your knee retains a gentle 25\u201330\u00b0 bend at the bottom pedal position.",
+        "Adjust saddle height to hip level so your knee retains a gentle 25–30° bend at the bottom pedal position.",
         "Maintain smooth circular pedal strokes pulling across top and bottom while keeping shoulders relaxed."
       ],
       "formCues": [
@@ -19828,7 +19825,7 @@
         "Place whole feet squarely on each step and drive cleanly through your glutes and quads without hunching."
       ],
       "formCues": [
-        "Keep weight off your hands\u2014don't drape your torso over the rails",
+        "Keep weight off your hands—don't drape your torso over the rails",
         "Step flat with your whole foot rather than only tiptoes",
         "Maintain tall upright posture"
       ],
@@ -19875,7 +19872,7 @@
         "Reach cleanly forward, catch the water with high elbow, pull smoothly past your hip, and kick rhythmically from your hips."
       ],
       "formCues": [
-        "Keep kicks small and steady from the hips\u2014not bent knees",
+        "Keep kicks small and steady from the hips—not bent knees",
         "Rotate smoothly from your core with each stroke",
         "Exhale steadily underwater before turning to inhale"
       ],
@@ -19892,9 +19889,7 @@
     },
     {
       "name": "Corn Cob Pull-Up",
-      "aliases": [
-        "P90X Corn Cob Pull-Up"
-      ],
+      "aliases": [],
       "bodyParts": [
         "Back",
         "Arms"
@@ -20008,7 +20003,7 @@
       "mechanics": "Compound",
       "trackingType": "BODYWEIGHT_REPS",
       "instructions": [
-        "Grip the bar in a mixed wide stance\u2014one hand normal overhand, the other hand rotated facing inward/sideways like holding a pole vault.",
+        "Grip the bar in a mixed wide stance—one hand normal overhand, the other hand rotated facing inward/sideways like holding a pole vault.",
         "Pull cleanly up toward the center, lower to straight arms, and switch grips."
       ],
       "formCues": [
@@ -20029,9 +20024,7 @@
     },
     {
       "name": "Wide Fly Push-Up",
-      "aliases": [
-        "P90X Wide Fly Push-Up"
-      ],
+      "aliases": [],
       "bodyParts": [
         "Chest"
       ],
@@ -20052,7 +20045,7 @@
       "mechanics": "Compound",
       "trackingType": "BODYWEIGHT_REPS",
       "instructions": [
-        "Set hands wide outside shoulder width with fingers turned slightly outward (45\u00b0).",
+        "Set hands wide outside shoulder width with fingers turned slightly outward (45°).",
         "Lower chest deeply toward the floor while stretching your pecs wide, then press smoothly back up."
       ],
       "formCues": [
@@ -20101,9 +20094,9 @@
         "Lower your chest smoothly while keeping shoulders square, press up, and switch hand stagger evenly."
       ],
       "formCues": [
-        "Keep hips and shoulders square\u2014don't twist toward the forward hand",
+        "Keep hips and shoulders square—don't twist toward the forward hand",
         "Drive evenly through both palms",
-        "Alternate stagger every 2\u20135 reps or halfway"
+        "Alternate stagger every 2–5 reps or halfway"
       ],
       "commonMistakes": [
         "Twisting torso open",
@@ -20279,7 +20272,7 @@
         "Press forcefully through your top palm to push your torso upright until the top arm extends, then lower slowly."
       ],
       "formCues": [
-        "Keep the bottom arm wrapped tightly across your waist\u2014don't push with your elbow",
+        "Keep the bottom arm wrapped tightly across your waist—don't push with your elbow",
         "Focus purely on extending the top tricep",
         "Lower smoothly back onto your side"
       ],
@@ -20368,7 +20361,7 @@
         "Keep upper arms pinned at shoulder height while rotating forearms smoothly upward to 90 degrees, then lower under control."
       ],
       "formCues": [
-        "Keep upper arms motionless at shoulder height\u2014rotate only around the shoulder",
+        "Keep upper arms motionless at shoulder height—rotate only around the shoulder",
         "Use very light dumbbells",
         "Keep neck relaxed"
       ],
@@ -20407,11 +20400,11 @@
       "mechanics": "Isolation",
       "trackingType": "WEIGHT_REPS",
       "instructions": [
-        "Stand holding light dumbbells at your sides and raise arms outward in the scapular plane (~30\u00b0 forward).",
+        "Stand holding light dumbbells at your sides and raise arms outward in the scapular plane (~30° forward).",
         "At the top, gently tilt pinkies slightly upward (like pouring out pitchers) for a controlled pause, then lower slowly."
       ],
       "formCues": [
-        "Keep movement light and controlled\u2014stop at shoulder height",
+        "Keep movement light and controlled—stop at shoulder height",
         "Keep upper traps relaxed",
         "Avoid extreme internal rotation if shoulders feel pinched"
       ],
@@ -20450,7 +20443,7 @@
       "mechanics": "Isolation",
       "trackingType": "WEIGHT_REPS",
       "instructions": [
-        "Hold one dumbbell statically at a 90-degree elbow bend while performing 4\u20136 full-range bicep curls with the opposite arm.",
+        "Hold one dumbbell statically at a 90-degree elbow bend while performing 4–6 full-range bicep curls with the opposite arm.",
         "Switch the static-hold arm and repeat evenly."
       ],
       "formCues": [
@@ -20539,11 +20532,11 @@
       "trackingType": "WEIGHT_REPS",
       "instructions": [
         "Stand tall holding a dumbbell in each hand at your sides with palms facing forward.",
-        "Curl continuously in an alternating piston rhythm\u2014as one arm lowers smoothly past halfway, drive the opposite arm upward without pausing at the bottom."
+        "Curl continuously in an alternating piston rhythm—as one arm lowers smoothly past halfway, drive the opposite arm upward without pausing at the bottom."
       ],
       "formCues": [
         "Keep elbows pinned tightly to your ribcage",
-        "Maintain strict posture\u2014don't rock torso side to side",
+        "Maintain strict posture—don't rock torso side to side",
         "Move through full extension on every rep"
       ],
       "commonMistakes": [
@@ -20670,7 +20663,7 @@
       "trackingType": "WEIGHT_REPS",
       "instructions": [
         "Perform a set of strict dumbbell curls with a challenging weight to near-failure.",
-        "Immediately drop to a 20\u201330% lighter pair with zero rest and perform another set, optionally dropping once more for a deep metabolic pump."
+        "Immediately drop to a 20–30% lighter pair with zero rest and perform another set, optionally dropping once more for a deep metabolic pump."
       ],
       "formCues": [
         "Keep strict form even as fatigue mounts on lighter drops",
@@ -20764,7 +20757,7 @@
       ],
       "formCues": [
         "Keep core tight so lower back doesn't arch on the press",
-        "Move cleanly through curl \u2192 press rotation \u2192 lower",
+        "Move cleanly through curl → press rotation → lower",
         "Control the eccentric slowly"
       ],
       "commonMistakes": [
@@ -20903,7 +20896,7 @@
       ],
       "formCues": [
         "Grip the sides of the ball firmly and widen feet for stability",
-        "Keep hips rigid\u2014don't sag",
+        "Keep hips rigid—don't sag",
         "Move slowly and deliberately"
       ],
       "commonMistakes": [
@@ -20962,9 +20955,7 @@
     },
     {
       "name": "Seated Bicycle",
-      "aliases": [
-        "Ab Ripper Seated Bicycle"
-      ],
+      "aliases": [],
       "bodyParts": [
         "Core"
       ],
@@ -21049,9 +21040,7 @@
     },
     {
       "name": "Wide-Leg Sit-Up",
-      "aliases": [
-        "P90X Wide-Leg Sit-Up"
-      ],
+      "aliases": [],
       "bodyParts": [
         "Core"
       ],
@@ -21092,9 +21081,7 @@
     },
     {
       "name": "Fifer Scissors",
-      "aliases": [
-        "P90X Fifer Scissors"
-      ],
+      "aliases": [],
       "bodyParts": [
         "Core"
       ],
@@ -21121,7 +21108,7 @@
       "formCues": [
         "Keep both knees locked straight and toes pulled back",
         "Keep lower back pressed firmly into the floor",
-        "Pause briefly at each switch\u2014don't bounce"
+        "Pause briefly at each switch—don't bounce"
       ],
       "commonMistakes": [
         "Allowing the lower back to arch off the floor",
@@ -21162,7 +21149,7 @@
         "Pull knees gently toward your chest, then drive soles straight up toward the ceiling lifting your tailbone off the mat, and lower smoothly back down."
       ],
       "formCues": [
-        "Lift hips straight toward the ceiling\u2014not backward over your head",
+        "Lift hips straight toward the ceiling—not backward over your head",
         "Lower tailbone gently without thudding",
         "Keep hands flat at your sides for light stability"
       ],
@@ -21202,10 +21189,10 @@
       "trackingType": "BODYWEIGHT_REPS",
       "instructions": [
         "Lie on your back with straight legs pointing straight up at 90 degrees and palms flat by your hips.",
-        "Contract your lower abs to press your heels 2\u20134 inches straight upward toward the ceiling, lifting your hips cleanly off the mat, then lower slowly."
+        "Contract your lower abs to press your heels 2–4 inches straight upward toward the ceiling, lifting your hips cleanly off the mat, then lower slowly."
       ],
       "formCues": [
-        "Press heels straight toward the ceiling\u2014avoid swinging toes toward your face",
+        "Press heels straight toward the ceiling—avoid swinging toes toward your face",
         "Control the eccentric lowering of your hips",
         "Keep knees as straight as mobility allows"
       ],
@@ -21378,7 +21365,7 @@
       ],
       "formCues": [
         "Keep shoulder blades hovered off the floor the entire set",
-        "Move laterally by squeezing obliques\u2014keep chin lightly tucked",
+        "Move laterally by squeezing obliques—keep chin lightly tucked",
         "Slide feet slightly further to increase range"
       ],
       "commonMistakes": [
@@ -21440,9 +21427,7 @@
     },
     {
       "name": "Plank-to-Chaturanga Run",
-      "aliases": [
-        "P90X Plank-to-Chaturanga Run"
-      ],
+      "aliases": [],
       "bodyParts": [
         "Core",
         "Chest",
@@ -21557,11 +21542,11 @@
       "mechanics": "Isolation",
       "trackingType": "WEIGHT_REPS",
       "instructions": [
-        "Perform 7 lower-half curls (from full bottom extension up to 90\u00b0 elbow bend).",
-        "Immediately perform 7 upper-half curls (from 90\u00b0 up to full peak squeeze), then immediately finish with 7 full-range curls."
+        "Perform 7 lower-half curls (from full bottom extension up to 90° elbow bend).",
+        "Immediately perform 7 upper-half curls (from 90° up to full peak squeeze), then immediately finish with 7 full-range curls."
       ],
       "formCues": [
-        "Keep strict control\u2014never swing through any of the 21 reps",
+        "Keep strict control—never swing through any of the 21 reps",
         "Pause cleanly at 90 degrees on both half-range phases",
         "Keep elbows locked beside your ribs"
       ],
@@ -21578,9 +21563,7 @@
     },
     {
       "name": "1-1-2 Hammer Curl",
-      "aliases": [
-        "Body Beast 1-1-2 Hammer Curl"
-      ],
+      "aliases": [],
       "bodyParts": [
         "Arms"
       ],
@@ -21602,7 +21585,7 @@
       "trackingType": "WEIGHT_REPS",
       "instructions": [
         "Stand holding dumbbells with neutral palms, perform one strict hammer curl with your left arm, then one strict hammer curl with your right arm.",
-        "Immediately perform two simultaneous double-arm hammer curls together\u2014counting the full four-curl sequence as one cycle."
+        "Immediately perform two simultaneous double-arm hammer curls together—counting the full four-curl sequence as one cycle."
       ],
       "formCues": [
         "Keep thumbs pointing up throughout every rep",
@@ -21789,7 +21772,7 @@
       ],
       "formCues": [
         "Keep your back completely flat and hips hinged steadily",
-        "Drive elbows back toward your hips\u2014not straight up toward ears",
+        "Drive elbows back toward your hips—not straight up toward ears",
         "Pause briefly at top contraction"
       ],
       "commonMistakes": [
@@ -21830,7 +21813,7 @@
       "mechanics": "Compound",
       "trackingType": "WEIGHT_REPS",
       "instructions": [
-        "Grip a barbell with a shoulder-width underhand (supinated) grip and hinge forward ~35\u201345 degrees with a flat back.",
+        "Grip a barbell with a shoulder-width underhand (supinated) grip and hinge forward ~35–45 degrees with a flat back.",
         "Tuck elbows close to your ribs and row the bar into your lower abdomen.",
         "Lower cleanly to straight arms without rounding."
       ],
@@ -22065,7 +22048,7 @@
         "At the bottom (or as you drive back to standing), perform a strict bicep curl, lower weights, and step back with the opposite leg."
       ],
       "formCues": [
-        "Keep elbows pinned at your sides during the curl\u2014don't swing",
+        "Keep elbows pinned at your sides during the curl—don't swing",
         "Keep 80% of leg load in the front heel",
         "Move cleanly through both parts"
       ],
@@ -22245,7 +22228,7 @@
         "Squeeze pecs to bring dumbbells back together overhead."
       ],
       "formCues": [
-        "Touch upper arms softly to the floor\u2014never bounce elbows",
+        "Touch upper arms softly to the floor—never bounce elbows",
         "Keep the slight elbow bend fixed",
         "Ideal shoulder-safe variation limiting overstretch"
       ],
@@ -22433,7 +22416,7 @@
         "Snap both knees briskly up toward your chest in mid-air, extend legs back down, and land softly on balls of feet."
       ],
       "formCues": [
-        "Pull knees upward to your chest\u2014don't drop your chest down to your knees",
+        "Pull knees upward to your chest—don't drop your chest down to your knees",
         "Land quietly with soft knees",
         "Reset briefly between jumps"
       ],
@@ -22724,9 +22707,7 @@
     },
     {
       "name": "Power Knee",
-      "aliases": [
-        "Insanity Power Knee"
-      ],
+      "aliases": [],
       "bodyParts": [
         "Cardio",
         "Legs",
@@ -22796,7 +22777,7 @@
       "mechanics": "Compound",
       "trackingType": "BODYWEIGHT_REPS",
       "instructions": [
-        "Set up on hands and toes with knees bent 90\u00b0 hovering 1 inch above the floor and back completely flat.",
+        "Set up on hands and toes with knees bent 90° hovering 1 inch above the floor and back completely flat.",
         "Alternately lift one hand smoothly to tap the opposite shoulder without letting your hips twist or knees rise."
       ],
       "formCues": [
@@ -22954,9 +22935,7 @@
     },
     {
       "name": "Sneaky Lunge",
-      "aliases": [
-        "P90X Sneaky Lunge"
-      ],
+      "aliases": [],
       "bodyParts": [
         "Legs"
       ],
@@ -23068,7 +23047,7 @@
       "trackingType": "BODYWEIGHT_REPS",
       "instructions": [
         "Standing on one anchor leg, step your moving leg into a Forward Lunge and push back to center.",
-        "Immediately step into a Lateral Lunge, push back to center, then step into a Reverse Lunge\u2014completing all 3 planes before switching legs."
+        "Immediately step into a Lateral Lunge, push back to center, then step into a Reverse Lunge—completing all 3 planes before switching legs."
       ],
       "formCues": [
         "Keep the planted anchor foot pointed straight ahead",
@@ -23166,7 +23145,7 @@
       ],
       "formCues": [
         "Keep your back leg squeezed straight for an active hip-flexor stretch",
-        "Rotate smoothly from your upper back\u2014not just your arm"
+        "Rotate smoothly from your upper back—not just your arm"
       ],
       "commonMistakes": [
         "Letting the back knee collapse passively into the mat"
@@ -23204,11 +23183,11 @@
       "mechanics": "",
       "trackingType": "BODYWEIGHT_REPS",
       "instructions": [
-        "Sit upright on the floor with both knees bent 90 degrees\u2014one shin directly in front of you and the other out to the side.",
+        "Sit upright on the floor with both knees bent 90 degrees—one shin directly in front of you and the other out to the side.",
         "Keep heels planted, lift knees smoothly up, and rotate both legs across to the opposite 90/90 position without leaning back heavily."
       ],
       "formCues": [
-        "Sit tall through your spine\u2014prop lightly behind hips with hands if needed",
+        "Sit tall through your spine—prop lightly behind hips with hands if needed",
         "Pivot smoothly on your heels"
       ],
       "commonMistakes": [
@@ -23291,7 +23270,7 @@
       "mechanics": "",
       "trackingType": "DURATION",
       "instructions": [
-        "Lie on your side with your top knee bent 90\u00b0 resting firmly on the floor or a foam roller to lock your pelvis still.",
+        "Lie on your side with your top knee bent 90° resting firmly on the floor or a foam roller to lock your pelvis still.",
         "Extend both arms straight out in front of your chest, then sweep your top arm up and over into an open book twist toward the opposite floor.",
         "Follow your hand with your eyes and breathe deeply."
       ],
@@ -23384,7 +23363,7 @@
         "Sweep the band slowly overhead and all the way behind your back down toward your glutes, then return smoothly forward."
       ],
       "formCues": [
-        "Keep elbows completely straight\u2014widen your grip if shoulders feel tight",
+        "Keep elbows completely straight—widen your grip if shoulders feel tight",
         "Keep ribs tucked down rather than flaring your lower back"
       ],
       "commonMistakes": [
@@ -23471,7 +23450,7 @@
         "Gently press forearms into the wall to protract shoulder blades, then slide arms smoothly upward overhead while leaning chest slightly closer at the top."
       ],
       "formCues": [
-        "Keep forearms parallel\u2014don't let elbows flare outward",
+        "Keep forearms parallel—don't let elbows flare outward",
         "Keep traps relaxed down away from ears"
       ],
       "commonMistakes": [
@@ -23514,7 +23493,7 @@
         "Squeeze the back-leg glute and tuck your tailbone under, gradually bringing torso upright to intensify the stretch before switching sides."
       ],
       "formCues": [
-        "Keep glute squeezed and ribs tucked down\u2014never arch your lower back",
+        "Keep glute squeezed and ribs tucked down—never arch your lower back",
         "Use hands on floor or front thigh until mobility allows sitting upright"
       ],
       "commonMistakes": [
@@ -23556,7 +23535,7 @@
         "Drop onto forearms and gently rock hips slightly backward into the stretch while breathing deeply."
       ],
       "formCues": [
-        "Keep lower back neutral\u2014avoid sagging heavily",
+        "Keep lower back neutral—avoid sagging heavily",
         "Breathe slowly and ease into depth gradually"
       ],
       "commonMistakes": [
@@ -23639,7 +23618,7 @@
       "mechanics": "",
       "trackingType": "BODYWEIGHT_REPS",
       "instructions": [
-        "Stand facing a wall in a half-kneeling or staggered stance with toes 2\u20134 inches from the wall.",
+        "Stand facing a wall in a half-kneeling or staggered stance with toes 2–4 inches from the wall.",
         "Keep your front heel glued flat to the floor and drive your knee straight forward over your second toe to gently tap the wall, pause 2 seconds, and return."
       ],
       "formCues": [
@@ -23976,11 +23955,11 @@
       "mechanics": "",
       "trackingType": "DURATION",
       "instructions": [
-        "Take a half-kneeling stance with back knee resting on a padded mat and front foot flat with a 90\u00b0 knee bend.",
+        "Take a half-kneeling stance with back knee resting on a padded mat and front foot flat with a 90° knee bend.",
         "Squeeze the back-side glute hard and tuck your pelvis under (posterior tilt) while shifting gently forward just an inch or two."
       ],
       "formCues": [
-        "Tuck your tailbone under and squeeze the rear glute\u2014avoid arching lower back",
+        "Tuck your tailbone under and squeeze the rear glute—avoid arching lower back",
         "Raise the same-side arm overhead for a deeper psoas stretch"
       ],
       "commonMistakes": [
@@ -24019,7 +23998,7 @@
         "Turn fingers out to the sides and gently backward toward knees (scaling weight carefully) to stretch wrist flexors and extensors."
       ],
       "formCues": [
-        "Apply body weight gradually\u2014never force painful wrist angles",
+        "Apply body weight gradually—never force painful wrist angles",
         "Keep palms flat against the mat"
       ],
       "commonMistakes": [
@@ -24145,7 +24124,7 @@
       ],
       "formCues": [
         "Use your top foot and hands to offload pressure if overly intense",
-        "Roll slowly\u2014avoid rolling directly over bony hip or knee joints"
+        "Roll slowly—avoid rolling directly over bony hip or knee joints"
       ],
       "commonMistakes": [
         "Rolling directly over the side of the knee joint"
