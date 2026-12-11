@@ -1,0 +1,3852 @@
+{
+  "format": "strength.bundle",
+  "schemaVersion": 1,
+  "exercises": [
+    {
+      "name": "Alternating Dumbbell Shoulder Press",
+      "aliases": [],
+      "bodyParts": [
+        "Shoulders"
+      ],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "targetMuscles": [
+        "Anterior Deltoid",
+        "Lateral Deltoid"
+      ],
+      "secondaryMuscles": [
+        "Triceps Brachii",
+        "Upper Trapezius"
+      ],
+      "primaryMovementPattern": "Vertical Push",
+      "category": "Free Weights",
+      "difficulty": "Beginner",
+      "mechanics": "Compound",
+      "trackingType": "WEIGHT_REPS",
+      "instructions": [
+        "Stand or sit tall holding dumbbells at shoulder height and press one arm overhead at a time.",
+        "Lower under control as the opposite arm begins pressing."
+      ],
+      "formCues": [
+        "Brace core to prevent lumbar arch",
+        "Press biceps alongside ear",
+        "Keep non-working dumbbell racked cleanly"
+      ],
+      "commonMistakes": [
+        "Leaning backward under fatigue",
+        "Half-repping the bottom range"
+      ]
+    },
+    {
+      "name": "In & Out Bicep Curl",
+      "aliases": [
+        "In & Out Bicep Curls"
+      ],
+      "bodyParts": [
+        "Arms"
+      ],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "targetMuscles": [
+        "Biceps Brachii"
+      ],
+      "secondaryMuscles": [
+        "Brachialis",
+        "Forearms"
+      ],
+      "primaryMovementPattern": "Isolation",
+      "category": "Free Weights",
+      "difficulty": "Beginner",
+      "mechanics": "Isolation",
+      "trackingType": "WEIGHT_REPS",
+      "instructions": [
+        "Alternate one standard supinated curl directly in front with one open-arm curl angled outward at 45 degrees.",
+        "Keep elbows pinned beside ribs throughout."
+      ],
+      "formCues": [
+        "Do not swing torso for momentum",
+        "Rotate palms smoothly on open-arm reps",
+        "Control the full eccentric lowering"
+      ],
+      "commonMistakes": [
+        "Letting elbows drift forward",
+        "Rushing through alternating angles"
+      ]
+    },
+    {
+      "name": "In & Out Straight-Arm Shoulder Fly",
+      "aliases": [
+        "In & Out Straight-Arm Shoulder Flys"
+      ],
+      "bodyParts": [
+        "Shoulders"
+      ],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "targetMuscles": [
+        "Anterior Deltoid",
+        "Lateral Deltoid"
+      ],
+      "secondaryMuscles": [
+        "Upper Trapezius"
+      ],
+      "primaryMovementPattern": "Isolation",
+      "category": "Free Weights",
+      "difficulty": "Intermediate",
+      "mechanics": "Isolation",
+      "trackingType": "WEIGHT_REPS",
+      "instructions": [
+        "Alternate one straight-arm front raise to shoulder height with one lateral raise out to the side.",
+        "Keep soft elbows and controlled tempo on both planes."
+      ],
+      "formCues": [
+        "Stop weights at shoulder level",
+        "Keep traps relaxed down",
+        "Avoid using hip swing"
+      ],
+      "commonMistakes": [
+        "Shrugging shoulders toward ears",
+        "Dropping weights rapidly"
+      ]
+    },
+    {
+      "name": "Congdon Curl",
+      "aliases": [
+        "Congdon Curls"
+      ],
+      "bodyParts": [
+        "Arms"
+      ],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "targetMuscles": [
+        "Biceps Brachii",
+        "Brachialis"
+      ],
+      "secondaryMuscles": [
+        "Forearms"
+      ],
+      "primaryMovementPattern": "Isolation",
+      "category": "Free Weights",
+      "difficulty": "Intermediate",
+      "mechanics": "Isolation",
+      "trackingType": "WEIGHT_REPS",
+      "instructions": [
+        "Perform alternating hammer curls up to shoulder height, then supinate palm at the top and lower slowly.",
+        "Alternate arms smoothly each rep."
+      ],
+      "formCues": [
+        "Keep upper arms vertical at your sides",
+        "Rotate wrist cleanly at the top",
+        "Control the eccentric supinated descent"
+      ],
+      "commonMistakes": [
+        "Swinging hips to initiate the curl",
+        "Skipping the wrist rotation"
+      ]
+    },
+    {
+      "name": "Balanced Lunge",
+      "aliases": [],
+      "bodyParts": [
+        "Legs"
+      ],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "targetMuscles": [
+        "Quadriceps",
+        "Gluteus Maximus"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Core"
+      ],
+      "primaryMovementPattern": "Lunge",
+      "category": "Free Weights",
+      "difficulty": "Intermediate",
+      "mechanics": "Compound",
+      "trackingType": "WEIGHT_REPS",
+      "instructions": [
+        "Set back foot on a chair/bench behind you or hover in split stance holding dumbbells and drop into a deep single-leg lunge.",
+        "Drive through the front heel to stand tall."
+      ],
+      "formCues": [
+        "Keep front knee tracking over toes",
+        "Maintain upright chest and tight core",
+        "Lower back knee smoothly toward the floor"
+      ],
+      "commonMistakes": [
+        "Collapsing front knee inward",
+        "Bouncing off the bottom position"
+      ]
+    },
+    {
+      "name": "Single-Leg Wall Sit",
+      "aliases": [
+        "Single-Leg Wall Squat"
+      ],
+      "bodyParts": [
+        "Legs"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Wall"
+      ],
+      "targetMuscles": [
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Gluteus Maximus",
+        "Core"
+      ],
+      "primaryMovementPattern": "Squat",
+      "category": "Bodyweight",
+      "difficulty": "Intermediate",
+      "mechanics": "Compound",
+      "trackingType": "DURATION",
+      "instructions": [
+        "Slide down a wall until thighs are parallel to the floor and extend one leg straight out in front.",
+        "Hold isometrically, switching legs halfway through the timer."
+      ],
+      "formCues": [
+        "Press lower back flat against the wall",
+        "Keep planted knee aligned above ankle",
+        "Distribute weight evenly across planted foot"
+      ],
+      "commonMistakes": [
+        "Letting hips rise above parallel",
+        "Holding breath during the isometric hold"
+      ]
+    },
+    {
+      "name": "Deadlift Squat",
+      "aliases": [],
+      "bodyParts": [
+        "Legs"
+      ],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "targetMuscles": [
+        "Quadriceps",
+        "Hamstrings",
+        "Gluteus Maximus"
+      ],
+      "secondaryMuscles": [
+        "Core",
+        "Erector Spinae"
+      ],
+      "primaryMovementPattern": "Squat",
+      "category": "Free Weights",
+      "difficulty": "Intermediate",
+      "mechanics": "Compound",
+      "trackingType": "WEIGHT_REPS",
+      "instructions": [
+        "Stand on one leg with a slight knee bend, hinge to touch the floor with dumbbells, then drive the raised knee up at the top.",
+        "Complete prescribed reps per leg."
+      ],
+      "formCues": [
+        "Keep spine neutral during the single-leg hinge",
+        "Drive cleanly through the planted heel",
+        "Avoid rounding shoulders forward"
+      ],
+      "commonMistakes": [
+        "Twisting hips open on the hinge",
+        "Dropping raised foot between reps"
+      ]
+    },
+    {
+      "name": "Three-Way Lunge",
+      "aliases": [],
+      "bodyParts": [
+        "Legs"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "targetMuscles": [
+        "Quadriceps",
+        "Gluteus Maximus",
+        "Adductors"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Calves"
+      ],
+      "primaryMovementPattern": "Lunge",
+      "category": "Bodyweight",
+      "difficulty": "Intermediate",
+      "mechanics": "Compound",
+      "trackingType": "BODYWEIGHT_REPS",
+      "instructions": [
+        "On each leg, execute three consecutive lunges: side lunge, 45-degree step-out lunge, and rear/forward lunge.",
+        "Push explosively back to center after each angle."
+      ],
+      "formCues": [
+        "Keep planted foot flat and stable",
+        "Hinge hips back cleanly on lateral angles",
+        "Maintain tall posture"
+      ],
+      "commonMistakes": [
+        "Letting lunging knee travel far past toes",
+        "Shortchanging depth on the 45-degree step"
+      ]
+    },
+    {
+      "name": "Chair Salutation",
+      "aliases": [],
+      "bodyParts": [
+        "Legs",
+        "Mobility"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "targetMuscles": [
+        "Quadriceps",
+        "Gluteus Maximus"
+      ],
+      "secondaryMuscles": [
+        "Anterior Deltoid",
+        "Core"
+      ],
+      "primaryMovementPattern": "Squat",
+      "category": "Bodyweight",
+      "difficulty": "Intermediate",
+      "mechanics": "Compound",
+      "trackingType": "DURATION",
+      "instructions": [
+        "Drop hips deep into Chair Pose with thighs parallel and arms reaching overhead.",
+        "Hold statically for 45–60 seconds while breathing steadily."
+      ],
+      "formCues": [
+        "Keep weight shifted back toward heels",
+        "Reach arms long alongside ears",
+        "Draw ribs down to protect lower back"
+      ],
+      "commonMistakes": [
+        "Heels lifting off the floor",
+        "Creeping hips upward under fatigue"
+      ]
+    },
+    {
+      "name": "Toe-Roll Iso Lunge",
+      "aliases": [],
+      "bodyParts": [
+        "Legs"
+      ],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "targetMuscles": [
+        "Quadriceps",
+        "Calves"
+      ],
+      "secondaryMuscles": [
+        "Gluteus Maximus",
+        "Core"
+      ],
+      "primaryMovementPattern": "Lunge",
+      "category": "Free Weights",
+      "difficulty": "Intermediate",
+      "mechanics": "Compound",
+      "trackingType": "WEIGHT_REPS",
+      "instructions": [
+        "Hold an isometric split lunge low to the floor and curl dumbbells while rolling onto the ball of the front foot.",
+        "Switch lead leg halfway through."
+      ],
+      "formCues": [
+        "Stay low in the split stance",
+        "Roll smoothly through front ankle",
+        "Keep torso upright"
+      ],
+      "commonMistakes": [
+        "Rising out of the lunge between curls",
+        "Swinging elbows during curls"
+      ]
+    },
+    {
+      "name": "Groucho Walk",
+      "aliases": [],
+      "bodyParts": [
+        "Legs"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "targetMuscles": [
+        "Quadriceps",
+        "Gluteus Maximus"
+      ],
+      "secondaryMuscles": [
+        "Calves",
+        "Core"
+      ],
+      "primaryMovementPattern": "Squat",
+      "category": "Bodyweight",
+      "difficulty": "Intermediate",
+      "mechanics": "Compound",
+      "trackingType": "DURATION",
+      "instructions": [
+        "Sink into a deep half-squat and walk four steps forward and four steps backward without rising.",
+        "Keep knees bent and hips low for the entire duration."
+      ],
+      "formCues": [
+        "Stay at constant low hip height",
+        "Keep feet pointed forward",
+        "Engage glutes and quads continuously"
+      ],
+      "commonMistakes": [
+        "Bobbing up and down between steps",
+        "Collapsing knees inward"
+      ]
+    },
+    {
+      "name": "80-20 Siebers Speed Squat",
+      "aliases": [
+        "80-20 Speed Squat"
+      ],
+      "bodyParts": [
+        "Legs"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "targetMuscles": [
+        "Quadriceps",
+        "Gluteus Maximus"
+      ],
+      "secondaryMuscles": [
+        "Calves"
+      ],
+      "primaryMovementPattern": "Squat",
+      "category": "Bodyweight",
+      "difficulty": "Intermediate",
+      "mechanics": "Compound",
+      "trackingType": "BODYWEIGHT_REPS",
+      "instructions": [
+        "Load 80% of your weight onto one leg and 20% on the staggered toe, then perform rapid pulse squats.",
+        "Switch lead leg halfway through."
+      ],
+      "formCues": [
+        "Drive primarily through the lead heel",
+        "Keep chest lifted and knees tracking cleanly",
+        "Maintain brisk continuous tempo"
+      ],
+      "commonMistakes": [
+        "Shifting load onto the back leg",
+        "Letting front heel lift"
+      ]
+    },
+    {
+      "name": "Slow-Motion 3-in-1 Push-Up",
+      "aliases": [],
+      "bodyParts": [
+        "Chest"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "targetMuscles": [
+        "Pectoralis Major"
+      ],
+      "secondaryMuscles": [
+        "Anterior Deltoid",
+        "Triceps Brachii",
+        "Core"
+      ],
+      "primaryMovementPattern": "Horizontal Push",
+      "category": "Bodyweight",
+      "difficulty": "Advanced",
+      "mechanics": "Compound",
+      "trackingType": "BODYWEIGHT_REPS",
+      "instructions": [
+        "Perform slow 4-second push-ups cycling through standard, wide, and military hand widths.",
+        "Keep body rigid like a plank throughout."
+      ],
+      "formCues": [
+        "Maintain strict 4-count lowering and pressing",
+        "Keep hips aligned with shoulders",
+        "Avoid dropping chest rapidly"
+      ],
+      "commonMistakes": [
+        "Sagging lower back",
+        "Speeding up through the sticking point"
+      ]
+    },
+    {
+      "name": "In & Out Shoulder Fly",
+      "aliases": [
+        "In & Out Shoulder Flys"
+      ],
+      "bodyParts": [
+        "Shoulders"
+      ],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "targetMuscles": [
+        "Anterior Deltoid",
+        "Lateral Deltoid"
+      ],
+      "secondaryMuscles": [
+        "Upper Trapezius"
+      ],
+      "primaryMovementPattern": "Isolation",
+      "category": "Free Weights",
+      "difficulty": "Beginner",
+      "mechanics": "Isolation",
+      "trackingType": "WEIGHT_REPS",
+      "instructions": [
+        "With elbows slightly bent at 90 degrees, alternate a front shoulder raise and a lateral shoulder raise.",
+        "Control both lifting and lowering phases."
+      ],
+      "formCues": [
+        "Stop hands at shoulder level",
+        "Keep wrists neutral and traps relaxed",
+        "Avoid rocking torso"
+      ],
+      "commonMistakes": [
+        "Throwing weights with hips",
+        "Dropping elbows lower than hands"
+      ]
+    },
+    {
+      "name": "Plange Push-Up",
+      "aliases": [
+        "Planche Push-Up",
+        "Plange Push-Ups"
+      ],
+      "bodyParts": [
+        "Chest",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "targetMuscles": [
+        "Pectoralis Major",
+        "Anterior Deltoid"
+      ],
+      "secondaryMuscles": [
+        "Triceps Brachii",
+        "Core"
+      ],
+      "primaryMovementPattern": "Horizontal Push",
+      "category": "Bodyweight",
+      "difficulty": "Advanced",
+      "mechanics": "Compound",
+      "trackingType": "BODYWEIGHT_REPS",
+      "instructions": [
+        "Place hands back near waist/ribs with fingers turned slightly outward or backward and lean shoulders forward before pressing.",
+        "Keep core braced tightly."
+      ],
+      "formCues": [
+        "Shift weight forward over wrists before descending",
+        "Keep elbows tucked near sides",
+        "Lock body in hollow plank"
+      ],
+      "commonMistakes": [
+        "Letting hips pike up",
+        "Flaring elbows outward"
+      ]
+    },
+    {
+      "name": "Two-Twitch Speed Push-Up",
+      "aliases": [
+        "Two-Twitch Speed Push-Ups"
+      ],
+      "bodyParts": [
+        "Chest"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "targetMuscles": [
+        "Pectoralis Major"
+      ],
+      "secondaryMuscles": [
+        "Triceps Brachii",
+        "Anterior Deltoid"
+      ],
+      "primaryMovementPattern": "Horizontal Push",
+      "category": "Bodyweight",
+      "difficulty": "Intermediate",
+      "mechanics": "Compound",
+      "trackingType": "BODYWEIGHT_REPS",
+      "instructions": [
+        "Perform four slow controlled push-ups followed by four explosive fast push-ups on each cycle.",
+        "Keep full range of motion on both speeds."
+      ],
+      "formCues": [
+        "Maintain crisp plank alignment during fast reps",
+        "Touch chest close to floor every rep",
+        "Keep head neutral"
+      ],
+      "commonMistakes": [
+        "Cutting fast reps short",
+        "Sagging hips during speed bursts"
+      ]
+    },
+    {
+      "name": "Y-Press",
+      "aliases": [],
+      "bodyParts": [
+        "Shoulders"
+      ],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "targetMuscles": [
+        "Anterior Deltoid",
+        "Lateral Deltoid"
+      ],
+      "secondaryMuscles": [
+        "Triceps Brachii",
+        "Upper Trapezius"
+      ],
+      "primaryMovementPattern": "Vertical Push",
+      "category": "Free Weights",
+      "difficulty": "Intermediate",
+      "mechanics": "Compound",
+      "trackingType": "WEIGHT_REPS",
+      "instructions": [
+        "Hold dumbbells at shoulder height and press both arms up and outward at a 45-degree Y angle.",
+        "Lower with control back to starting rack."
+      ],
+      "formCues": [
+        "Keep core engaged and ribcage stacked",
+        "Press smoothly along the Y path",
+        "Avoid shrugging upper traps"
+      ],
+      "commonMistakes": [
+        "Arching lumbar spine at lockout",
+        "Letting weights drift forward"
+      ]
+    },
+    {
+      "name": "Side-Leaning Tricep Extension",
+      "aliases": [
+        "Side-Leaning Triceps Extensions"
+      ],
+      "bodyParts": [
+        "Arms"
+      ],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "targetMuscles": [
+        "Triceps Brachii"
+      ],
+      "secondaryMuscles": [
+        "Core",
+        "Forearms"
+      ],
+      "primaryMovementPattern": "Isolation",
+      "category": "Free Weights",
+      "difficulty": "Intermediate",
+      "mechanics": "Isolation",
+      "trackingType": "WEIGHT_REPS",
+      "instructions": [
+        "Lie on your side, brace your top hand on the floor, and use your bottom arm or top arm holding a dumbbell across your chest to press up cleanly.",
+        "Complete equal reps per side."
+      ],
+      "formCues": [
+        "Keep torso stacked laterally",
+        "Focus push directly through tricep of working arm",
+        "Lower gently under control"
+      ],
+      "commonMistakes": [
+        "Using lower back momentum to roll up",
+        "Flaring working elbow away from body"
+      ]
+    },
+    {
+      "name": "Weighted Circles",
+      "aliases": [],
+      "bodyParts": [
+        "Shoulders"
+      ],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "targetMuscles": [
+        "Anterior Deltoid",
+        "Lateral Deltoid",
+        "Posterior Deltoid"
+      ],
+      "secondaryMuscles": [
+        "Rotator Cuff"
+      ],
+      "primaryMovementPattern": "Isolation",
+      "category": "Free Weights",
+      "difficulty": "Intermediate",
+      "mechanics": "Isolation",
+      "trackingType": "WEIGHT_REPS",
+      "instructions": [
+        "Hold light dumbbells straight out to the sides at shoulder height and trace tight controlled circles forward, then reverse.",
+        "Keep traps down and shoulders packed."
+      ],
+      "formCues": [
+        "Keep arms completely parallel to the floor",
+        "Draw tight disciplined circles",
+        "Avoid dropping arm height under burn"
+      ],
+      "commonMistakes": [
+        "Swinging hips in rhythm",
+        "Shrugging shoulders up toward ears"
+      ]
+    },
+    {
+      "name": "Throw the Bomb",
+      "aliases": [],
+      "bodyParts": [
+        "Arms",
+        "Core"
+      ],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "targetMuscles": [
+        "Triceps Brachii"
+      ],
+      "secondaryMuscles": [
+        "Anterior Deltoid",
+        "Core"
+      ],
+      "primaryMovementPattern": "Isolation",
+      "category": "Free Weights",
+      "difficulty": "Intermediate",
+      "mechanics": "Isolation",
+      "trackingType": "WEIGHT_REPS",
+      "instructions": [
+        "Take a staggered stance, hinge slightly forward, and press a single dumbbell overhead/forward like throwing a football while keeping upper arm anchored.",
+        "Switch arms halfway."
+      ],
+      "formCues": [
+        "Keep core braced against rotation",
+        "Extend elbow smoothly without snapping",
+        "Control the return behind head"
+      ],
+      "commonMistakes": [
+        "Dropping torso forward each rep",
+        "Flaring elbow excessively wide"
+      ]
+    },
+    {
+      "name": "Slo-Mo Throws",
+      "aliases": [],
+      "bodyParts": [
+        "Shoulders"
+      ],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "targetMuscles": [
+        "Anterior Deltoid",
+        "Lateral Deltoid"
+      ],
+      "secondaryMuscles": [
+        "Triceps Brachii",
+        "Core"
+      ],
+      "primaryMovementPattern": "Vertical Push",
+      "category": "Free Weights",
+      "difficulty": "Intermediate",
+      "mechanics": "Compound",
+      "trackingType": "WEIGHT_REPS",
+      "instructions": [
+        "Hold light dumbbells, punch/throw diagonally forward and up slowly over a 4-second count, then retract under control.",
+        "Alternate or perform paired slow reps."
+      ],
+      "formCues": [
+        "Keep shoulders packed down from ears",
+        "Move slowly through full extension",
+        "Brace abs tightly"
+      ],
+      "commonMistakes": [
+        "Dropping arms before full extension",
+        "Rushing the eccentric return"
+      ]
+    },
+    {
+      "name": "Front-to-Back Tricep Extension",
+      "aliases": [
+        "Front-to-Back Triceps Extensions"
+      ],
+      "bodyParts": [
+        "Arms"
+      ],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "targetMuscles": [
+        "Triceps Brachii"
+      ],
+      "secondaryMuscles": [
+        "Anterior Deltoid",
+        "Core"
+      ],
+      "primaryMovementPattern": "Isolation",
+      "category": "Free Weights",
+      "difficulty": "Intermediate",
+      "mechanics": "Isolation",
+      "trackingType": "WEIGHT_REPS",
+      "instructions": [
+        "Perform an overhead tricep extension followed immediately by a bent-over tricep kickback on every rep.",
+        "Control both transitions smoothly."
+      ],
+      "formCues": [
+        "Pin elbows tight during both overhead and kickback phases",
+        "Hinge cleanly with flat spine",
+        "Squeeze tricep at full extension"
+      ],
+      "commonMistakes": [
+        "Swinging dumbbells through transitions",
+        "Rounding lower back during kickback"
+      ]
+    },
+    {
+      "name": "One-Arm Balance Push-Up",
+      "aliases": [
+        "One-Arm Balance Push-Ups"
+      ],
+      "bodyParts": [
+        "Chest",
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "targetMuscles": [
+        "Pectoralis Major",
+        "Obliques"
+      ],
+      "secondaryMuscles": [
+        "Triceps Brachii",
+        "Deltoids"
+      ],
+      "primaryMovementPattern": "Horizontal Push",
+      "category": "Bodyweight",
+      "difficulty": "Advanced",
+      "mechanics": "Compound",
+      "trackingType": "BODYWEIGHT_REPS",
+      "instructions": [
+        "Perform a push-up and immediately lift one arm straight out alongside your hip/body into a single-arm plank balance.",
+        "Alternate balancing arms each rep."
+      ],
+      "formCues": [
+        "Keep hips level without twisting when lifting hand",
+        "Plant base shoulder directly over wrist",
+        "Widen feet slightly for stability"
+      ],
+      "commonMistakes": [
+        "Rotating pelvis violently",
+        "Collapsing the supporting shoulder"
+      ]
+    },
+    {
+      "name": "Fly-Row Press",
+      "aliases": [
+        "Fly-Row Presses"
+      ],
+      "bodyParts": [
+        "Shoulders",
+        "Back"
+      ],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "targetMuscles": [
+        "Posterior Deltoid",
+        "Lateral Deltoid",
+        "Rhomboids"
+      ],
+      "secondaryMuscles": [
+        "Upper Trapezius",
+        "Core"
+      ],
+      "primaryMovementPattern": "Horizontal Pull",
+      "category": "Free Weights",
+      "difficulty": "Intermediate",
+      "mechanics": "Compound",
+      "trackingType": "WEIGHT_REPS",
+      "instructions": [
+        "Hinge forward to perform a rear-delt fly, pull elbows into a bent-over row, stand and press dumbbells overhead.",
+        "Reverse the sequence cleanly back down."
+      ],
+      "formCues": [
+        "Keep spine flat during hinge portion",
+        "Pause briefly at each phase",
+        "Use smooth posture transitions"
+      ],
+      "commonMistakes": [
+        "Rounding lower back during hinge",
+        "Rushing press from hunched posture"
+      ]
+    },
+    {
+      "name": "Dumbbell Cross-Body Blow",
+      "aliases": [
+        "Cross-Body Blows"
+      ],
+      "bodyParts": [
+        "Arms",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "targetMuscles": [
+        "Triceps Brachii",
+        "Anterior Deltoid"
+      ],
+      "secondaryMuscles": [
+        "Pectoralis Major",
+        "Obliques"
+      ],
+      "primaryMovementPattern": "Horizontal Push",
+      "category": "Free Weights",
+      "difficulty": "Intermediate",
+      "mechanics": "Compound",
+      "trackingType": "WEIGHT_REPS",
+      "instructions": [
+        "Stand in an athletic boxing stance holding light dumbbells and punch across your body slowly with full arm extension.",
+        "Alternate arms briskly with core rotation."
+      ],
+      "formCues": [
+        "Pivot hips slightly with each punch",
+        "Keep guard hand tight at chin",
+        "Stop before hyperextending elbow"
+      ],
+      "commonMistakes": [
+        "Snapping elbow joints sharply",
+        "Dropping opposite shoulder"
+      ]
+    },
+    {
+      "name": "Elbows-Out Lawnmower",
+      "aliases": [
+        "Elbows-Out Lawnmowers"
+      ],
+      "bodyParts": [
+        "Back"
+      ],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "targetMuscles": [
+        "Posterior Deltoid",
+        "Rhomboids",
+        "Latissimus Dorsi"
+      ],
+      "secondaryMuscles": [
+        "Biceps Brachii",
+        "Middle Trapezius"
+      ],
+      "primaryMovementPattern": "Horizontal Pull",
+      "category": "Free Weights",
+      "difficulty": "Intermediate",
+      "mechanics": "Compound",
+      "trackingType": "WEIGHT_REPS",
+      "instructions": [
+        "Take a staggered bent-over stance and pull the dumbbell upward with elbow flared out at 90 degrees to target upper back and rear delts.",
+        "Complete equal reps per arm."
+      ],
+      "formCues": [
+        "Keep chest parallel to the floor and back flat",
+        "Lead with flared elbow",
+        "Avoid jerking torso upward"
+      ],
+      "commonMistakes": [
+        "Twisting spine toward the working side",
+        "Pulling toward hip instead of shoulder line"
+      ]
+    },
+    {
+      "name": "Towel Pull-Up",
+      "aliases": [
+        "Towel Pull-Ups"
+      ],
+      "bodyParts": [
+        "Back",
+        "Arms"
+      ],
+      "equipment": [
+        "Pull-Up Bar"
+      ],
+      "targetMuscles": [
+        "Latissimus Dorsi",
+        "Forearms",
+        "Brachioradialis"
+      ],
+      "secondaryMuscles": [
+        "Biceps Brachii",
+        "Rhomboids"
+      ],
+      "primaryMovementPattern": "Vertical Pull",
+      "category": "Calisthenics",
+      "difficulty": "Advanced",
+      "mechanics": "Compound",
+      "trackingType": "BODYWEIGHT_REPS",
+      "instructions": [
+        "Drape a sturdy towel over the pull-up bar, grip both ends tightly (or one hand on bar and one on towel), and pull chest toward hands.",
+        "Switch hands halfway if using asymmetric grip."
+      ],
+      "formCues": [
+        "Crush grip into towel to engage forearms",
+        "Pull elbows down toward ribs",
+        "Keep body steady without kipping"
+      ],
+      "commonMistakes": [
+        "Letting shoulders shrug forward",
+        "Swinging legs to clear the bar"
+      ]
+    },
+    {
+      "name": "Seated Bent-Over Back Fly",
+      "aliases": [
+        "Seated Bent-Over Back Flys"
+      ],
+      "bodyParts": [
+        "Back",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "targetMuscles": [
+        "Posterior Deltoid",
+        "Rhomboids"
+      ],
+      "secondaryMuscles": [
+        "Middle Trapezius"
+      ],
+      "primaryMovementPattern": "Horizontal Pull",
+      "category": "Free Weights",
+      "difficulty": "Intermediate",
+      "mechanics": "Isolation",
+      "trackingType": "WEIGHT_REPS",
+      "instructions": [
+        "Sit on the edge of a chair or bench, hinge torso toward thighs, and sweep dumbbells outward into a rear-delt fly.",
+        "Pause briefly at top before lowering."
+      ],
+      "formCues": [
+        "Keep chin tucked and neck neutral",
+        "Lead with thumbs pointing slightly down or neutral",
+        "Squeeze shoulder blades together cleanly"
+      ],
+      "commonMistakes": [
+        "Bouncing torso off thighs",
+        "Shrugging upper traps"
+      ]
+    },
+    {
+      "name": "Curl-Up / Hammer Down",
+      "aliases": [
+        "Curl-Up / Hammer Downs"
+      ],
+      "bodyParts": [
+        "Arms"
+      ],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "targetMuscles": [
+        "Biceps Brachii",
+        "Brachialis"
+      ],
+      "secondaryMuscles": [
+        "Forearms"
+      ],
+      "primaryMovementPattern": "Isolation",
+      "category": "Free Weights",
+      "difficulty": "Intermediate",
+      "mechanics": "Isolation",
+      "trackingType": "WEIGHT_REPS",
+      "instructions": [
+        "Curl dumbbells upward with palms facing up (supinated), rotate wrists to neutral hammer grip at top, and lower slowly.",
+        "Keep elbows pinned at ribs."
+      ],
+      "formCues": [
+        "Full supination on the way up",
+        "Controlled 3-second neutral descent",
+        "Keep posture upright"
+      ],
+      "commonMistakes": [
+        "Swinging shoulders backward",
+        "Dropping weights rapidly at the bottom"
+      ]
+    },
+    {
+      "name": "Max Rep Pull-Up",
+      "aliases": [
+        "Max Rep Pull-Ups"
+      ],
+      "bodyParts": [
+        "Back"
+      ],
+      "equipment": [
+        "Pull-Up Bar"
+      ],
+      "targetMuscles": [
+        "Latissimus Dorsi",
+        "Biceps Brachii"
+      ],
+      "secondaryMuscles": [
+        "Rhomboids",
+        "Core"
+      ],
+      "primaryMovementPattern": "Vertical Pull",
+      "category": "Calisthenics",
+      "difficulty": "Intermediate",
+      "mechanics": "Compound",
+      "trackingType": "BODYWEIGHT_REPS",
+      "instructions": [
+        "Choose your preferred grip (overhand, underhand, or neutral) and perform maximum strict repetitions to near failure.",
+        "Extend arms fully at the bottom of every rep."
+      ],
+      "formCues": [
+        "Engage lats before bending elbows",
+        "Pull chin cleanly over the bar",
+        "Avoid swinging legs"
+      ],
+      "commonMistakes": [
+        "Shortchanging bottom lockout",
+        "Kipping hips upward"
+      ]
+    },
+    {
+      "name": "In-Out Hammer Curl",
+      "aliases": [
+        "In-Out Hammer Curls"
+      ],
+      "bodyParts": [
+        "Arms"
+      ],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "targetMuscles": [
+        "Brachialis",
+        "Biceps Brachii"
+      ],
+      "secondaryMuscles": [
+        "Forearms"
+      ],
+      "primaryMovementPattern": "Isolation",
+      "category": "Free Weights",
+      "difficulty": "Beginner",
+      "mechanics": "Isolation",
+      "trackingType": "WEIGHT_REPS",
+      "instructions": [
+        "Alternate one neutral-grip hammer curl directly forward with one hammer curl angled outward at 45 degrees.",
+        "Keep elbows fixed beside your sides."
+      ],
+      "formCues": [
+        "Maintain strict neutral wrist alignment",
+        "Do not rock torso forward or back",
+        "Control both curls evenly"
+      ],
+      "commonMistakes": [
+        "Supinating wrists mid-rep",
+        "Rushing outward reps"
+      ]
+    }
+  ],
+  "routines": [
+    {
+      "refKey": "apex-90-chest-back",
+      "name": "Apex 90: Chest & Back",
+      "description": "Two 12-exercise rounds alternating push-ups and pull-up/row variations, reversing each push/pull pair in Round 2.",
+      "category": "Upper Body",
+      "trackingMode": "STRENGTH",
+      "exercises": [
+        {
+          "exerciseName": "Push-Up",
+          "note": "Round 1 — Standard Push-Ups — shoulder-width hands.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 90,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 15,
+              "targetRepsMax": 25
+            }
+          ],
+          "groupKey": "cb-r1",
+          "groupName": "Round 1: Push → Pull",
+          "betweenExerciseRestSeconds": 20
+        },
+        {
+          "exerciseName": "Wide-Grip Pull-Up",
+          "note": "Round 1 — Wide Front Pull-Ups — use band/chair assist as needed.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 90,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            }
+          ],
+          "groupKey": "cb-r1",
+          "groupName": "Round 1: Push → Pull",
+          "betweenExerciseRestSeconds": 20
+        },
+        {
+          "exerciseName": "Close-Grip Push-Up",
+          "note": "Round 1 — Military Push-Ups — elbows tucked tight to ribs.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 90,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 15,
+              "targetRepsMax": 25
+            }
+          ],
+          "groupKey": "cb-r1",
+          "groupName": "Round 1: Push → Pull",
+          "betweenExerciseRestSeconds": 20
+        },
+        {
+          "exerciseName": "Chin-Up",
+          "note": "Round 1 — Reverse Grip Chin-Ups — supinated grip.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 90,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            }
+          ],
+          "groupKey": "cb-r1",
+          "groupName": "Round 1: Push → Pull",
+          "betweenExerciseRestSeconds": 20
+        },
+        {
+          "exerciseName": "Wide Fly Push-Up",
+          "note": "Round 1 — Wide Fly Push-Ups — extra-wide hand placement.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 90,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 15,
+              "targetRepsMax": 25
+            }
+          ],
+          "groupKey": "cb-r1",
+          "groupName": "Round 1: Push → Pull",
+          "betweenExerciseRestSeconds": 20
+        },
+        {
+          "exerciseName": "Close-Grip Pull-Up",
+          "note": "Round 1 — Closed Grip Overhand Pull-Ups.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 90,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            }
+          ],
+          "groupKey": "cb-r1",
+          "groupName": "Round 1: Push → Pull",
+          "betweenExerciseRestSeconds": 20
+        },
+        {
+          "exerciseName": "Decline Push-Up",
+          "note": "Round 1 — Decline Push-Ups — feet elevated on chair or bench.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 90,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 20
+            }
+          ],
+          "groupKey": "cb-r1",
+          "groupName": "Round 1: Push → Pull",
+          "betweenExerciseRestSeconds": 20
+        },
+        {
+          "exerciseName": "Dumbbell Bent-Over Row",
+          "note": "Round 1 — Heavy Pants — bent-over double dumbbell pull to hips.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 90,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            }
+          ],
+          "groupKey": "cb-r1",
+          "groupName": "Round 1: Push → Pull",
+          "betweenExerciseRestSeconds": 20
+        },
+        {
+          "exerciseName": "Diamond Push-Up",
+          "note": "Round 1 — Diamond Push-Ups — thumbs and index fingers touching.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 90,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 20
+            }
+          ],
+          "groupKey": "cb-r1",
+          "groupName": "Round 1: Push → Pull",
+          "betweenExerciseRestSeconds": 20
+        },
+        {
+          "exerciseName": "Single-Arm Dumbbell Row",
+          "note": "Round 1 — Lawnmowers — per side, staggered stance.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 90,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            }
+          ],
+          "groupKey": "cb-r1",
+          "groupName": "Round 1: Push → Pull",
+          "betweenExerciseRestSeconds": 20
+        },
+        {
+          "exerciseName": "Dive Bomber Push-Up",
+          "note": "Round 1 — Dive Bomber Push-Ups — swoop chest forward and reverse back.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 90,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            }
+          ],
+          "groupKey": "cb-r1",
+          "groupName": "Round 1: Push → Pull",
+          "betweenExerciseRestSeconds": 20
+        },
+        {
+          "exerciseName": "Bent-Over Dumbbell Rear Delt Fly",
+          "note": "Round 1 — Back Flys — hinge torso flat and squeeze upper back.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 90,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 15
+            }
+          ],
+          "groupKey": "cb-r1",
+          "groupName": "Round 1: Push → Pull",
+          "betweenExerciseRestSeconds": 20
+        },
+        {
+          "exerciseName": "Wide-Grip Pull-Up",
+          "note": "Round 2 — Wide Front Pull-Ups — use band/chair assist as needed.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 90,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            }
+          ],
+          "groupKey": "cb-r2",
+          "groupName": "Round 2: Pull → Push",
+          "betweenExerciseRestSeconds": 20
+        },
+        {
+          "exerciseName": "Push-Up",
+          "note": "Round 2 — Standard Push-Ups — shoulder-width hands.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 90,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 15,
+              "targetRepsMax": 25
+            }
+          ],
+          "groupKey": "cb-r2",
+          "groupName": "Round 2: Pull → Push",
+          "betweenExerciseRestSeconds": 20
+        },
+        {
+          "exerciseName": "Chin-Up",
+          "note": "Round 2 — Reverse Grip Chin-Ups — supinated grip.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 90,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            }
+          ],
+          "groupKey": "cb-r2",
+          "groupName": "Round 2: Pull → Push",
+          "betweenExerciseRestSeconds": 20
+        },
+        {
+          "exerciseName": "Close-Grip Push-Up",
+          "note": "Round 2 — Military Push-Ups — elbows tucked tight to ribs.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 90,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 15,
+              "targetRepsMax": 25
+            }
+          ],
+          "groupKey": "cb-r2",
+          "groupName": "Round 2: Pull → Push",
+          "betweenExerciseRestSeconds": 20
+        },
+        {
+          "exerciseName": "Close-Grip Pull-Up",
+          "note": "Round 2 — Closed Grip Overhand Pull-Ups.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 90,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            }
+          ],
+          "groupKey": "cb-r2",
+          "groupName": "Round 2: Pull → Push",
+          "betweenExerciseRestSeconds": 20
+        },
+        {
+          "exerciseName": "Wide Fly Push-Up",
+          "note": "Round 2 — Wide Fly Push-Ups — extra-wide hand placement.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 90,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 15,
+              "targetRepsMax": 25
+            }
+          ],
+          "groupKey": "cb-r2",
+          "groupName": "Round 2: Pull → Push",
+          "betweenExerciseRestSeconds": 20
+        },
+        {
+          "exerciseName": "Dumbbell Bent-Over Row",
+          "note": "Round 2 — Heavy Pants — bent-over double dumbbell pull to hips.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 90,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            }
+          ],
+          "groupKey": "cb-r2",
+          "groupName": "Round 2: Pull → Push",
+          "betweenExerciseRestSeconds": 20
+        },
+        {
+          "exerciseName": "Decline Push-Up",
+          "note": "Round 2 — Decline Push-Ups — feet elevated on chair or bench.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 90,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 20
+            }
+          ],
+          "groupKey": "cb-r2",
+          "groupName": "Round 2: Pull → Push",
+          "betweenExerciseRestSeconds": 20
+        },
+        {
+          "exerciseName": "Single-Arm Dumbbell Row",
+          "note": "Round 2 — Lawnmowers — per side, staggered stance.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 90,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            }
+          ],
+          "groupKey": "cb-r2",
+          "groupName": "Round 2: Pull → Push",
+          "betweenExerciseRestSeconds": 20
+        },
+        {
+          "exerciseName": "Diamond Push-Up",
+          "note": "Round 2 — Diamond Push-Ups — thumbs and index fingers touching.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 90,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 20
+            }
+          ],
+          "groupKey": "cb-r2",
+          "groupName": "Round 2: Pull → Push",
+          "betweenExerciseRestSeconds": 20
+        },
+        {
+          "exerciseName": "Bent-Over Dumbbell Rear Delt Fly",
+          "note": "Round 2 — Back Flys — hinge torso flat and squeeze upper back.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 90,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 15
+            }
+          ],
+          "groupKey": "cb-r2",
+          "groupName": "Round 2: Pull → Push",
+          "betweenExerciseRestSeconds": 20
+        },
+        {
+          "exerciseName": "Dive Bomber Push-Up",
+          "note": "Round 2 — Dive Bomber Push-Ups — swoop chest forward and reverse back.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 90,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            }
+          ],
+          "groupKey": "cb-r2",
+          "groupName": "Round 2: Pull → Push",
+          "betweenExerciseRestSeconds": 20
+        }
+      ]
+    },
+    {
+      "refKey": "apex-90-shoulders-arms",
+      "name": "Apex 90: Shoulders & Arms",
+      "description": "Five 3-move Shoulder/Bicep/Tricep Tri-Sets performed for two rounds each with 15s between moves and 60s between rounds.",
+      "category": "Upper Body",
+      "trackingMode": "STRENGTH",
+      "exercises": [
+        {
+          "exerciseName": "Alternating Dumbbell Shoulder Press",
+          "note": "Press alternating arms overhead with core braced.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            }
+          ],
+          "groupKey": "sa-1",
+          "groupName": "Group 1: Press / Curl / Kickback",
+          "betweenExerciseRestSeconds": 15
+        },
+        {
+          "exerciseName": "In & Out Bicep Curl",
+          "note": "Alternate straight-ahead and wide-angled curls.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            }
+          ],
+          "groupKey": "sa-1",
+          "groupName": "Group 1: Press / Curl / Kickback",
+          "betweenExerciseRestSeconds": 15
+        },
+        {
+          "exerciseName": "Dumbbell Tricep Kickback",
+          "note": "Two-Arm Tricep Kickbacks — hinge and lock elbows back.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            }
+          ],
+          "groupKey": "sa-1",
+          "groupName": "Group 1: Press / Curl / Kickback",
+          "betweenExerciseRestSeconds": 15
+        },
+        {
+          "exerciseName": "Swimmer's Press",
+          "note": "Deep Swimmer's Presses — curl, rotate, press overhead.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            }
+          ],
+          "groupKey": "sa-2",
+          "groupName": "Group 2: Swimmer / Concentration / Dip",
+          "betweenExerciseRestSeconds": 15
+        },
+        {
+          "exerciseName": "Concentration Curl",
+          "note": "Full Supination Concentration Curls — elbow braced on inner thigh.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            }
+          ],
+          "groupKey": "sa-2",
+          "groupName": "Group 2: Swimmer / Concentration / Dip",
+          "betweenExerciseRestSeconds": 15
+        },
+        {
+          "exerciseName": "Bench Dip",
+          "note": "Chair Dips — keep back close to bench/chair.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 15,
+              "targetRepsMax": 25
+            },
+            {
+              "setType": "WORKING",
+              "reps": 15,
+              "targetRepsMax": 25
+            }
+          ],
+          "groupKey": "sa-2",
+          "groupName": "Group 2: Swimmer / Concentration / Dip",
+          "betweenExerciseRestSeconds": 15
+        },
+        {
+          "exerciseName": "Dumbbell Upright Row",
+          "note": "Pull dumbbells to upper chest, elbows higher than wrists.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            }
+          ],
+          "groupKey": "sa-3",
+          "groupName": "Group 3: Upright Row / Static / Flip-Grip",
+          "betweenExerciseRestSeconds": 15
+        },
+        {
+          "exerciseName": "Static Arm Curl",
+          "note": "16 total reps (4 reps each arm while opposite arm holds at 90°).",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 16
+            },
+            {
+              "setType": "WORKING",
+              "reps": 16
+            }
+          ],
+          "groupKey": "sa-3",
+          "groupName": "Group 3: Upright Row / Static / Flip-Grip",
+          "betweenExerciseRestSeconds": 15
+        },
+        {
+          "exerciseName": "Dumbbell Tricep Kickback",
+          "note": "Flip-Grip Twist Tricep Kickbacks — rotate palms up at peak.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            }
+          ],
+          "groupKey": "sa-3",
+          "groupName": "Group 3: Upright Row / Static / Flip-Grip",
+          "betweenExerciseRestSeconds": 15
+        },
+        {
+          "exerciseName": "Seated Two-Angle Shoulder Fly",
+          "note": "Alternate upright and hinged forward lateral raises.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            }
+          ],
+          "groupKey": "sa-4",
+          "groupName": "Group 4: Two-Angle / Crouching / Lying Ext",
+          "betweenExerciseRestSeconds": 15
+        },
+        {
+          "exerciseName": "Crouching Cohen Curl",
+          "note": "Squatted stance isolating biceps without torso swing.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            }
+          ],
+          "groupKey": "sa-4",
+          "groupName": "Group 4: Two-Angle / Crouching / Lying Ext",
+          "betweenExerciseRestSeconds": 15
+        },
+        {
+          "exerciseName": "Dumbbell Skull Crusher",
+          "note": "Lying Down Tricep Extensions — lower dumbbells beside ears.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            }
+          ],
+          "groupKey": "sa-4",
+          "groupName": "Group 4: Two-Angle / Crouching / Lying Ext",
+          "betweenExerciseRestSeconds": 15
+        },
+        {
+          "exerciseName": "In & Out Straight-Arm Shoulder Fly",
+          "note": "Bonus Round — alternate front and lateral straight-arm raises.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            }
+          ],
+          "groupKey": "sa-5",
+          "groupName": "Bonus Round: Fly / Congdon / Side Tri-Rise",
+          "betweenExerciseRestSeconds": 15
+        },
+        {
+          "exerciseName": "Congdon Curl",
+          "note": "Bonus Round — supinated hammer-to-curl combo.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            }
+          ],
+          "groupKey": "sa-5",
+          "groupName": "Bonus Round: Fly / Congdon / Side Tri-Rise",
+          "betweenExerciseRestSeconds": 15
+        },
+        {
+          "exerciseName": "Side Tri-Rise",
+          "note": "Bonus Round — press torso up off floor using triceps (per side).",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 20
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 20
+            }
+          ],
+          "groupKey": "sa-5",
+          "groupName": "Bonus Round: Fly / Congdon / Side Tri-Rise",
+          "betweenExerciseRestSeconds": 15
+        }
+      ]
+    },
+    {
+      "refKey": "apex-90-legs-back",
+      "name": "Apex 90: Legs & Back",
+      "description": "23-move lower-body and pull-up endurance workout structured into seven 2-Legs/1-Back tri-sets with a mid-workout water break and 2-move finisher.",
+      "category": "Lower Body",
+      "trackingMode": "STRENGTH",
+      "exercises": [
+        {
+          "exerciseName": "Balanced Lunge",
+          "note": "Rear foot elevated on bench/chair; 12-15 reps per leg.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 20,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 15
+            }
+          ],
+          "groupKey": "lb-1",
+          "groupName": "Cluster 1: Balanced Lunge / Calf-Raise Squat / Chin-Up",
+          "betweenExerciseRestSeconds": 20
+        },
+        {
+          "exerciseName": "Calf-Raise Squat",
+          "note": "Squat deep then rise onto toes at top.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 20,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 15,
+              "targetRepsMax": 25
+            }
+          ],
+          "groupKey": "lb-1",
+          "groupName": "Cluster 1: Balanced Lunge / Calf-Raise Squat / Chin-Up",
+          "betweenExerciseRestSeconds": 20
+        },
+        {
+          "exerciseName": "Chin-Up",
+          "note": "Reverse Grip Chin-Ups — supinated grip.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 20,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            }
+          ],
+          "groupKey": "lb-1",
+          "groupName": "Cluster 1: Balanced Lunge / Calf-Raise Squat / Chin-Up",
+          "betweenExerciseRestSeconds": 20
+        },
+        {
+          "exerciseName": "Skater Jump",
+          "note": "Super Skaters — lateral bound with pause on lead leg.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 20,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 15,
+              "targetRepsMax": 25
+            }
+          ],
+          "groupKey": "lb-2",
+          "groupName": "Cluster 2: Super Skaters / Wall Squat / Wide Pull-Up",
+          "betweenExerciseRestSeconds": 20
+        },
+        {
+          "exerciseName": "Wall Sit",
+          "note": "Wall Squat — thighs parallel to floor for 45 seconds.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 20,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "durationSeconds": 45
+            }
+          ],
+          "groupKey": "lb-2",
+          "groupName": "Cluster 2: Super Skaters / Wall Squat / Wide Pull-Up",
+          "betweenExerciseRestSeconds": 20
+        },
+        {
+          "exerciseName": "Wide-Grip Pull-Up",
+          "note": "Wide Front Pull-Ups.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 20,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            }
+          ],
+          "groupKey": "lb-2",
+          "groupName": "Cluster 2: Super Skaters / Wall Squat / Wide Pull-Up",
+          "betweenExerciseRestSeconds": 20
+        },
+        {
+          "exerciseName": "Bodyweight Reverse Lunge",
+          "note": "Step Back Lunge — step back and drive knee up.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 20,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            }
+          ],
+          "groupKey": "lb-3",
+          "groupName": "Cluster 3: Step Back / Side Lunge / Close-Grip Pull-Up",
+          "betweenExerciseRestSeconds": 20
+        },
+        {
+          "exerciseName": "Bodyweight Lateral Lunge",
+          "note": "Alternating Side Lunge — sink hips back laterally.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 20,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 15
+            }
+          ],
+          "groupKey": "lb-3",
+          "groupName": "Cluster 3: Step Back / Side Lunge / Close-Grip Pull-Up",
+          "betweenExerciseRestSeconds": 20
+        },
+        {
+          "exerciseName": "Close-Grip Pull-Up",
+          "note": "Closed Grip Overhand Pull-Ups.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 20,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            }
+          ],
+          "groupKey": "lb-3",
+          "groupName": "Cluster 3: Step Back / Side Lunge / Close-Grip Pull-Up",
+          "betweenExerciseRestSeconds": 20
+        },
+        {
+          "exerciseName": "Single-Leg Wall Sit",
+          "note": "45s alternating 5-second single-leg holds against wall.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 120,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "durationSeconds": 45
+            }
+          ],
+          "groupKey": "lb-4",
+          "groupName": "Cluster 4: Single-Leg Wall Squat / Deadlift / Switch-Grip (Water Break)",
+          "betweenExerciseRestSeconds": 20
+        },
+        {
+          "exerciseName": "Deadlift Squat",
+          "note": "Single-leg hinge reach into squat; 10-15 per leg.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 120,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            }
+          ],
+          "groupKey": "lb-4",
+          "groupName": "Cluster 4: Single-Leg Wall Squat / Deadlift / Switch-Grip (Water Break)",
+          "betweenExerciseRestSeconds": 20
+        },
+        {
+          "exerciseName": "Switch-Grip Pull-Up",
+          "note": "Mixed grip pull-ups, switching hands at midpoint.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 120,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            }
+          ],
+          "groupKey": "lb-4",
+          "groupName": "Cluster 4: Single-Leg Wall Squat / Deadlift / Switch-Grip (Water Break)",
+          "betweenExerciseRestSeconds": 20
+        },
+        {
+          "exerciseName": "Three-Way Lunge",
+          "note": "Forward, side, and back lunge per leg.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 20,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 15
+            }
+          ],
+          "groupKey": "lb-5",
+          "groupName": "Cluster 5: Three-Way / Sneaky Lunge / Chin-Up",
+          "betweenExerciseRestSeconds": 20
+        },
+        {
+          "exerciseName": "Sneaky Lunge",
+          "note": "Continuous low reverse lunge pulses.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 20,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 15,
+              "targetRepsMax": 20
+            }
+          ],
+          "groupKey": "lb-5",
+          "groupName": "Cluster 5: Three-Way / Sneaky Lunge / Chin-Up",
+          "betweenExerciseRestSeconds": 20
+        },
+        {
+          "exerciseName": "Chin-Up",
+          "note": "Reverse Grip Chin-Ups.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 20,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            }
+          ],
+          "groupKey": "lb-5",
+          "groupName": "Cluster 5: Three-Way / Sneaky Lunge / Chin-Up",
+          "betweenExerciseRestSeconds": 20
+        },
+        {
+          "exerciseName": "Chair Salutation",
+          "note": "45s deep chair squat hold with arms overhead.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 20,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "durationSeconds": 45
+            }
+          ],
+          "groupKey": "lb-6",
+          "groupName": "Cluster 6: Chair Salutation / Toe-Roll / Wide Pull-Up",
+          "betweenExerciseRestSeconds": 20
+        },
+        {
+          "exerciseName": "Toe-Roll Iso Lunge",
+          "note": "Front-heel/toe roll pulses in deep split lunge.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 20,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 15,
+              "targetRepsMax": 20
+            }
+          ],
+          "groupKey": "lb-6",
+          "groupName": "Cluster 6: Chair Salutation / Toe-Roll / Wide Pull-Up",
+          "betweenExerciseRestSeconds": 20
+        },
+        {
+          "exerciseName": "Wide-Grip Pull-Up",
+          "note": "Wide Front Pull-Ups.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 20,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            }
+          ],
+          "groupKey": "lb-6",
+          "groupName": "Cluster 6: Chair Salutation / Toe-Roll / Wide Pull-Up",
+          "betweenExerciseRestSeconds": 20
+        },
+        {
+          "exerciseName": "Groucho Walk",
+          "note": "45s low squat walk forward and backward.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 20,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "durationSeconds": 45
+            }
+          ],
+          "groupKey": "lb-7",
+          "groupName": "Cluster 7: Groucho Walk / Calf Raises / Close-Grip Pull-Up",
+          "betweenExerciseRestSeconds": 20
+        },
+        {
+          "exerciseName": "Standing Calf Raise",
+          "note": "25-50 reps across toes straight, out, and in.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 20,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 25,
+              "targetRepsMax": 50
+            }
+          ],
+          "groupKey": "lb-7",
+          "groupName": "Cluster 7: Groucho Walk / Calf Raises / Close-Grip Pull-Up",
+          "betweenExerciseRestSeconds": 20
+        },
+        {
+          "exerciseName": "Close-Grip Pull-Up",
+          "note": "Closed Grip Overhand Pull-Ups.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 20,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            }
+          ],
+          "groupKey": "lb-7",
+          "groupName": "Cluster 7: Groucho Walk / Calf Raises / Close-Grip Pull-Up",
+          "betweenExerciseRestSeconds": 20
+        },
+        {
+          "exerciseName": "80-20 Siebers Speed Squat",
+          "note": "80% weight on lead leg, fast tempo squats.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 0,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 25,
+              "targetRepsMax": 40
+            }
+          ],
+          "groupKey": "lb-8",
+          "groupName": "Finisher: 80-20 Speed Squat / Switch-Grip",
+          "betweenExerciseRestSeconds": 20
+        },
+        {
+          "exerciseName": "Switch-Grip Pull-Up",
+          "note": "Final pull-up set — match or beat earlier reps.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 0,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            }
+          ],
+          "groupKey": "lb-8",
+          "groupName": "Finisher: 80-20 Speed Squat / Switch-Grip",
+          "betweenExerciseRestSeconds": 20
+        }
+      ]
+    },
+    {
+      "refKey": "apex-90-chest-shoulders-triceps",
+      "name": "Apex 90: Chest, Shoulders & Triceps",
+      "description": "24-move Phase 2 upper push workout arranged in eight Chest/Shoulders/Triceps tri-sets with a 60s mid-workout water break.",
+      "category": "Upper Body",
+      "trackingMode": "STRENGTH",
+      "exercises": [
+        {
+          "exerciseName": "Slow-Motion 3-in-1 Push-Up",
+          "note": "4s lower, 4s hold, 4s press per rep.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 20,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            }
+          ],
+          "groupKey": "cst-1",
+          "groupName": "Cluster 1: 3-in-1 Push-Up / In & Out Fly / Chair Dip",
+          "betweenExerciseRestSeconds": 20
+        },
+        {
+          "exerciseName": "In & Out Shoulder Fly",
+          "note": "Alternate front and lateral shoulder raises.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 20,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            }
+          ],
+          "groupKey": "cst-1",
+          "groupName": "Cluster 1: 3-in-1 Push-Up / In & Out Fly / Chair Dip",
+          "betweenExerciseRestSeconds": 20
+        },
+        {
+          "exerciseName": "Bench Dip",
+          "note": "Chair Dips — keep hips close to edge.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 20,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 15,
+              "targetRepsMax": 25
+            }
+          ],
+          "groupKey": "cst-1",
+          "groupName": "Cluster 1: 3-in-1 Push-Up / In & Out Fly / Chair Dip",
+          "betweenExerciseRestSeconds": 20
+        },
+        {
+          "exerciseName": "Plange Push-Up",
+          "note": "Hands positioned by waist/ribs with outward angle.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 20,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            }
+          ],
+          "groupKey": "cst-2",
+          "groupName": "Cluster 2: Plange / Pike / Side Tri-Rise",
+          "betweenExerciseRestSeconds": 20
+        },
+        {
+          "exerciseName": "Pike Push-Up",
+          "note": "Elevated hips pressing crown of head toward floor.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 20,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            }
+          ],
+          "groupKey": "cst-2",
+          "groupName": "Cluster 2: Plange / Pike / Side Tri-Rise",
+          "betweenExerciseRestSeconds": 20
+        },
+        {
+          "exerciseName": "Side Tri-Rise",
+          "note": "Side-lying single-arm tricep press (per side).",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 20,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 20
+            }
+          ],
+          "groupKey": "cst-2",
+          "groupName": "Cluster 2: Plange / Pike / Side Tri-Rise",
+          "betweenExerciseRestSeconds": 20
+        },
+        {
+          "exerciseName": "Floor Dumbbell Fly",
+          "note": "Wide chest fly stopping elbows just above floor.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 20,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            }
+          ],
+          "groupKey": "cst-3",
+          "groupName": "Cluster 3: Floor Fly / Scarecrow / Overhead Ext",
+          "betweenExerciseRestSeconds": 20
+        },
+        {
+          "exerciseName": "Scarecrow",
+          "note": "Bent-over external rotation to W-press.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 20,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            }
+          ],
+          "groupKey": "cst-3",
+          "groupName": "Cluster 3: Floor Fly / Scarecrow / Overhead Ext",
+          "betweenExerciseRestSeconds": 20
+        },
+        {
+          "exerciseName": "Overhead Dumbbell Tricep Extension",
+          "note": "Two-arm overhead dumbbell tricep extension.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 20,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            }
+          ],
+          "groupKey": "cst-3",
+          "groupName": "Cluster 3: Floor Fly / Scarecrow / Overhead Ext",
+          "betweenExerciseRestSeconds": 20
+        },
+        {
+          "exerciseName": "Two-Twitch Speed Push-Up",
+          "note": "Two fast chest pulses plus two full push-ups.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 16
+            }
+          ],
+          "groupKey": "cst-4",
+          "groupName": "Cluster 4: Two-Twitch / Y-Press / Rollback (Water Break)",
+          "betweenExerciseRestSeconds": 20
+        },
+        {
+          "exerciseName": "Y-Press",
+          "note": "Press dumbbells up and out along Y trajectory.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            }
+          ],
+          "groupKey": "cst-4",
+          "groupName": "Cluster 4: Two-Twitch / Y-Press / Rollback (Water Break)",
+          "betweenExerciseRestSeconds": 20
+        },
+        {
+          "exerciseName": "Lying Dumbbell Tricep Rollback",
+          "note": "Supine rollback extension to full elbow lockout.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            }
+          ],
+          "groupKey": "cst-4",
+          "groupName": "Cluster 4: Two-Twitch / Y-Press / Rollback (Water Break)",
+          "betweenExerciseRestSeconds": 20
+        },
+        {
+          "exerciseName": "Side-to-Side Push-Up",
+          "note": "Walk hands laterally into alternating push-ups.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 20,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 20
+            }
+          ],
+          "groupKey": "cst-5",
+          "groupName": "Cluster 5: Side-to-Side / Pour Fly / Side-Leaning Ext",
+          "betweenExerciseRestSeconds": 20
+        },
+        {
+          "exerciseName": "Pour Fly",
+          "note": "Lateral raise pouring thumbs down at top.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 20,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            }
+          ],
+          "groupKey": "cst-5",
+          "groupName": "Cluster 5: Side-to-Side / Pour Fly / Side-Leaning Ext",
+          "betweenExerciseRestSeconds": 20
+        },
+        {
+          "exerciseName": "Side-Leaning Tricep Extension",
+          "note": "Cross-body overhead extension leaning on bench.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 20,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            }
+          ],
+          "groupKey": "cst-5",
+          "groupName": "Cluster 5: Side-to-Side / Pour Fly / Side-Leaning Ext",
+          "betweenExerciseRestSeconds": 20
+        },
+        {
+          "exerciseName": "One-Arm Push-Up",
+          "note": "Wide-stance single-arm push-up (modify to knees if needed).",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 20,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            }
+          ],
+          "groupKey": "cst-6",
+          "groupName": "Cluster 6: One-Arm Push-Up / Circles / Throw the Bomb",
+          "betweenExerciseRestSeconds": 20
+        },
+        {
+          "exerciseName": "Weighted Circles",
+          "note": "Small forward and backward arm circles with light dumbbells.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 20,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 20,
+              "targetRepsMax": 40
+            }
+          ],
+          "groupKey": "cst-6",
+          "groupName": "Cluster 6: One-Arm Push-Up / Circles / Throw the Bomb",
+          "betweenExerciseRestSeconds": 20
+        },
+        {
+          "exerciseName": "Throw the Bomb",
+          "note": "Seated or standing overhead explosive tricep press.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 20,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            }
+          ],
+          "groupKey": "cst-6",
+          "groupName": "Cluster 6: One-Arm Push-Up / Circles / Throw the Bomb",
+          "betweenExerciseRestSeconds": 20
+        },
+        {
+          "exerciseName": "Plyometric Push-up",
+          "note": "Clap or explosive plyo push-ups.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 20,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            }
+          ],
+          "groupKey": "cst-7",
+          "groupName": "Cluster 7: Clap/Plyo / Slo-Mo Throws / Front-to-Back",
+          "betweenExerciseRestSeconds": 20
+        },
+        {
+          "exerciseName": "Slo-Mo Throws",
+          "note": "Slow-tempo forward punch-out with light dumbbells.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 20,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            }
+          ],
+          "groupKey": "cst-7",
+          "groupName": "Cluster 7: Clap/Plyo / Slo-Mo Throws / Front-to-Back",
+          "betweenExerciseRestSeconds": 20
+        },
+        {
+          "exerciseName": "Front-to-Back Tricep Extension",
+          "note": "Alternate overhead and kickback tricep extensions.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 20,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            }
+          ],
+          "groupKey": "cst-7",
+          "groupName": "Cluster 7: Clap/Plyo / Slo-Mo Throws / Front-to-Back",
+          "betweenExerciseRestSeconds": 20
+        },
+        {
+          "exerciseName": "One-Arm Balance Push-Up",
+          "note": "Push-up transitioning into single-arm side plank hold.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 0,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            }
+          ],
+          "groupKey": "cst-8",
+          "groupName": "Cluster 8: One-Arm Balance / Fly-Row / Cross-Body Blow",
+          "betweenExerciseRestSeconds": 20
+        },
+        {
+          "exerciseName": "Fly-Row Press",
+          "note": "Lateral fly into row and overhead press.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 0,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            }
+          ],
+          "groupKey": "cst-8",
+          "groupName": "Cluster 8: One-Arm Balance / Fly-Row / Cross-Body Blow",
+          "betweenExerciseRestSeconds": 20
+        },
+        {
+          "exerciseName": "Dumbbell Cross-Body Blow",
+          "note": "Cross-body tricep jab extending across chest.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 0,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 20
+            }
+          ],
+          "groupKey": "cst-8",
+          "groupName": "Cluster 8: One-Arm Balance / Fly-Row / Cross-Body Blow",
+          "betweenExerciseRestSeconds": 20
+        }
+      ]
+    },
+    {
+      "refKey": "apex-90-back-biceps",
+      "name": "Apex 90: Back & Biceps",
+      "description": "24-move Phase 2 pull workout across five 4-move Back/Bicep circuits, a 3-move Max Pull-Up/Superman finisher circuit, and the 4-round Strip-Set Curl burnout.",
+      "category": "Upper Body",
+      "trackingMode": "STRENGTH",
+      "exercises": [
+        {
+          "exerciseName": "Wide-Grip Pull-Up",
+          "note": "Wide Front Pull-Ups.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 20,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            }
+          ],
+          "groupKey": "bb-1",
+          "groupName": "Circuit 1: Wide Pull-Up / Lawnmower / 21s / Cross-Body",
+          "betweenExerciseRestSeconds": 20
+        },
+        {
+          "exerciseName": "Single-Arm Dumbbell Row",
+          "note": "Lawnmowers — staggered stance dumbbell row.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 20,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            }
+          ],
+          "groupKey": "bb-1",
+          "groupName": "Circuit 1: Wide Pull-Up / Lawnmower / 21s / Cross-Body",
+          "betweenExerciseRestSeconds": 20
+        },
+        {
+          "exerciseName": "EZ-Bar 21s",
+          "note": "Twenty-Ones — 7 lower half, 7 upper half, 7 full curls.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 20,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 21
+            }
+          ],
+          "groupKey": "bb-1",
+          "groupName": "Circuit 1: Wide Pull-Up / Lawnmower / 21s / Cross-Body",
+          "betweenExerciseRestSeconds": 20
+        },
+        {
+          "exerciseName": "Cross-Body Hammer Curl",
+          "note": "Curl dumbbell across torso toward opposite shoulder.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 20,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            }
+          ],
+          "groupKey": "bb-1",
+          "groupName": "Circuit 1: Wide Pull-Up / Lawnmower / 21s / Cross-Body",
+          "betweenExerciseRestSeconds": 20
+        },
+        {
+          "exerciseName": "Switch-Grip Pull-Up",
+          "note": "Alternating mixed-grip pull-ups.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 20,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            }
+          ],
+          "groupKey": "bb-2",
+          "groupName": "Circuit 2: Switch-Grip / Elbows-Out / Curl / Conc. Curl",
+          "betweenExerciseRestSeconds": 20
+        },
+        {
+          "exerciseName": "Elbows-Out Lawnmower",
+          "note": "Rear-delt and upper-back row pulling elbow wide.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 20,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            }
+          ],
+          "groupKey": "bb-2",
+          "groupName": "Circuit 2: Switch-Grip / Elbows-Out / Curl / Conc. Curl",
+          "betweenExerciseRestSeconds": 20
+        },
+        {
+          "exerciseName": "Dumbbell Biceps Curl",
+          "note": "Standing Bicep Curls — full supinated curl.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 20,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            }
+          ],
+          "groupKey": "bb-2",
+          "groupName": "Circuit 2: Switch-Grip / Elbows-Out / Curl / Conc. Curl",
+          "betweenExerciseRestSeconds": 20
+        },
+        {
+          "exerciseName": "Concentration Curl",
+          "note": "One-Arm Concentration Curls — seated elbow brace.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 20,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            }
+          ],
+          "groupKey": "bb-2",
+          "groupName": "Circuit 2: Switch-Grip / Elbows-Out / Curl / Conc. Curl",
+          "betweenExerciseRestSeconds": 20
+        },
+        {
+          "exerciseName": "Corn Cob Pull-Up",
+          "note": "Pull up and shift chin side-to-side across bar.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            }
+          ],
+          "groupKey": "bb-3",
+          "groupName": "Circuit 3: Corn Cob / Reverse Row / Open-Arm / Static (Water Break)",
+          "betweenExerciseRestSeconds": 20
+        },
+        {
+          "exerciseName": "Reverse-Grip Barbell Row",
+          "note": "Reverse-Grip Bent-Over Rows — underhand grip.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            }
+          ],
+          "groupKey": "bb-3",
+          "groupName": "Circuit 3: Corn Cob / Reverse Row / Open-Arm / Static (Water Break)",
+          "betweenExerciseRestSeconds": 20
+        },
+        {
+          "exerciseName": "Open-Arm Curl",
+          "note": "Palms angled 45° outward throughout curl.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            }
+          ],
+          "groupKey": "bb-3",
+          "groupName": "Circuit 3: Corn Cob / Reverse Row / Open-Arm / Static (Water Break)",
+          "betweenExerciseRestSeconds": 20
+        },
+        {
+          "exerciseName": "Static Arm Curl",
+          "note": "16 total reps (4 reps each side while other holds 90°).",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 16
+            }
+          ],
+          "groupKey": "bb-3",
+          "groupName": "Circuit 3: Corn Cob / Reverse Row / Open-Arm / Static (Water Break)",
+          "betweenExerciseRestSeconds": 20
+        },
+        {
+          "exerciseName": "Towel Pull-Up",
+          "note": "One hand on bar, one gripping towel.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 20,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            }
+          ],
+          "groupKey": "bb-4",
+          "groupName": "Circuit 4: Towel Pull-Up / Locomotives / Crouching / Corkscrew",
+          "betweenExerciseRestSeconds": 20
+        },
+        {
+          "exerciseName": "Congdon Locomotives",
+          "note": "Continuous alternating bent-over dumbbell rows.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 20,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 20,
+              "targetRepsMax": 40
+            }
+          ],
+          "groupKey": "bb-4",
+          "groupName": "Circuit 4: Towel Pull-Up / Locomotives / Crouching / Corkscrew",
+          "betweenExerciseRestSeconds": 20
+        },
+        {
+          "exerciseName": "Crouching Cohen Curl",
+          "note": "Squatted stance strict bicep curls.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 20,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            }
+          ],
+          "groupKey": "bb-4",
+          "groupName": "Circuit 4: Towel Pull-Up / Locomotives / Crouching / Corkscrew",
+          "betweenExerciseRestSeconds": 20
+        },
+        {
+          "exerciseName": "Twisting Dumbbell Curl",
+          "note": "One-Arm Corkscrew Curls — rotate pinkie up at top.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 20,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            }
+          ],
+          "groupKey": "bb-4",
+          "groupName": "Circuit 4: Towel Pull-Up / Locomotives / Crouching / Corkscrew",
+          "betweenExerciseRestSeconds": 20
+        },
+        {
+          "exerciseName": "Chin-Up",
+          "note": "Chins — underhand chin-ups.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 20,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            }
+          ],
+          "groupKey": "bb-5",
+          "groupName": "Circuit 5: Chin-Up / Seated Back Fly / Curl-Up / Hammer",
+          "betweenExerciseRestSeconds": 20
+        },
+        {
+          "exerciseName": "Seated Bent-Over Back Fly",
+          "note": "Seated hinge rear-delt/mid-back fly.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 20,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            }
+          ],
+          "groupKey": "bb-5",
+          "groupName": "Circuit 5: Chin-Up / Seated Back Fly / Curl-Up / Hammer",
+          "betweenExerciseRestSeconds": 20
+        },
+        {
+          "exerciseName": "Curl-Up / Hammer Down",
+          "note": "Supinated curl up, pronate/hammer lower.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 20,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            }
+          ],
+          "groupKey": "bb-5",
+          "groupName": "Circuit 5: Chin-Up / Seated Back Fly / Curl-Up / Hammer",
+          "betweenExerciseRestSeconds": 20
+        },
+        {
+          "exerciseName": "Dumbbell Hammer Curl",
+          "note": "Neutral-grip hammer curls.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 20,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            }
+          ],
+          "groupKey": "bb-5",
+          "groupName": "Circuit 5: Chin-Up / Seated Back Fly / Curl-Up / Hammer",
+          "betweenExerciseRestSeconds": 20
+        },
+        {
+          "exerciseName": "Max Rep Pull-Up",
+          "note": "Max Rep Pull-Ups to failure.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 20,
+          "sets": [
+            {
+              "setType": "FAILURE",
+              "reps": 10
+            }
+          ],
+          "groupKey": "bb-6",
+          "groupName": "Finisher Circuit: Max Pull-Up / Superman / In-Out Hammer",
+          "betweenExerciseRestSeconds": 20
+        },
+        {
+          "exerciseName": "Arch Hold",
+          "note": "Superman Hold — 60s prone back/glute isometric hold.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 20,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "durationSeconds": 60
+            }
+          ],
+          "groupKey": "bb-6",
+          "groupName": "Finisher Circuit: Max Pull-Up / Superman / In-Out Hammer",
+          "betweenExerciseRestSeconds": 20
+        },
+        {
+          "exerciseName": "In-Out Hammer Curl",
+          "note": "Alternate straight-ahead and wide hammer curls.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 20,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            }
+          ],
+          "groupKey": "bb-6",
+          "groupName": "Finisher Circuit: Max Pull-Up / Superman / In-Out Hammer",
+          "betweenExerciseRestSeconds": 20
+        },
+        {
+          "exerciseName": "Strip-Set Curl",
+          "note": "4-round drop-set burnout (8 reps each round lowering weight with 0s rest).",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 0,
+          "sets": [
+            {
+              "setType": "FAILURE",
+              "reps": 32
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "refKey": "apex-90-core-finisher",
+      "name": "Apex 90: Core Finisher",
+      "description": "11-move, 339-rep continuous core circuit paired 3x/week with resistance workouts.",
+      "category": "Core",
+      "trackingMode": "STRENGTH",
+      "exercises": [
+        {
+          "exerciseName": "In & Out",
+          "note": "Balance on sit bones, tuck knees to chest and extend.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 0,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 25
+            }
+          ],
+          "groupKey": "a90-circuit",
+          "groupName": "Apex 90 Core Finisher Circuit",
+          "betweenExerciseRestSeconds": 0
+        },
+        {
+          "exerciseName": "Seated Bicycle",
+          "note": "25 forward + 25 reverse seated bicycle pedaling.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 0,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 50
+            }
+          ],
+          "groupKey": "a90-circuit",
+          "groupName": "Apex 90 Core Finisher Circuit",
+          "betweenExerciseRestSeconds": 0
+        },
+        {
+          "exerciseName": "Crunchy Frog",
+          "note": "Extend arms and legs out, crunch together hugging shins.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 0,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 25
+            }
+          ],
+          "groupKey": "a90-circuit",
+          "groupName": "Apex 90 Core Finisher Circuit",
+          "betweenExerciseRestSeconds": 0
+        },
+        {
+          "exerciseName": "Wide-Leg Sit-Up",
+          "note": "Crossed/Wide-Leg Sit-Ups — reach opposite elbow to knee.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 0,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 25
+            }
+          ],
+          "groupKey": "a90-circuit",
+          "groupName": "Apex 90 Core Finisher Circuit",
+          "betweenExerciseRestSeconds": 0
+        },
+        {
+          "exerciseName": "Fifer Scissors",
+          "note": "Hold straight-leg scissor position for 2 count each rep.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 0,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 25
+            }
+          ],
+          "groupKey": "a90-circuit",
+          "groupName": "Apex 90 Core Finisher Circuit",
+          "betweenExerciseRestSeconds": 0
+        },
+        {
+          "exerciseName": "Hip Rock & Raise",
+          "note": "Soles together, rock hips up off mat.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 0,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 25
+            }
+          ],
+          "groupKey": "a90-circuit",
+          "groupName": "Apex 90 Core Finisher Circuit",
+          "betweenExerciseRestSeconds": 0
+        },
+        {
+          "exerciseName": "Pulse Up",
+          "note": "Heels to the Heavens — vertical hip lift.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 0,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 25
+            }
+          ],
+          "groupKey": "a90-circuit",
+          "groupName": "Apex 90 Core Finisher Circuit",
+          "betweenExerciseRestSeconds": 0
+        },
+        {
+          "exerciseName": "V-Up Roll-Up",
+          "note": "Roll into V-Up, lower, then sit up reaching past toes.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 0,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 25
+            }
+          ],
+          "groupKey": "a90-circuit",
+          "groupName": "Apex 90 Core Finisher Circuit",
+          "betweenExerciseRestSeconds": 0
+        },
+        {
+          "exerciseName": "Oblique V-Up",
+          "note": "25 per side — crunch elbow toward knees on side.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 0,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 25
+            }
+          ],
+          "groupKey": "a90-circuit",
+          "groupName": "Apex 90 Core Finisher Circuit",
+          "betweenExerciseRestSeconds": 0
+        },
+        {
+          "exerciseName": "Leg Climb",
+          "note": "12 per leg — climb hands up extended vertical leg.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 0,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 24
+            }
+          ],
+          "groupKey": "a90-circuit",
+          "groupName": "Apex 90 Core Finisher Circuit",
+          "betweenExerciseRestSeconds": 0
+        },
+        {
+          "exerciseName": "Russian Twist",
+          "note": "Mason Twist — 40 brisk torso rotations with heels elevated.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 0,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 40
+            }
+          ],
+          "groupKey": "a90-circuit",
+          "groupName": "Apex 90 Core Finisher Circuit",
+          "betweenExerciseRestSeconds": 0
+        }
+      ]
+    },
+    {
+      "refKey": "apex-90-power-yoga",
+      "name": "Apex 90: Power Yoga Flow",
+      "description": "90-minute power vinyasa flow combining sun salutations, warrior sequences, balance postures, core, and deep stretching.",
+      "category": "Mobility",
+      "trackingMode": "GUIDED",
+      "targetDurationMinutes": 92,
+      "exercises": []
+    },
+    {
+      "refKey": "apex-90-kickboxing",
+      "name": "Apex 90: Kickboxing Cardio",
+      "description": "High-energy martial arts cardio combinations mixing punches, blocks, elbows, and kicks.",
+      "category": "Cardio",
+      "trackingMode": "GUIDED",
+      "targetDurationMinutes": 55,
+      "exercises": []
+    },
+    {
+      "refKey": "apex-90-core-conditioning",
+      "name": "Apex 90: Core Conditioning",
+      "description": "Total-body functional core integration combining plank variations, prisoner squats, lunges, and rotational stabilization.",
+      "category": "Core",
+      "trackingMode": "GUIDED",
+      "targetDurationMinutes": 57,
+      "exercises": []
+    },
+    {
+      "refKey": "apex-90-cardio-circuit",
+      "name": "Apex 90: Cardio Circuit",
+      "description": "43-minute low-impact fat-burning blend of yoga warm-up, kickboxing combos, plyometrics, and core conditioning.",
+      "category": "Cardio",
+      "trackingMode": "GUIDED",
+      "targetDurationMinutes": 43,
+      "exercises": []
+    },
+    {
+      "refKey": "apex-90-full-stretch",
+      "name": "Apex 90: Full Body Stretch",
+      "description": "Head-to-toe active recovery mobility routine targeting hamstrings, hips, shoulders, and thoracic spine.",
+      "category": "Mobility",
+      "trackingMode": "GUIDED",
+      "targetDurationMinutes": 58,
+      "exercises": []
+    }
+  ],
+  "programs": [
+    {
+      "name": "Apex 90: Lean",
+      "description": "13-week fat-loss and conditioning Apex 90 track substituting extra Core Conditioning and Cardio Circuit days for heavy chest/back volume.",
+      "structureType": "MULTI_WEEK_SCHEDULE",
+      "phaseBlocks": [
+        {
+          "blockName": "Phase 1: Lean Conditioning",
+          "repeatWeeks": 3,
+          "weekDays": [
+            {
+              "dayOffset": 0,
+              "routineRef": "apex-90-core-conditioning",
+              "fallbackTitle": "Apex 90: Core Conditioning",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 1,
+              "routineRef": "apex-90-cardio-circuit",
+              "fallbackTitle": "Apex 90: Cardio Circuit",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 2,
+              "routineRef": "apex-90-shoulders-arms",
+              "fallbackTitle": "Apex 90: Shoulders & Arms",
+              "isRestDay": false,
+              "sessions": [
+                {
+                  "routineRef": "apex-90-shoulders-arms",
+                  "fallbackTitle": "Apex 90: Shoulders & Arms",
+                  "label": "Main"
+                },
+                {
+                  "routineRef": "apex-90-core-finisher",
+                  "fallbackTitle": "Apex 90: Core Finisher",
+                  "label": "Add-on",
+                  "notes": "16m core finisher"
+                }
+              ]
+            },
+            {
+              "dayOffset": 3,
+              "routineRef": "apex-90-power-yoga",
+              "fallbackTitle": "Apex 90: Power Yoga Flow",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 4,
+              "routineRef": "apex-90-legs-back",
+              "fallbackTitle": "Apex 90: Legs & Back",
+              "isRestDay": false,
+              "sessions": [
+                {
+                  "routineRef": "apex-90-legs-back",
+                  "fallbackTitle": "Apex 90: Legs & Back",
+                  "label": "Main"
+                },
+                {
+                  "routineRef": "apex-90-core-finisher",
+                  "fallbackTitle": "Apex 90: Core Finisher",
+                  "label": "Add-on",
+                  "notes": "16m core finisher"
+                }
+              ]
+            },
+            {
+              "dayOffset": 5,
+              "routineRef": "apex-90-kickboxing",
+              "fallbackTitle": "Apex 90: Kickboxing Cardio",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 6,
+              "routineRef": "apex-90-full-stretch",
+              "fallbackTitle": "Apex 90: Full Body Stretch",
+              "isRestDay": false,
+              "notes": "Active recovery stretch or full rest day"
+            }
+          ]
+        },
+        {
+          "blockName": "Recovery Week 1",
+          "repeatWeeks": 1,
+          "weekDays": [
+            {
+              "dayOffset": 0,
+              "routineRef": "apex-90-power-yoga",
+              "fallbackTitle": "Apex 90: Power Yoga Flow",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 1,
+              "routineRef": "apex-90-core-conditioning",
+              "fallbackTitle": "Apex 90: Core Conditioning",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 2,
+              "routineRef": "apex-90-kickboxing",
+              "fallbackTitle": "Apex 90: Kickboxing Cardio",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 3,
+              "routineRef": "apex-90-full-stretch",
+              "fallbackTitle": "Apex 90: Full Body Stretch",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 4,
+              "routineRef": "apex-90-core-conditioning",
+              "fallbackTitle": "Apex 90: Core Conditioning",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 5,
+              "routineRef": "apex-90-power-yoga",
+              "fallbackTitle": "Apex 90: Power Yoga Flow",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 6,
+              "isRestDay": true,
+              "fallbackTitle": "Rest Day",
+              "notes": "Full rest day or light Apex 90: Full Body Stretch"
+            }
+          ]
+        },
+        {
+          "blockName": "Phase 2: Lean Strength",
+          "repeatWeeks": 3,
+          "weekDays": [
+            {
+              "dayOffset": 0,
+              "routineRef": "apex-90-core-conditioning",
+              "fallbackTitle": "Apex 90: Core Conditioning",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 1,
+              "routineRef": "apex-90-cardio-circuit",
+              "fallbackTitle": "Apex 90: Cardio Circuit",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 2,
+              "routineRef": "apex-90-chest-shoulders-triceps",
+              "fallbackTitle": "Apex 90: Chest, Shoulders & Triceps",
+              "isRestDay": false,
+              "sessions": [
+                {
+                  "routineRef": "apex-90-chest-shoulders-triceps",
+                  "fallbackTitle": "Apex 90: Chest, Shoulders & Triceps",
+                  "label": "Main"
+                },
+                {
+                  "routineRef": "apex-90-core-finisher",
+                  "fallbackTitle": "Apex 90: Core Finisher",
+                  "label": "Add-on",
+                  "notes": "16m core finisher"
+                }
+              ]
+            },
+            {
+              "dayOffset": 3,
+              "routineRef": "apex-90-power-yoga",
+              "fallbackTitle": "Apex 90: Power Yoga Flow",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 4,
+              "routineRef": "apex-90-legs-back",
+              "fallbackTitle": "Apex 90: Legs & Back",
+              "isRestDay": false,
+              "sessions": [
+                {
+                  "routineRef": "apex-90-legs-back",
+                  "fallbackTitle": "Apex 90: Legs & Back",
+                  "label": "Main"
+                },
+                {
+                  "routineRef": "apex-90-core-finisher",
+                  "fallbackTitle": "Apex 90: Core Finisher",
+                  "label": "Add-on",
+                  "notes": "16m core finisher"
+                }
+              ]
+            },
+            {
+              "dayOffset": 5,
+              "routineRef": "apex-90-kickboxing",
+              "fallbackTitle": "Apex 90: Kickboxing Cardio",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 6,
+              "routineRef": "apex-90-full-stretch",
+              "fallbackTitle": "Apex 90: Full Body Stretch",
+              "isRestDay": false,
+              "notes": "Active recovery stretch or full rest day"
+            }
+          ]
+        },
+        {
+          "blockName": "Recovery Week 2",
+          "repeatWeeks": 1,
+          "weekDays": [
+            {
+              "dayOffset": 0,
+              "routineRef": "apex-90-power-yoga",
+              "fallbackTitle": "Apex 90: Power Yoga Flow",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 1,
+              "routineRef": "apex-90-core-conditioning",
+              "fallbackTitle": "Apex 90: Core Conditioning",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 2,
+              "routineRef": "apex-90-kickboxing",
+              "fallbackTitle": "Apex 90: Kickboxing Cardio",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 3,
+              "routineRef": "apex-90-full-stretch",
+              "fallbackTitle": "Apex 90: Full Body Stretch",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 4,
+              "routineRef": "apex-90-core-conditioning",
+              "fallbackTitle": "Apex 90: Core Conditioning",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 5,
+              "routineRef": "apex-90-power-yoga",
+              "fallbackTitle": "Apex 90: Power Yoga Flow",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 6,
+              "isRestDay": true,
+              "fallbackTitle": "Rest Day",
+              "notes": "Full rest day or light Apex 90: Full Body Stretch"
+            }
+          ]
+        },
+        {
+          "blockName": "Phase 3 — Week 9",
+          "repeatWeeks": 1,
+          "weekDays": [
+            {
+              "dayOffset": 0,
+              "routineRef": "apex-90-chest-back",
+              "fallbackTitle": "Apex 90: Chest & Back",
+              "isRestDay": false,
+              "sessions": [
+                {
+                  "routineRef": "apex-90-chest-back",
+                  "fallbackTitle": "Apex 90: Chest & Back",
+                  "label": "Main"
+                },
+                {
+                  "routineRef": "apex-90-core-finisher",
+                  "fallbackTitle": "Apex 90: Core Finisher",
+                  "label": "Add-on",
+                  "notes": "16m core finisher"
+                }
+              ]
+            },
+            {
+              "dayOffset": 1,
+              "routineRef": "apex-90-cardio-circuit",
+              "fallbackTitle": "Apex 90: Cardio Circuit",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 2,
+              "routineRef": "apex-90-shoulders-arms",
+              "fallbackTitle": "Apex 90: Shoulders & Arms",
+              "isRestDay": false,
+              "sessions": [
+                {
+                  "routineRef": "apex-90-shoulders-arms",
+                  "fallbackTitle": "Apex 90: Shoulders & Arms",
+                  "label": "Main"
+                },
+                {
+                  "routineRef": "apex-90-core-finisher",
+                  "fallbackTitle": "Apex 90: Core Finisher",
+                  "label": "Add-on",
+                  "notes": "16m core finisher"
+                }
+              ]
+            },
+            {
+              "dayOffset": 3,
+              "routineRef": "apex-90-power-yoga",
+              "fallbackTitle": "Apex 90: Power Yoga Flow",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 4,
+              "routineRef": "apex-90-core-conditioning",
+              "fallbackTitle": "Apex 90: Core Conditioning",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 5,
+              "routineRef": "apex-90-kickboxing",
+              "fallbackTitle": "Apex 90: Kickboxing Cardio",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 6,
+              "routineRef": "apex-90-full-stretch",
+              "fallbackTitle": "Apex 90: Full Body Stretch",
+              "isRestDay": false,
+              "notes": "Active recovery stretch or full rest day"
+            }
+          ]
+        },
+        {
+          "blockName": "Phase 3 — Week 10",
+          "repeatWeeks": 1,
+          "weekDays": [
+            {
+              "dayOffset": 0,
+              "routineRef": "apex-90-chest-shoulders-triceps",
+              "fallbackTitle": "Apex 90: Chest, Shoulders & Triceps",
+              "isRestDay": false,
+              "sessions": [
+                {
+                  "routineRef": "apex-90-chest-shoulders-triceps",
+                  "fallbackTitle": "Apex 90: Chest, Shoulders & Triceps",
+                  "label": "Main"
+                },
+                {
+                  "routineRef": "apex-90-core-finisher",
+                  "fallbackTitle": "Apex 90: Core Finisher",
+                  "label": "Add-on",
+                  "notes": "16m core finisher"
+                }
+              ]
+            },
+            {
+              "dayOffset": 1,
+              "routineRef": "apex-90-cardio-circuit",
+              "fallbackTitle": "Apex 90: Cardio Circuit",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 2,
+              "routineRef": "apex-90-back-biceps",
+              "fallbackTitle": "Apex 90: Back & Biceps",
+              "isRestDay": false,
+              "sessions": [
+                {
+                  "routineRef": "apex-90-back-biceps",
+                  "fallbackTitle": "Apex 90: Back & Biceps",
+                  "label": "Main"
+                },
+                {
+                  "routineRef": "apex-90-core-finisher",
+                  "fallbackTitle": "Apex 90: Core Finisher",
+                  "label": "Add-on",
+                  "notes": "16m core finisher"
+                }
+              ]
+            },
+            {
+              "dayOffset": 3,
+              "routineRef": "apex-90-power-yoga",
+              "fallbackTitle": "Apex 90: Power Yoga Flow",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 4,
+              "routineRef": "apex-90-core-conditioning",
+              "fallbackTitle": "Apex 90: Core Conditioning",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 5,
+              "routineRef": "apex-90-kickboxing",
+              "fallbackTitle": "Apex 90: Kickboxing Cardio",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 6,
+              "routineRef": "apex-90-full-stretch",
+              "fallbackTitle": "Apex 90: Full Body Stretch",
+              "isRestDay": false,
+              "notes": "Active recovery stretch or full rest day"
+            }
+          ]
+        },
+        {
+          "blockName": "Phase 3 — Week 11",
+          "repeatWeeks": 1,
+          "weekDays": [
+            {
+              "dayOffset": 0,
+              "routineRef": "apex-90-chest-back",
+              "fallbackTitle": "Apex 90: Chest & Back",
+              "isRestDay": false,
+              "sessions": [
+                {
+                  "routineRef": "apex-90-chest-back",
+                  "fallbackTitle": "Apex 90: Chest & Back",
+                  "label": "Main"
+                },
+                {
+                  "routineRef": "apex-90-core-finisher",
+                  "fallbackTitle": "Apex 90: Core Finisher",
+                  "label": "Add-on",
+                  "notes": "16m core finisher"
+                }
+              ]
+            },
+            {
+              "dayOffset": 1,
+              "routineRef": "apex-90-cardio-circuit",
+              "fallbackTitle": "Apex 90: Cardio Circuit",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 2,
+              "routineRef": "apex-90-shoulders-arms",
+              "fallbackTitle": "Apex 90: Shoulders & Arms",
+              "isRestDay": false,
+              "sessions": [
+                {
+                  "routineRef": "apex-90-shoulders-arms",
+                  "fallbackTitle": "Apex 90: Shoulders & Arms",
+                  "label": "Main"
+                },
+                {
+                  "routineRef": "apex-90-core-finisher",
+                  "fallbackTitle": "Apex 90: Core Finisher",
+                  "label": "Add-on",
+                  "notes": "16m core finisher"
+                }
+              ]
+            },
+            {
+              "dayOffset": 3,
+              "routineRef": "apex-90-power-yoga",
+              "fallbackTitle": "Apex 90: Power Yoga Flow",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 4,
+              "routineRef": "apex-90-core-conditioning",
+              "fallbackTitle": "Apex 90: Core Conditioning",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 5,
+              "routineRef": "apex-90-kickboxing",
+              "fallbackTitle": "Apex 90: Kickboxing Cardio",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 6,
+              "routineRef": "apex-90-full-stretch",
+              "fallbackTitle": "Apex 90: Full Body Stretch",
+              "isRestDay": false,
+              "notes": "Active recovery stretch or full rest day"
+            }
+          ]
+        },
+        {
+          "blockName": "Phase 3 — Week 12",
+          "repeatWeeks": 1,
+          "weekDays": [
+            {
+              "dayOffset": 0,
+              "routineRef": "apex-90-chest-shoulders-triceps",
+              "fallbackTitle": "Apex 90: Chest, Shoulders & Triceps",
+              "isRestDay": false,
+              "sessions": [
+                {
+                  "routineRef": "apex-90-chest-shoulders-triceps",
+                  "fallbackTitle": "Apex 90: Chest, Shoulders & Triceps",
+                  "label": "Main"
+                },
+                {
+                  "routineRef": "apex-90-core-finisher",
+                  "fallbackTitle": "Apex 90: Core Finisher",
+                  "label": "Add-on",
+                  "notes": "16m core finisher"
+                }
+              ]
+            },
+            {
+              "dayOffset": 1,
+              "routineRef": "apex-90-cardio-circuit",
+              "fallbackTitle": "Apex 90: Cardio Circuit",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 2,
+              "routineRef": "apex-90-back-biceps",
+              "fallbackTitle": "Apex 90: Back & Biceps",
+              "isRestDay": false,
+              "sessions": [
+                {
+                  "routineRef": "apex-90-back-biceps",
+                  "fallbackTitle": "Apex 90: Back & Biceps",
+                  "label": "Main"
+                },
+                {
+                  "routineRef": "apex-90-core-finisher",
+                  "fallbackTitle": "Apex 90: Core Finisher",
+                  "label": "Add-on",
+                  "notes": "16m core finisher"
+                }
+              ]
+            },
+            {
+              "dayOffset": 3,
+              "routineRef": "apex-90-power-yoga",
+              "fallbackTitle": "Apex 90: Power Yoga Flow",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 4,
+              "routineRef": "apex-90-core-conditioning",
+              "fallbackTitle": "Apex 90: Core Conditioning",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 5,
+              "routineRef": "apex-90-kickboxing",
+              "fallbackTitle": "Apex 90: Kickboxing Cardio",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 6,
+              "routineRef": "apex-90-full-stretch",
+              "fallbackTitle": "Apex 90: Full Body Stretch",
+              "isRestDay": false,
+              "notes": "Active recovery stretch or full rest day"
+            }
+          ]
+        },
+        {
+          "blockName": "Final Recovery Week",
+          "repeatWeeks": 1,
+          "weekDays": [
+            {
+              "dayOffset": 0,
+              "routineRef": "apex-90-power-yoga",
+              "fallbackTitle": "Apex 90: Power Yoga Flow",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 1,
+              "routineRef": "apex-90-core-conditioning",
+              "fallbackTitle": "Apex 90: Core Conditioning",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 2,
+              "routineRef": "apex-90-kickboxing",
+              "fallbackTitle": "Apex 90: Kickboxing Cardio",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 3,
+              "routineRef": "apex-90-full-stretch",
+              "fallbackTitle": "Apex 90: Full Body Stretch",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 4,
+              "routineRef": "apex-90-core-conditioning",
+              "fallbackTitle": "Apex 90: Core Conditioning",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 5,
+              "routineRef": "apex-90-power-yoga",
+              "fallbackTitle": "Apex 90: Power Yoga Flow",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 6,
+              "isRestDay": true,
+              "fallbackTitle": "Rest Day",
+              "notes": "Full rest day or light Apex 90: Full Body Stretch"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
