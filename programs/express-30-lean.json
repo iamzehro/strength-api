@@ -1,0 +1,2501 @@
+{
+  "format": "strength.bundle",
+  "schemaVersion": 1,
+  "exercises": [
+    {
+      "name": "Renegade Row",
+      "aliases": [
+        "Dumbbell Renegade Row",
+        "Plank Row"
+      ],
+      "bodyParts": [
+        "Back",
+        "Core"
+      ],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "targetMuscles": [
+        "Latissimus Dorsi",
+        "Rhomboids",
+        "Rectus Abdominis"
+      ],
+      "secondaryMuscles": [
+        "Transverse Abdominis",
+        "Anterior Deltoid",
+        "Biceps Brachii"
+      ],
+      "primaryMovementPattern": "Horizontal Pull",
+      "category": "Free Weights",
+      "difficulty": "Intermediate",
+      "mechanics": "Compound",
+      "trackingType": "WEIGHT_REPS",
+      "instructions": [
+        "Assume a high plank position gripping two hex dumbbells directly beneath your shoulders with feet set wide for stability.",
+        "Brace your core and glutes to prevent hip rotation, then row one dumbbell toward your hip while pressing the supporting hand firmly into the floor.",
+        "Lower the dumbbell with control and alternate sides without letting your pelvis sway."
+      ],
+      "formCues": [
+        "Widen your stance to keep hips square to the floor",
+        "Drive supporting palm into the floor to stabilize the shoulder girdle",
+        "Pull elbow back toward the hip pocket rather than straight up"
+      ],
+      "commonMistakes": [
+        "Twisting the torso and hiking the hip on the rowing side",
+        "Setting feet too narrow and losing anti-rotation stability"
+      ]
+    },
+    {
+      "name": "Rocket Launcher Row",
+      "aliases": [],
+      "bodyParts": [
+        "Back"
+      ],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "targetMuscles": [
+        "Latissimus Dorsi",
+        "Rhomboids"
+      ],
+      "secondaryMuscles": [
+        "Posterior Deltoid",
+        "Biceps Brachii"
+      ],
+      "primaryMovementPattern": "Horizontal Pull",
+      "category": "Free Weights",
+      "difficulty": "Intermediate",
+      "mechanics": "Compound",
+      "trackingType": "WEIGHT_REPS",
+      "instructions": [
+        "Hinge forward at the hips with a flat spine and dumbbells hanging below shoulders.",
+        "Sweep both dumbbells back toward your hip pockets as if launching forward, then lower for 3 full seconds."
+      ],
+      "formCues": [
+        "Keep neck neutral and spine flat",
+        "Drive elbows straight back past the ribcage",
+        "Maintain tension during the 3-second descent"
+      ],
+      "commonMistakes": [
+        "Rounding the lumbar spine",
+        "Standing upright mid-set"
+      ]
+    },
+    {
+      "name": "A Press",
+      "aliases": [],
+      "bodyParts": [
+        "Shoulders"
+      ],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "targetMuscles": [
+        "Anterior Deltoid",
+        "Lateral Deltoid"
+      ],
+      "secondaryMuscles": [
+        "Triceps Brachii",
+        "Upper Trapezius"
+      ],
+      "primaryMovementPattern": "Vertical Push",
+      "category": "Free Weights",
+      "difficulty": "Intermediate",
+      "mechanics": "Compound",
+      "trackingType": "WEIGHT_REPS",
+      "instructions": [
+        "Hold dumbbells at your shoulders and press upward along an angled A-shaped path so weights meet overhead.",
+        "Lower back down along the wide A angle to shoulder width."
+      ],
+      "formCues": [
+        "Keep core braced so ribs don't flare",
+        "Trace a clean diagonal A-path on both ascent and descent",
+        "Control wrists and elbows"
+      ],
+      "commonMistakes": [
+        "Turning the press into a straight vertical press",
+        "Arching lower back overhead"
+      ]
+    },
+    {
+      "name": "Monkey Pump",
+      "aliases": [],
+      "bodyParts": [
+        "Shoulders"
+      ],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "targetMuscles": [
+        "Lateral Deltoid",
+        "Anterior Deltoid"
+      ],
+      "secondaryMuscles": [
+        "Rotator Cuff",
+        "Trapezius"
+      ],
+      "primaryMovementPattern": "Vertical Push",
+      "category": "Free Weights",
+      "difficulty": "Intermediate",
+      "mechanics": "Compound",
+      "trackingType": "WEIGHT_REPS",
+      "instructions": [
+        "Raise dumbbells laterally to shoulder height, bend elbows 90 degrees into goalpost position, then press overhead.",
+        "Reverse the path smoothly back to your sides for 8 total reps."
+      ],
+      "formCues": [
+        "Pause cleanly at each 90-degree checkpoint",
+        "Keep forearms vertical during the press",
+        "Avoid shrugging shoulders up"
+      ],
+      "commonMistakes": [
+        "Dropping elbows below shoulder line during rotation",
+        "Using momentum to heave weights overhead"
+      ]
+    },
+    {
+      "name": "Pterodactyl Fly",
+      "aliases": [],
+      "bodyParts": [
+        "Shoulders",
+        "Back"
+      ],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "targetMuscles": [
+        "Posterior Deltoid",
+        "Rhomboids"
+      ],
+      "secondaryMuscles": [
+        "Middle Trapezius",
+        "Infraspinatus"
+      ],
+      "primaryMovementPattern": "Horizontal Pull",
+      "category": "Free Weights",
+      "difficulty": "Intermediate",
+      "mechanics": "Isolation",
+      "trackingType": "WEIGHT_REPS",
+      "instructions": [
+        "Hinge at the hips with dumbbells beneath your chest and palms facing backward or inward.",
+        "Sweep arms out into a wide reverse fly with thumbs angled slightly up, then lower for 3 seconds."
+      ],
+      "formCues": [
+        "Initiate from rear delts and shoulder blades",
+        "Keep torso angle locked throughout the set",
+        "Lower slowly for 3 full counts"
+      ],
+      "commonMistakes": [
+        "Bouncing torso up on each rep",
+        "Bending elbows into a row instead of a fly"
+      ]
+    },
+    {
+      "name": "Flipper",
+      "aliases": [],
+      "bodyParts": [
+        "Shoulders",
+        "Core"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "targetMuscles": [
+        "Deltoids",
+        "Rectus Abdominis"
+      ],
+      "secondaryMuscles": [
+        "Obliques",
+        "Serratus Anterior"
+      ],
+      "primaryMovementPattern": "Core",
+      "category": "Bodyweight",
+      "difficulty": "Intermediate",
+      "mechanics": "Compound",
+      "trackingType": "BODYWEIGHT_REPS",
+      "instructions": [
+        "From a plank or side-to-side quadruped position, flip hips and pivot rapidly from side to side for 30 seconds.",
+        "Keep shoulders engaged over your hands throughout."
+      ],
+      "formCues": [
+        "Keep hips low and athletic",
+        "Pivot cleanly on the balls of your feet",
+        "Breathe steadily through the 30-second max-rep burst"
+      ],
+      "commonMistakes": [
+        "Piking hips toward the ceiling",
+        "Collapsing wrists under fatigue"
+      ]
+    },
+    {
+      "name": "Popeye Hammer Curl",
+      "aliases": [],
+      "bodyParts": [
+        "Arms"
+      ],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "targetMuscles": [
+        "Brachioradialis",
+        "Biceps Brachii"
+      ],
+      "secondaryMuscles": [
+        "Brachialis",
+        "Forearm Flexors"
+      ],
+      "primaryMovementPattern": "Isolation",
+      "category": "Free Weights",
+      "difficulty": "Intermediate",
+      "mechanics": "Isolation",
+      "trackingType": "WEIGHT_REPS",
+      "instructions": [
+        "Stand tall and curl heavy dumbbells with a neutral hammer grip, pausing and rotating forearms slightly to emphasize forearms.",
+        "Lower slowly with elbows pinned at your sides."
+      ],
+      "formCues": [
+        "Keep wrists rigid and neutral",
+        "Lock elbows at your ribs",
+        "Squeeze forearms at peak contraction"
+      ],
+      "commonMistakes": [
+        "Swinging elbows forward",
+        "Heaving with lower back"
+      ]
+    },
+    {
+      "name": "Kneeling Dumbbell Curl",
+      "aliases": [],
+      "bodyParts": [
+        "Arms"
+      ],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "targetMuscles": [
+        "Biceps Brachii"
+      ],
+      "secondaryMuscles": [
+        "Brachialis",
+        "Core"
+      ],
+      "primaryMovementPattern": "Isolation",
+      "category": "Free Weights",
+      "difficulty": "Intermediate",
+      "mechanics": "Isolation",
+      "trackingType": "WEIGHT_REPS",
+      "instructions": [
+        "Kneel tall with light dumbbells and curl continuously at max effort for 30 seconds right after Popeye Hammer Curls.",
+        "Keep glutes squeezed so torso cannot swing."
+      ],
+      "formCues": [
+        "Keep knees hip-width and glutes tight",
+        "Move rapidly without losing bottom extension",
+        "Stop swinging if form breaks"
+      ],
+      "commonMistakes": [
+        "Leaning backward on each rep",
+        "Cutting curls in half"
+      ]
+    },
+    {
+      "name": "Hail to the Chief",
+      "aliases": [],
+      "bodyParts": [
+        "Shoulders",
+        "Arms"
+      ],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "targetMuscles": [
+        "Anterior Deltoid",
+        "Triceps Brachii"
+      ],
+      "secondaryMuscles": [
+        "Upper Trapezius",
+        "Core"
+      ],
+      "primaryMovementPattern": "Vertical Push",
+      "category": "Free Weights",
+      "difficulty": "Intermediate",
+      "mechanics": "Compound",
+      "trackingType": "WEIGHT_REPS",
+      "instructions": [
+        "Hold one or two dumbbells overhead/front-racked and press in a salute-like triceps and anterior shoulder extension.",
+        "Lower with control and drive cleanly to lockout."
+      ],
+      "formCues": [
+        "Keep ribs tucked down",
+        "Control elbow angle cleanly",
+        "Use steady tempo for all 10 reps"
+      ],
+      "commonMistakes": [
+        "Flaring elbows too wide",
+        "Hyperextending the lower back"
+      ]
+    },
+    {
+      "name": "Tricep Skyfer",
+      "aliases": [],
+      "bodyParts": [
+        "Arms"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "targetMuscles": [
+        "Triceps Brachii"
+      ],
+      "secondaryMuscles": [
+        "Anterior Deltoid",
+        "Obliques"
+      ],
+      "primaryMovementPattern": "Horizontal Push",
+      "category": "Bodyweight",
+      "difficulty": "Intermediate",
+      "mechanics": "Compound",
+      "trackingType": "BODYWEIGHT_REPS",
+      "instructions": [
+        "Lie on your side with knees bent, top palm planted on the floor in front of your chest and bottom arm wrapped across your torso.",
+        "Press through the top palm to extend your arm, then lower slowly for 3 seconds before switching sides."
+      ],
+      "formCues": [
+        "Drive through the heel of your working palm",
+        "Keep shoulders stacked rather than rolling backward",
+        "Complete full 3-second lowering on each rep"
+      ],
+      "commonMistakes": [
+        "Pushing off the floor with your bottom elbow",
+        "Rolling chest flat onto the mat"
+      ]
+    },
+    {
+      "name": "Arm and Hammer",
+      "aliases": [],
+      "bodyParts": [
+        "Shoulders",
+        "Arms"
+      ],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "targetMuscles": [
+        "Biceps Brachii",
+        "Anterior Deltoid"
+      ],
+      "secondaryMuscles": [
+        "Brachioradialis",
+        "Triceps Brachii"
+      ],
+      "primaryMovementPattern": "Vertical Push",
+      "category": "Free Weights",
+      "difficulty": "Intermediate",
+      "mechanics": "Compound",
+      "trackingType": "WEIGHT_REPS",
+      "instructions": [
+        "Perform a strict hammer curl to shoulders, press overhead, and reverse back to the bottom for each rep.",
+        "Complete 10 clean reps before dropping immediately into Kickbacks."
+      ],
+      "formCues": [
+        "Avoid swinging into the hammer curl",
+        "Keep palms facing inward throughout",
+        "Press straight overhead over ears"
+      ],
+      "commonMistakes": [
+        "Using leg bounce on the press",
+        "Letting dumbbells drift forward"
+      ]
+    },
+    {
+      "name": "Rocket Launcher Kickback",
+      "aliases": [],
+      "bodyParts": [
+        "Arms"
+      ],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "targetMuscles": [
+        "Triceps Brachii"
+      ],
+      "secondaryMuscles": [
+        "Posterior Deltoid"
+      ],
+      "primaryMovementPattern": "Isolation",
+      "category": "Free Weights",
+      "difficulty": "Intermediate",
+      "mechanics": "Isolation",
+      "trackingType": "WEIGHT_REPS",
+      "instructions": [
+        "Hinge forward at 45 degrees with upper arms pinned tightly beside your ribs.",
+        "Extend both dumbbells fully behind you and lower back to 90 degrees over a 3-second eccentric."
+      ],
+      "formCues": [
+        "Lock upper arms stationary against your sides",
+        "Squeeze triceps hard at full extension",
+        "Control the return without swinging"
+      ],
+      "commonMistakes": [
+        "Dropping elbows as weights return",
+        "Using momentum from shoulders"
+      ]
+    },
+    {
+      "name": "Upper Body Burnout",
+      "aliases": [],
+      "bodyParts": [
+        "Core",
+        "Chest",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "targetMuscles": [
+        "Rectus Abdominis",
+        "Pectoralis Major",
+        "Deltoids"
+      ],
+      "secondaryMuscles": [
+        "Triceps Brachii",
+        "Obliques"
+      ],
+      "primaryMovementPattern": "Core",
+      "category": "Bodyweight",
+      "difficulty": "Advanced",
+      "mechanics": "Compound",
+      "trackingType": "DURATION",
+      "instructions": [
+        "Follow the 2 minute 15 second finisher cycling through push-ups, high plank, low sphinx hold, and one-legged plank balances.",
+        "Stay off your knees as long as possible until the final buzzer."
+      ],
+      "formCues": [
+        "Keep spine long and hips level throughout every hold",
+        "Breathe steadily during sphinx and plank holds",
+        "Push through the final push-up burst"
+      ],
+      "commonMistakes": [
+        "Letting lower back sag during plank holds",
+        "Quitting before the 2m15s timer ends"
+      ]
+    },
+    {
+      "name": "Dumbbell Squat",
+      "aliases": [
+        "DB Squat",
+        "Two-Dumbbell Squat"
+      ],
+      "bodyParts": [
+        "Legs"
+      ],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "targetMuscles": [
+        "Quadriceps",
+        "Gluteus Maximus"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Erector Spinae",
+        "Core"
+      ],
+      "primaryMovementPattern": "Squat",
+      "category": "Free Weights",
+      "difficulty": "Intermediate",
+      "mechanics": "Compound",
+      "trackingType": "WEIGHT_REPS",
+      "instructions": [
+        "Stand with feet shoulder-width apart holding a pair of dumbbells at your sides or racked at your shoulders.",
+        "Brace your core, push your hips back, and bend your knees until thighs are parallel to the floor.",
+        "Drive through your mid-foot and heels to stand tall while keeping your chest proud."
+      ],
+      "formCues": [
+        "Keep knees tracking in line with toes",
+        "Maintain a neutral spine throughout the descent",
+        "Drive hips forward smoothly to lockout without hyperextending"
+      ],
+      "commonMistakes": [
+        "Allowing knees to cave inward on the ascent",
+        "Rounding the lower back at the bottom of the squat"
+      ]
+    },
+    {
+      "name": "Weighted Pistol Squat",
+      "aliases": [
+        "Dumbbell Pistol Squat"
+      ],
+      "bodyParts": [
+        "Legs"
+      ],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "targetMuscles": [
+        "Quadriceps",
+        "Gluteus Maximus"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Core"
+      ],
+      "primaryMovementPattern": "Squat",
+      "category": "Free Weights",
+      "difficulty": "Advanced",
+      "mechanics": "Compound",
+      "trackingType": "WEIGHT_REPS",
+      "instructions": [
+        "Hold light dumbbells forward for counterbalance, lift one leg off the floor, and lower into a single-leg squat for 3 seconds.",
+        "Drive through the planted heel to stand; repeat for 10 reps per leg."
+      ],
+      "formCues": [
+        "Keep non-working leg straight out in front",
+        "Track knee over toes without caving inward",
+        "Use a chair/bench tap if needed for depth"
+      ],
+      "commonMistakes": [
+        "Collapsing knee inward",
+        "Dropping rapidly into the bottom"
+      ]
+    },
+    {
+      "name": "Side Kick",
+      "aliases": [],
+      "bodyParts": [
+        "Legs"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "targetMuscles": [
+        "Gluteus Medius",
+        "Quadriceps"
+      ],
+      "secondaryMuscles": [
+        "Adductors",
+        "Obliques"
+      ],
+      "primaryMovementPattern": "Lunge",
+      "category": "Bodyweight",
+      "difficulty": "Intermediate",
+      "mechanics": "Compound",
+      "trackingType": "BODYWEIGHT_REPS",
+      "instructions": [
+        "Balance on one leg, extend the opposite leg straight out into a controlled lateral side kick, and lower over a 3-second eccentric.",
+        "Keep torso upright and complete 10 reps per side."
+      ],
+      "formCues": [
+        "Lead with the outer heel on the side kick",
+        "Control the 3-second lowering phase without dropping",
+        "Engage standing glute for stability"
+      ],
+      "commonMistakes": [
+        "Leaning torso way over to hike the leg higher",
+        "Snapping the knee violently"
+      ]
+    },
+    {
+      "name": "Front Kick",
+      "aliases": [],
+      "bodyParts": [
+        "Legs"
+      ],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "targetMuscles": [
+        "Quadriceps",
+        "Hip Flexors"
+      ],
+      "secondaryMuscles": [
+        "Rectus Abdominis",
+        "Gluteus Maximus"
+      ],
+      "primaryMovementPattern": "Hinge",
+      "category": "Free Weights",
+      "difficulty": "Intermediate",
+      "mechanics": "Compound",
+      "trackingType": "WEIGHT_REPS",
+      "instructions": [
+        "Hold light dumbbells at your sides or rack, drive one leg forward into an extended front kick, and lower for 3 full seconds.",
+        "Complete 10 controlled kicks on right and left legs."
+      ],
+      "formCues": [
+        "Keep standing leg tall with soft knee",
+        "Lift from hip flexors and quads without leaning back",
+        "Control the full 3-second descent"
+      ],
+      "commonMistakes": [
+        "Rounding torso backward at peak kick",
+        "Letting the working foot slam down"
+      ]
+    },
+    {
+      "name": "Adductor Lunge",
+      "aliases": [],
+      "bodyParts": [
+        "Legs"
+      ],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "targetMuscles": [
+        "Adductors",
+        "Quadriceps",
+        "Gluteus Maximus"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings"
+      ],
+      "primaryMovementPattern": "Lunge",
+      "category": "Free Weights",
+      "difficulty": "Intermediate",
+      "mechanics": "Compound",
+      "trackingType": "WEIGHT_REPS",
+      "instructions": [
+        "Step wide laterally holding dumbbells, sit back into the working hip while keeping the trailing leg straight, and lower for 3 counts.",
+        "Drive powerfully back to standing and complete 10 reps per side."
+      ],
+      "formCues": [
+        "Keep trailing leg straight and foot flat",
+        "Hinge hips back so knee stays behind toes",
+        "Stretch inner thigh cleanly on the 3-second lower"
+      ],
+      "commonMistakes": [
+        "Rolling onto the inside edge of the trailing foot",
+        "Caving the bent knee inward"
+      ]
+    },
+    {
+      "name": "Cross Reach",
+      "aliases": [
+        "Single-Leg Dumbbell Cross Reach"
+      ],
+      "bodyParts": [
+        "Legs",
+        "Core"
+      ],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "targetMuscles": [
+        "Hamstrings",
+        "Gluteus Maximus"
+      ],
+      "secondaryMuscles": [
+        "Erector Spinae",
+        "Obliques"
+      ],
+      "primaryMovementPattern": "Hinge",
+      "category": "Free Weights",
+      "difficulty": "Intermediate",
+      "mechanics": "Compound",
+      "trackingType": "WEIGHT_REPS",
+      "instructions": [
+        "Balance on one leg holding a dumbbell in the opposite hand and hinge slowly for 3 seconds to reach toward the planted foot.",
+        "Stand tall squeezing your glute; complete 10 reps per leg."
+      ],
+      "formCues": [
+        "Keep spine flat and back leg extended behind you",
+        "Feel the stretch through the standing hamstring",
+        "Keep hips square to the floor"
+      ],
+      "commonMistakes": [
+        "Rounding lower back to reach lower",
+        "Twisting hips open"
+      ]
+    },
+    {
+      "name": "TT Plus",
+      "aliases": [],
+      "bodyParts": [
+        "Legs"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "targetMuscles": [
+        "Gluteus Medius",
+        "Quadriceps",
+        "Hamstrings"
+      ],
+      "secondaryMuscles": [
+        "Core"
+      ],
+      "primaryMovementPattern": "Lunge",
+      "category": "Bodyweight",
+      "difficulty": "Intermediate",
+      "mechanics": "Compound",
+      "trackingType": "BODYWEIGHT_REPS",
+      "instructions": [
+        "Balance on one leg and trace a controlled 'T' / multi-angle hip hinge and reach pattern with a 3-second eccentric.",
+        "Perform 10 controlled reps on each leg."
+      ],
+      "formCues": [
+        "Stabilize standing ankle and hip",
+        "Move deliberately across each plane",
+        "Avoid touching raised foot down between reps"
+      ],
+      "commonMistakes": [
+        "Rushing through the balance transitions",
+        "Collapsing the standing arch"
+      ]
+    },
+    {
+      "name": "Bridge Kick",
+      "aliases": [
+        "Single-Leg Weighted Glute Bridge Kick"
+      ],
+      "bodyParts": [
+        "Legs"
+      ],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "targetMuscles": [
+        "Gluteus Maximus",
+        "Hamstrings"
+      ],
+      "secondaryMuscles": [
+        "Core"
+      ],
+      "primaryMovementPattern": "Hinge",
+      "category": "Free Weights",
+      "difficulty": "Intermediate",
+      "mechanics": "Compound",
+      "trackingType": "WEIGHT_REPS",
+      "instructions": [
+        "Set up in a glute bridge with a dumbbell resting across your hips and one leg extended.",
+        "Drive hips high, hold briefly, and lower hips/leg under a 3-second eccentric for 10 reps per side."
+      ],
+      "formCues": [
+        "Press through the planted heel",
+        "Keep pelvis level without dropping the raised hip",
+        "Squeeze glute hard at top"
+      ],
+      "commonMistakes": [
+        "Hyperextending lower back instead of extending hip",
+        "Letting the dumbbell slide"
+      ]
+    },
+    {
+      "name": "Hip Flexor Split",
+      "aliases": [],
+      "bodyParts": [
+        "Legs",
+        "Mobility"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "targetMuscles": [
+        "Hip Flexors",
+        "Quadriceps",
+        "Hamstrings"
+      ],
+      "secondaryMuscles": [
+        "Gluteus Maximus"
+      ],
+      "primaryMovementPattern": "Lunge",
+      "category": "Bodyweight",
+      "difficulty": "Intermediate",
+      "mechanics": "Compound",
+      "trackingType": "BODYWEIGHT_REPS",
+      "instructions": [
+        "Lower carefully into an active eccentric split / deep runner's lunge stretch for 3 counts, then press gently back up.",
+        "Use hands on the floor or blocks as needed for controlled range."
+      ],
+      "formCues": [
+        "Keep hips squared forward",
+        "Lower smoothly for 3 counts without bouncing",
+        "Breathe through the hip flexor stretch"
+      ],
+      "commonMistakes": [
+        "Forcing depth beyond control",
+        "Letting front knee drift past ankle"
+      ]
+    },
+    {
+      "name": "Calf Dog",
+      "aliases": [
+        "Downward Dog Single-Leg Calf Raise"
+      ],
+      "bodyParts": [
+        "Legs"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "targetMuscles": [
+        "Gastrocnemius",
+        "Soleus"
+      ],
+      "secondaryMuscles": [
+        "Shoulders",
+        "Hamstrings"
+      ],
+      "primaryMovementPattern": "Isolation",
+      "category": "Bodyweight",
+      "difficulty": "Beginner",
+      "mechanics": "Isolation",
+      "trackingType": "BODYWEIGHT_REPS",
+      "instructions": [
+        "Assume a Downward Dog position with one foot hooked behind the working ankle.",
+        "Press high onto the ball of the working foot, then lower the heel toward the floor for a 3-second eccentric; 10 reps per side."
+      ],
+      "formCues": [
+        "Keep working knee straight to target gastrocnemius",
+        "Pause at peak calf contraction",
+        "Take full 3 seconds lowering heel"
+      ],
+      "commonMistakes": [
+        "Bending the working knee",
+        "Bouncing at the bottom"
+      ]
+    },
+    {
+      "name": "Fly Push-Up",
+      "aliases": [],
+      "bodyParts": [
+        "Chest",
+        "Shoulders"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "targetMuscles": [
+        "Pectoralis Major",
+        "Anterior Deltoid"
+      ],
+      "secondaryMuscles": [
+        "Triceps Brachii",
+        "Rectus Abdominis"
+      ],
+      "primaryMovementPattern": "Horizontal Push",
+      "category": "Bodyweight",
+      "difficulty": "Intermediate",
+      "mechanics": "Compound",
+      "trackingType": "BODYWEIGHT_REPS",
+      "instructions": [
+        "Start in a wide-hand push-up plank and lower with a 3-second eccentric while shifting weight toward one hand.",
+        "Press explosively back to center, then alternate sides or keep hands wide with deep chest stretch."
+      ],
+      "formCues": [
+        "Brace core to prevent lower-back sag",
+        "Keep elbows angled roughly 45 degrees",
+        "Use a full 3-second negative descent"
+      ],
+      "commonMistakes": [
+        "Flaring elbows straight out to 90 degrees",
+        "Dropping hips before chest reaches floor"
+      ]
+    },
+    {
+      "name": "V Pull-Up",
+      "aliases": [],
+      "bodyParts": [
+        "Back",
+        "Arms"
+      ],
+      "equipment": [
+        "Pull-Up Bar"
+      ],
+      "targetMuscles": [
+        "Latissimus Dorsi",
+        "Rhomboids"
+      ],
+      "secondaryMuscles": [
+        "Biceps Brachii",
+        "Rear Deltoid"
+      ],
+      "primaryMovementPattern": "Vertical Pull",
+      "category": "Bodyweight",
+      "difficulty": "Advanced",
+      "mechanics": "Compound",
+      "trackingType": "BODYWEIGHT_REPS",
+      "instructions": [
+        "Hang from a pull-up bar with a medium-wide overhand grip and pull your chest toward one hand.",
+        "Lower along the diagonal for 3 seconds back to dead hang, then pull toward the opposite hand on the next rep."
+      ],
+      "formCues": [
+        "Lead with the chest toward each hand",
+        "Control the 3-second eccentric down to full extension",
+        "Keep ribs tucked and legs steady"
+      ],
+      "commonMistakes": [
+        "Kipping or swinging legs for momentum",
+        "Shortening the bottom range of motion"
+      ]
+    },
+    {
+      "name": "Upright Hammer Pull",
+      "aliases": [
+        "Neutral-Grip Dumbbell Upright Row"
+      ],
+      "bodyParts": [
+        "Shoulders",
+        "Back"
+      ],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "targetMuscles": [
+        "Lateral Deltoid",
+        "Upper Trapezius"
+      ],
+      "secondaryMuscles": [
+        "Biceps Brachii",
+        "Brachioradialis"
+      ],
+      "primaryMovementPattern": "Vertical Pull",
+      "category": "Free Weights",
+      "difficulty": "Intermediate",
+      "mechanics": "Compound",
+      "trackingType": "WEIGHT_REPS",
+      "instructions": [
+        "Stand tall holding dumbbells at your sides with palms facing each other in a hammer grip.",
+        "Pull elbows up and slightly out to shoulder height, then lower for a controlled 3-second eccentric."
+      ],
+      "formCues": [
+        "Keep wrists neutral throughout the pull",
+        "Lead with elbows rather than hands",
+        "Pause briefly at shoulder level before lowering slowly"
+      ],
+      "commonMistakes": [
+        "Shrugging shoulders into ears",
+        "Swinging torso backward to heave weights up"
+      ]
+    },
+    {
+      "name": "Lateral / Anterior Raise",
+      "aliases": [
+        "Alternating Lateral and Front Raise"
+      ],
+      "bodyParts": [
+        "Shoulders"
+      ],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "targetMuscles": [
+        "Lateral Deltoid",
+        "Anterior Deltoid"
+      ],
+      "secondaryMuscles": [
+        "Upper Trapezius",
+        "Serratus Anterior"
+      ],
+      "primaryMovementPattern": "Isolation",
+      "category": "Free Weights",
+      "difficulty": "Beginner",
+      "mechanics": "Isolation",
+      "trackingType": "WEIGHT_REPS",
+      "instructions": [
+        "Stand tall with dumbbells at your sides and raise one arm laterally while raising the other forward, or alternate lateral and front raises.",
+        "Lower the dumbbells under a slow 3-second eccentric count without swinging."
+      ],
+      "formCues": [
+        "Keep a soft bend in both elbows",
+        "Stop at shoulder height without shrugging",
+        "Control the lowering phase"
+      ],
+      "commonMistakes": [
+        "Using hip momentum to swing weights",
+        "Lifting above shoulder line with flared ribs"
+      ]
+    },
+    {
+      "name": "Flip Flop Combo",
+      "aliases": [],
+      "bodyParts": [
+        "Arms"
+      ],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "targetMuscles": [
+        "Biceps Brachii",
+        "Brachioradialis"
+      ],
+      "secondaryMuscles": [
+        "Brachialis",
+        "Forearm Flexors"
+      ],
+      "primaryMovementPattern": "Isolation",
+      "category": "Free Weights",
+      "difficulty": "Intermediate",
+      "mechanics": "Isolation",
+      "trackingType": "WEIGHT_REPS",
+      "instructions": [
+        "Curl dumbbells up in one grip (supinated or hammer), rotate wrists at the top, and lower for 3 seconds in the opposite grip.",
+        "Keep elbows pinned at your sides through every transition."
+      ],
+      "formCues": [
+        "Pin elbows beside ribs without drifting forward",
+        "Complete the top rotation smoothly",
+        "Resist gravity on the 3-second negative"
+      ],
+      "commonMistakes": [
+        "Swinging hips to start the curl",
+        "Rushing the pronated lowering phase"
+      ]
+    },
+    {
+      "name": "Kneeling Preacher Curl",
+      "aliases": [
+        "Tall-Kneeling Dumbbell Preacher Curl"
+      ],
+      "bodyParts": [
+        "Arms"
+      ],
+      "equipment": [
+        "Dumbbell"
+      ],
+      "targetMuscles": [
+        "Biceps Brachii"
+      ],
+      "secondaryMuscles": [
+        "Brachialis",
+        "Core"
+      ],
+      "primaryMovementPattern": "Isolation",
+      "category": "Free Weights",
+      "difficulty": "Intermediate",
+      "mechanics": "Isolation",
+      "trackingType": "WEIGHT_REPS",
+      "instructions": [
+        "Kneel tall with glutes and abs engaged, holding dumbbells slightly in front of your torso.",
+        "Curl smoothly to shoulder height without elbows drifting back, then lower for 3 full counts."
+      ],
+      "formCues": [
+        "Squeeze glutes so hips cannot sway",
+        "Keep elbows anchored slightly ahead of the torso",
+        "Lower all the way with control"
+      ],
+      "commonMistakes": [
+        "Arching lower back during heavy reps",
+        "Dropping weights rapidly at the bottom"
+      ]
+    },
+    {
+      "name": "Eccentric Upper Burnout",
+      "aliases": [
+        "Military Push-Ups / Wide Pull-Ups Burnout"
+      ],
+      "bodyParts": [
+        "Full Body",
+        "Chest",
+        "Back"
+      ],
+      "equipment": [
+        "Pull-Up Bar",
+        "Bodyweight"
+      ],
+      "targetMuscles": [
+        "Pectoralis Major",
+        "Latissimus Dorsi",
+        "Triceps Brachii"
+      ],
+      "secondaryMuscles": [
+        "Biceps Brachii",
+        "Core"
+      ],
+      "primaryMovementPattern": "Horizontal Push",
+      "category": "Bodyweight",
+      "difficulty": "Advanced",
+      "mechanics": "Compound",
+      "trackingType": "BODYWEIGHT_REPS",
+      "instructions": [
+        "Perform rapid-transition pairs of Military Push-Ups and Wide Pull-Ups without resting between moves.",
+        "Follow the video burnout cadence: 1 push-up, 1 pull-up, 2 push-ups, 2 pull-ups, 2 push-ups, 2 pull-ups."
+      ],
+      "formCues": [
+        "Transition immediately between floor and bar",
+        "Maintain crisp form despite fatigue",
+        "Complete all 10 total reps cleanly"
+      ],
+      "commonMistakes": [
+        "Pausing for long rests between push-ups and pull-ups",
+        "Half-repping the pull-ups"
+      ]
+    }
+  ],
+  "routines": [
+    {
+      "refKey": "express-30-accelerator",
+      "name": "Express 30: Accelerator",
+      "description": "Metabolic cardio conditioning escalating from moderate plyo drills to fast-paced burnout sets.",
+      "category": "Cardio",
+      "trackingMode": "GUIDED",
+      "targetDurationMinutes": 30,
+      "exercises": []
+    },
+    {
+      "refKey": "express-30-bodyweight-circuit",
+      "name": "Express 30: Bodyweight Circuit",
+      "description": "Zero-equipment military-inspired full-body bodyweight conditioning circuit.",
+      "category": "Full Body",
+      "trackingMode": "GUIDED",
+      "targetDurationMinutes": 30,
+      "exercises": []
+    },
+    {
+      "refKey": "express-30-yoga-flow",
+      "name": "Express 30: Yoga Flow",
+      "description": "Compact 30-minute power vinyasa flow improving flexibility, balance, and active recovery.",
+      "category": "Mobility",
+      "trackingMode": "GUIDED",
+      "targetDurationMinutes": 30,
+      "exercises": []
+    },
+    {
+      "refKey": "express-30-weighted-cardio",
+      "name": "Express 30: Weighted Cardio",
+      "description": "Weighted cardio intervals using a single light dumbbell to elevate heart rate and core stability.",
+      "category": "Cardio",
+      "trackingMode": "GUIDED",
+      "targetDurationMinutes": 30,
+      "exercises": []
+    },
+    {
+      "refKey": "express-30-isometric-stability",
+      "name": "Express 30: Isometric Stability",
+      "description": "30-minute isometric stabilization holds alternating plank, side plank, and single-leg balance postures.",
+      "category": "Core",
+      "trackingMode": "GUIDED",
+      "targetDurationMinutes": 30,
+      "exercises": []
+    },
+    {
+      "refKey": "express-30-agility",
+      "name": "Express 30: Agility Drills",
+      "description": "30-minute footwork, precision agility, and explosive lateral speed drills.",
+      "category": "Cardio",
+      "trackingMode": "GUIDED",
+      "targetDurationMinutes": 30,
+      "exercises": []
+    },
+    {
+      "refKey": "express-30-dynamic-mobility",
+      "name": "Express 30: Dynamic Mobility",
+      "description": "Active recovery combining dynamic stretching, core activation, and joint mobility.",
+      "category": "Mobility",
+      "trackingMode": "GUIDED",
+      "targetDurationMinutes": 30,
+      "exercises": []
+    },
+    {
+      "refKey": "express-30-pilates-core",
+      "name": "Express 30: Pilates Core",
+      "description": "Athletic mat Pilates focused on deep core bracing, pelvic stability, and posture.",
+      "category": "Core",
+      "trackingMode": "GUIDED",
+      "targetDurationMinutes": 30,
+      "exercises": []
+    },
+    {
+      "refKey": "express-30-3-speed-plyo",
+      "name": "Express 30: 3-Speed Plyo",
+      "description": "3-level escalating plyometric leg workout (20s basic, 20s intermediate, 20s max intensity).",
+      "category": "Lower Body",
+      "trackingMode": "GUIDED",
+      "targetDurationMinutes": 30,
+      "exercises": []
+    },
+    {
+      "refKey": "express-30-combat-conditioning",
+      "name": "Express 30: Combat Conditioning",
+      "description": "Mixed martial arts conditioning pairing striking combinations with sprawl and plyo bursts.",
+      "category": "Cardio",
+      "trackingMode": "GUIDED",
+      "targetDurationMinutes": 30,
+      "exercises": []
+    },
+    {
+      "refKey": "express-30-upper-burnout",
+      "name": "Express 30: Upper Burnout",
+      "description": "30-minute upper-body burnout pairing 9 heavy 10-rep resistance lifts directly into 30-second max-rep bodyweight/light-weight supersets plus a 2:15 Burnout.",
+      "category": "Upper Body",
+      "trackingMode": "STRENGTH",
+      "exercises": [
+        {
+          "exerciseName": "Renegade Row",
+          "note": "Heavy plank rows (10 reps) straight into Pull-Ups.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 30,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10
+            }
+          ],
+          "groupKey": "inc-1",
+          "groupName": "Superset 1: Renegade Row / Pull-Up",
+          "betweenExerciseRestSeconds": 0
+        },
+        {
+          "exerciseName": "Pull-Up",
+          "note": "Max reps in 30 seconds immediately after Renegade Row.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 30,
+          "sets": [
+            {
+              "setType": "FAILURE",
+              "reps": 10
+            }
+          ],
+          "groupKey": "inc-1",
+          "groupName": "Superset 1: Renegade Row / Pull-Up",
+          "betweenExerciseRestSeconds": 0
+        },
+        {
+          "exerciseName": "Floor Dumbbell Fly",
+          "note": "Heavy floor flys (10 reps) straight into Push-Ups.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 30,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10
+            }
+          ],
+          "groupKey": "inc-2",
+          "groupName": "Superset 2: Floor Fly / Push-Up",
+          "betweenExerciseRestSeconds": 0
+        },
+        {
+          "exerciseName": "Push-Up",
+          "note": "Max reps in 30 seconds immediately after Floor Flys.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 30,
+          "sets": [
+            {
+              "setType": "FAILURE",
+              "reps": 15
+            }
+          ],
+          "groupKey": "inc-2",
+          "groupName": "Superset 2: Floor Fly / Push-Up",
+          "betweenExerciseRestSeconds": 0
+        },
+        {
+          "exerciseName": "Rocket Launcher Row",
+          "note": "Heavy split-stance bent rows (10 reps) straight into Chin-Ups.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 30,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10
+            }
+          ],
+          "groupKey": "inc-3",
+          "groupName": "Superset 3: Rocket Row / Chin-Up",
+          "betweenExerciseRestSeconds": 0
+        },
+        {
+          "exerciseName": "Chin-Up",
+          "note": "Max reps in 30 seconds immediately after Rocket Launcher Row.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 30,
+          "sets": [
+            {
+              "setType": "FAILURE",
+              "reps": 10
+            }
+          ],
+          "groupKey": "inc-3",
+          "groupName": "Superset 3: Rocket Row / Chin-Up",
+          "betweenExerciseRestSeconds": 0
+        },
+        {
+          "exerciseName": "A Press",
+          "note": "A-shaped overhead presses (10 reps) straight into Military Push-Ups.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 30,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10
+            }
+          ],
+          "groupKey": "inc-4",
+          "groupName": "Superset 4: A Press / Military Push-Up",
+          "betweenExerciseRestSeconds": 0
+        },
+        {
+          "exerciseName": "Close-Grip Push-Up",
+          "note": "Military Push-Ups to failure in 30 seconds.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 30,
+          "sets": [
+            {
+              "setType": "FAILURE",
+              "reps": 12
+            }
+          ],
+          "groupKey": "inc-4",
+          "groupName": "Superset 4: A Press / Military Push-Up",
+          "betweenExerciseRestSeconds": 0
+        },
+        {
+          "exerciseName": "Monkey Pump",
+          "note": "8 reps of row-clean-press shoulder sequence straight into Pike Press.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 30,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 8
+            }
+          ],
+          "groupKey": "inc-5",
+          "groupName": "Superset 5: Monkey Pump / Pike Press",
+          "betweenExerciseRestSeconds": 0
+        },
+        {
+          "exerciseName": "Pike Push-Up",
+          "note": "Pike Press to failure in 30 seconds.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 30,
+          "sets": [
+            {
+              "setType": "FAILURE",
+              "reps": 10
+            }
+          ],
+          "groupKey": "inc-5",
+          "groupName": "Superset 5: Monkey Pump / Pike Press",
+          "betweenExerciseRestSeconds": 0
+        },
+        {
+          "exerciseName": "Pterodactyl Fly",
+          "note": "10 rear-delt flys straight into Flipper burnout.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 30,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10
+            }
+          ],
+          "groupKey": "inc-6",
+          "groupName": "Superset 6: Pterodactyl Fly / Flipper",
+          "betweenExerciseRestSeconds": 0
+        },
+        {
+          "exerciseName": "Flipper",
+          "note": "Rapid side-to-side plank flips to failure for 30 seconds.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 30,
+          "sets": [
+            {
+              "setType": "FAILURE",
+              "reps": 15
+            }
+          ],
+          "groupKey": "inc-6",
+          "groupName": "Superset 6: Pterodactyl Fly / Flipper",
+          "betweenExerciseRestSeconds": 0
+        },
+        {
+          "exerciseName": "Popeye Hammer Curl",
+          "note": "Heavy cross-body hammer curls (10 reps) straight into Kneeler Curls.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 30,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10
+            }
+          ],
+          "groupKey": "inc-7",
+          "groupName": "Superset 7: Popeye Hammer / Kneeler Curl",
+          "betweenExerciseRestSeconds": 0
+        },
+        {
+          "exerciseName": "Kneeling Dumbbell Curl",
+          "note": "Kneeler Curls with light dumbbells to failure for 30 seconds.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 30,
+          "sets": [
+            {
+              "setType": "FAILURE",
+              "reps": 15
+            }
+          ],
+          "groupKey": "inc-7",
+          "groupName": "Superset 7: Popeye Hammer / Kneeler Curl",
+          "betweenExerciseRestSeconds": 0
+        },
+        {
+          "exerciseName": "Hail to the Chief",
+          "note": "Overhead salute tricep extensions (10 reps) straight into Skyfer.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 30,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10
+            }
+          ],
+          "groupKey": "inc-8",
+          "groupName": "Superset 8: Hail to the Chief / Skyfer",
+          "betweenExerciseRestSeconds": 0
+        },
+        {
+          "exerciseName": "Tricep Skyfer",
+          "note": "Hollow-body tricep skullcrushers to failure for 30 seconds.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 30,
+          "sets": [
+            {
+              "setType": "FAILURE",
+              "reps": 12
+            }
+          ],
+          "groupKey": "inc-8",
+          "groupName": "Superset 8: Hail to the Chief / Skyfer",
+          "betweenExerciseRestSeconds": 0
+        },
+        {
+          "exerciseName": "Arm and Hammer",
+          "note": "Alternating hammer curl into Arnold press (10 reps) straight into Kickbacks.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 30,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10
+            }
+          ],
+          "groupKey": "inc-9",
+          "groupName": "Superset 9: Arm & Hammer / Kickback",
+          "betweenExerciseRestSeconds": 0
+        },
+        {
+          "exerciseName": "Rocket Launcher Kickback",
+          "note": "Rapid tricep kickbacks to failure for 30 seconds.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 30,
+          "sets": [
+            {
+              "setType": "FAILURE",
+              "reps": 12
+            }
+          ],
+          "groupKey": "inc-9",
+          "groupName": "Superset 9: Arm & Hammer / Kickback",
+          "betweenExerciseRestSeconds": 0
+        },
+        {
+          "exerciseName": "Upper Body Burnout",
+          "note": "2:15 final plank, Sphinx plank, and push-up finisher.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 0,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "durationSeconds": 135
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "refKey": "express-30-decelerator",
+      "name": "Express 30: Decelerator",
+      "description": "Multi-directional jump and landing control training eccentric deceleration and joint resilience.",
+      "category": "Full Body",
+      "trackingMode": "GUIDED",
+      "targetDurationMinutes": 30,
+      "exercises": []
+    },
+    {
+      "refKey": "express-30-eccentric-lower",
+      "name": "Express 30: Eccentric Lower",
+      "description": "13-move time-under-tension lower-body strength workout using 3-second eccentric negatives across three 3-move Trisets and a final 4-move Circuit.",
+      "category": "Lower Body",
+      "trackingMode": "STRENGTH",
+      "exercises": [
+        {
+          "exerciseName": "Dumbbell Squat",
+          "note": "3-second lower into deep squat, 1-second explosive stand.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 30,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 12
+            }
+          ],
+          "groupKey": "el-1",
+          "groupName": "Group 1: Squat / Lunge / Sumo",
+          "betweenExerciseRestSeconds": 0
+        },
+        {
+          "exerciseName": "Dumbbell Walking Lunge",
+          "note": "5 reps per leg (10 total) with 3-second eccentric drop.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 30,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 12
+            }
+          ],
+          "groupKey": "el-1",
+          "groupName": "Group 1: Squat / Lunge / Sumo",
+          "betweenExerciseRestSeconds": 0
+        },
+        {
+          "exerciseName": "Weighted Sumo Squat",
+          "note": "Wide stance, toes slightly out — 3-second eccentric descent.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 30,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 12
+            }
+          ],
+          "groupKey": "el-1",
+          "groupName": "Group 1: Squat / Lunge / Sumo",
+          "betweenExerciseRestSeconds": 0
+        },
+        {
+          "exerciseName": "Weighted Pistol Squat",
+          "note": "Hold light dumbbells for counterbalance — 10 reps per leg, 3-second lower.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 30,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 12
+            }
+          ],
+          "groupKey": "el-2",
+          "groupName": "Group 2: Pistol / Side Kick / Front Kick",
+          "betweenExerciseRestSeconds": 0
+        },
+        {
+          "exerciseName": "Side Kick",
+          "note": "10 controlled eccentric side kicks per leg.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 30,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 12
+            }
+          ],
+          "groupKey": "el-2",
+          "groupName": "Group 2: Pistol / Side Kick / Front Kick",
+          "betweenExerciseRestSeconds": 0
+        },
+        {
+          "exerciseName": "Front Kick",
+          "note": "10 controlled weighted front kicks per leg with 3-second lower.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 30,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 12
+            }
+          ],
+          "groupKey": "el-2",
+          "groupName": "Group 2: Pistol / Side Kick / Front Kick",
+          "betweenExerciseRestSeconds": 0
+        },
+        {
+          "exerciseName": "Dumbbell Bulgarian Split Squat",
+          "note": "Albanian Squat — 3-second eccentric lower per leg (10 reps each).",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 30,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 12
+            }
+          ],
+          "groupKey": "el-3",
+          "groupName": "Group 3: Albanian / Adductor / Cross Reach",
+          "betweenExerciseRestSeconds": 0
+        },
+        {
+          "exerciseName": "Adductor Lunge",
+          "note": "Lateral inner-thigh lunge — 10 reps per side, 3-second eccentric.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 30,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 12
+            }
+          ],
+          "groupKey": "el-3",
+          "groupName": "Group 3: Albanian / Adductor / Cross Reach",
+          "betweenExerciseRestSeconds": 0
+        },
+        {
+          "exerciseName": "Cross Reach",
+          "note": "Single-leg RDL cross reach — 10 reps per side, 3-second hinge.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 30,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 12
+            }
+          ],
+          "groupKey": "el-3",
+          "groupName": "Group 3: Albanian / Adductor / Cross Reach",
+          "betweenExerciseRestSeconds": 0
+        },
+        {
+          "exerciseName": "TT Plus",
+          "note": "Single-leg balance 'T' reach — 10 reps per leg, 3-second lower.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 0,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 12
+            }
+          ],
+          "groupKey": "el-4",
+          "groupName": "Group 4: Posterior & Calf 4-Move Circuit",
+          "betweenExerciseRestSeconds": 0
+        },
+        {
+          "exerciseName": "Bridge Kick",
+          "note": "Weighted single-leg glute bridge kick — 10 reps per leg, 3-second lower.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 0,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 12
+            }
+          ],
+          "groupKey": "el-4",
+          "groupName": "Group 4: Posterior & Calf 4-Move Circuit",
+          "betweenExerciseRestSeconds": 0
+        },
+        {
+          "exerciseName": "Hip Flexor Split",
+          "note": "Seated/L-sit leg lift — 10 reps per leg, 3-second controlled lower.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 0,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 12
+            }
+          ],
+          "groupKey": "el-4",
+          "groupName": "Group 4: Posterior & Calf 4-Move Circuit",
+          "betweenExerciseRestSeconds": 0
+        },
+        {
+          "exerciseName": "Calf Dog",
+          "note": "Single-leg downward-dog calf raise — 10 reps per leg, 3-second heel drop.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 0,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 12
+            }
+          ],
+          "groupKey": "el-4",
+          "groupName": "Group 4: Posterior & Calf 4-Move Circuit",
+          "betweenExerciseRestSeconds": 0
+        }
+      ]
+    },
+    {
+      "refKey": "express-30-eccentric-upper",
+      "name": "Express 30: Eccentric Upper",
+      "description": "19-move time-under-tension upper-body hypertrophy workout across five 3-move Trisets, a 4-move Arms Circuit (3-second eccentric / 1-second concentric), and a final Burnout.",
+      "category": "Upper Body",
+      "trackingMode": "STRENGTH",
+      "exercises": [
+        {
+          "exerciseName": "Push-Up",
+          "note": "3-second eccentric lower, 1-second explosive press.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 30,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 12
+            }
+          ],
+          "groupKey": "eu-1",
+          "groupName": "Group 1: Push-Up / Pull-Up / Press",
+          "betweenExerciseRestSeconds": 0
+        },
+        {
+          "exerciseName": "Pull-Up",
+          "note": "Standard overhand pull-up — 3-second slow eccentric lower.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 30,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 12
+            }
+          ],
+          "groupKey": "eu-1",
+          "groupName": "Group 1: Push-Up / Pull-Up / Press",
+          "betweenExerciseRestSeconds": 0
+        },
+        {
+          "exerciseName": "Dumbbell Shoulder Press",
+          "note": "Military Press — press in 1 second, lower for 3 seconds.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 30,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 12
+            }
+          ],
+          "groupKey": "eu-1",
+          "groupName": "Group 1: Push-Up / Pull-Up / Press",
+          "betweenExerciseRestSeconds": 0
+        },
+        {
+          "exerciseName": "Close-Grip Push-Up",
+          "note": "Military Push-Ups — elbows tucked close to ribs, 3-second negative.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 30,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 12
+            }
+          ],
+          "groupKey": "eu-2",
+          "groupName": "Group 2: Military Push-Up / Chin-Up / Swimmer's Press",
+          "betweenExerciseRestSeconds": 0
+        },
+        {
+          "exerciseName": "Chin-Up",
+          "note": "Underhand chin-ups — 3-second controlled eccentric lower.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 30,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 12
+            }
+          ],
+          "groupKey": "eu-2",
+          "groupName": "Group 2: Military Push-Up / Chin-Up / Swimmer's Press",
+          "betweenExerciseRestSeconds": 0
+        },
+        {
+          "exerciseName": "Swimmer's Press",
+          "note": "Deep Swimmer's Press — curl, rotate, press overhead, and lower for 3 seconds.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 30,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 12
+            }
+          ],
+          "groupKey": "eu-2",
+          "groupName": "Group 2: Military Push-Up / Chin-Up / Swimmer's Press",
+          "betweenExerciseRestSeconds": 0
+        },
+        {
+          "exerciseName": "Fly Push-Up",
+          "note": "Alternate extending one arm wide into a fly during the 3-second lower.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 30,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 12
+            }
+          ],
+          "groupKey": "eu-3",
+          "groupName": "Group 3: Fly Push-Up / V Pull-Up / Upright Hammer Pull",
+          "betweenExerciseRestSeconds": 0
+        },
+        {
+          "exerciseName": "V Pull-Up",
+          "note": "Pull diagonally toward each hand in a V pattern — 3-second negative.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 30,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 12
+            }
+          ],
+          "groupKey": "eu-3",
+          "groupName": "Group 3: Fly Push-Up / V Pull-Up / Upright Hammer Pull",
+          "betweenExerciseRestSeconds": 0
+        },
+        {
+          "exerciseName": "Upright Hammer Pull",
+          "note": "Neutral-grip upright pull to upper chest — 3-second controlled lower.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 30,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 12
+            }
+          ],
+          "groupKey": "eu-3",
+          "groupName": "Group 3: Fly Push-Up / V Pull-Up / Upright Hammer Pull",
+          "betweenExerciseRestSeconds": 0
+        },
+        {
+          "exerciseName": "Staggered Push-Up",
+          "note": "Offset hand position (switch lead hand halfway) — 3-second eccentric lower.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 30,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 12
+            }
+          ],
+          "groupKey": "eu-4",
+          "groupName": "Group 4: Staggered Push-Up / Rocket Row / Lateral Raise",
+          "betweenExerciseRestSeconds": 0
+        },
+        {
+          "exerciseName": "Rocket Launcher Row",
+          "note": "Split-stance bent row — pull cleanly and lower for 3 seconds.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 30,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 12
+            }
+          ],
+          "groupKey": "eu-4",
+          "groupName": "Group 4: Staggered Push-Up / Rocket Row / Lateral Raise",
+          "betweenExerciseRestSeconds": 0
+        },
+        {
+          "exerciseName": "Lateral / Anterior Raise",
+          "note": "Alternate lateral and front raises (12 total reps) with a 3-second descent.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 30,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 16
+            }
+          ],
+          "groupKey": "eu-4",
+          "groupName": "Group 4: Staggered Push-Up / Rocket Row / Lateral Raise",
+          "betweenExerciseRestSeconds": 0
+        },
+        {
+          "exerciseName": "Plyometric Push-up",
+          "note": "Explosive plyo push-up — land softly and lower for 3 seconds.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 30,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 12
+            }
+          ],
+          "groupKey": "eu-5",
+          "groupName": "Group 5: Plyo Push-Up / Vaulter Pull-Up / Pterodactyl Fly",
+          "betweenExerciseRestSeconds": 0
+        },
+        {
+          "exerciseName": "Vaulter Pull-Up",
+          "note": "Mixed-grip vaulter pull-up (switch grip halfway) — 3-second negative.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 30,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 12
+            }
+          ],
+          "groupKey": "eu-5",
+          "groupName": "Group 5: Plyo Push-Up / Vaulter Pull-Up / Pterodactyl Fly",
+          "betweenExerciseRestSeconds": 0
+        },
+        {
+          "exerciseName": "Pterodactyl Fly",
+          "note": "Bent-over rear-delt fly with elbows softly bent — 3-second lower.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 30,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 12
+            }
+          ],
+          "groupKey": "eu-5",
+          "groupName": "Group 5: Plyo Push-Up / Vaulter Pull-Up / Pterodactyl Fly",
+          "betweenExerciseRestSeconds": 0
+        },
+        {
+          "exerciseName": "Rocket Launcher Kickback",
+          "note": "Split-stance tricep kickback — squeeze peak, 3-second return.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 30,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 12
+            }
+          ],
+          "groupKey": "eu-6",
+          "groupName": "Group 6: Arms 4-Move Circuit",
+          "betweenExerciseRestSeconds": 0
+        },
+        {
+          "exerciseName": "Flip Flop Combo",
+          "note": "Hammer curl up, rotate palms up at top, and lower for 3 seconds.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 30,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 12
+            }
+          ],
+          "groupKey": "eu-6",
+          "groupName": "Group 6: Arms 4-Move Circuit",
+          "betweenExerciseRestSeconds": 0
+        },
+        {
+          "exerciseName": "Tricep Skyfer",
+          "note": "Hollow-body floor skullcrusher — 3-second eccentric lower toward forehead.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 30,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 12
+            }
+          ],
+          "groupKey": "eu-6",
+          "groupName": "Group 6: Arms 4-Move Circuit",
+          "betweenExerciseRestSeconds": 0
+        },
+        {
+          "exerciseName": "Kneeling Preacher Curl",
+          "note": "Tall-kneeling curls keeping upper arms fixed — 3-second eccentric lower.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 30,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 12
+            }
+          ],
+          "groupKey": "eu-6",
+          "groupName": "Group 6: Arms 4-Move Circuit",
+          "betweenExerciseRestSeconds": 0
+        },
+        {
+          "exerciseName": "Eccentric Upper Burnout",
+          "note": "Final 1-1, 2-2, 2-2 cadence Military Push-Ups & Wide Pull-Ups to failure.",
+          "weightUnit": "lbs",
+          "restTimerSeconds": 0,
+          "sets": [
+            {
+              "setType": "FAILURE",
+              "reps": 10
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "programs": [
+    {
+      "name": "Express 30: Lean",
+      "description": "13-week 30-minute conditioning and core-sculpting Express 30 calendar prioritizing cardio intervals, Pilates Core, and yoga recovery.",
+      "structureType": "MULTI_WEEK_SCHEDULE",
+      "phaseBlocks": [
+        {
+          "blockName": "Block 1: Lean Conditioning (Weeks 1-3)",
+          "repeatWeeks": 3,
+          "weekDays": [
+            {
+              "dayOffset": 0,
+              "routineRef": "express-30-accelerator",
+              "fallbackTitle": "Express 30: Accelerator",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 1,
+              "routineRef": "express-30-bodyweight-circuit",
+              "fallbackTitle": "Express 30: Bodyweight Circuit",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 2,
+              "routineRef": "express-30-yoga-flow",
+              "fallbackTitle": "Express 30: Yoga Flow",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 3,
+              "routineRef": "express-30-weighted-cardio",
+              "fallbackTitle": "Express 30: Weighted Cardio",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 4,
+              "routineRef": "express-30-isometric-stability",
+              "fallbackTitle": "Express 30: Isometric Stability",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 5,
+              "routineRef": "express-30-agility",
+              "fallbackTitle": "Express 30: Agility Drills",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 6,
+              "routineRef": "express-30-dynamic-mobility",
+              "fallbackTitle": "Express 30: Dynamic Mobility",
+              "isRestDay": false,
+              "notes": "Active recovery or rest"
+            }
+          ]
+        },
+        {
+          "blockName": "Week 4: Transition",
+          "repeatWeeks": 1,
+          "weekDays": [
+            {
+              "dayOffset": 0,
+              "routineRef": "express-30-isometric-stability",
+              "fallbackTitle": "Express 30: Isometric Stability",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 1,
+              "routineRef": "express-30-dynamic-mobility",
+              "fallbackTitle": "Express 30: Dynamic Mobility",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 2,
+              "routineRef": "express-30-accelerator",
+              "fallbackTitle": "Express 30: Accelerator",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 3,
+              "routineRef": "express-30-pilates-core",
+              "fallbackTitle": "Express 30: Pilates Core",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 4,
+              "routineRef": "express-30-agility",
+              "fallbackTitle": "Express 30: Agility Drills",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 5,
+              "routineRef": "express-30-yoga-flow",
+              "fallbackTitle": "Express 30: Yoga Flow",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 6,
+              "isRestDay": true,
+              "fallbackTitle": "Rest or Dynamic Mobility"
+            }
+          ]
+        },
+        {
+          "blockName": "Block 2: Lean Tone (Weeks 5-7)",
+          "repeatWeeks": 3,
+          "weekDays": [
+            {
+              "dayOffset": 0,
+              "routineRef": "express-30-3-speed-plyo",
+              "fallbackTitle": "Express 30: 3-Speed Plyo",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 1,
+              "routineRef": "express-30-bodyweight-circuit",
+              "fallbackTitle": "Express 30: Bodyweight Circuit",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 2,
+              "routineRef": "express-30-yoga-flow",
+              "fallbackTitle": "Express 30: Yoga Flow",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 3,
+              "routineRef": "express-30-combat-conditioning",
+              "fallbackTitle": "Express 30: Combat Conditioning",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 4,
+              "routineRef": "express-30-upper-burnout",
+              "fallbackTitle": "Express 30: Upper Burnout",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 5,
+              "routineRef": "express-30-weighted-cardio",
+              "fallbackTitle": "Express 30: Weighted Cardio",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 6,
+              "routineRef": "express-30-dynamic-mobility",
+              "fallbackTitle": "Express 30: Dynamic Mobility",
+              "isRestDay": false,
+              "notes": "Active recovery or rest"
+            }
+          ]
+        },
+        {
+          "blockName": "Week 8: Transition",
+          "repeatWeeks": 1,
+          "weekDays": [
+            {
+              "dayOffset": 0,
+              "routineRef": "express-30-isometric-stability",
+              "fallbackTitle": "Express 30: Isometric Stability",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 1,
+              "routineRef": "express-30-dynamic-mobility",
+              "fallbackTitle": "Express 30: Dynamic Mobility",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 2,
+              "routineRef": "express-30-accelerator",
+              "fallbackTitle": "Express 30: Accelerator",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 3,
+              "routineRef": "express-30-pilates-core",
+              "fallbackTitle": "Express 30: Pilates Core",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 4,
+              "routineRef": "express-30-agility",
+              "fallbackTitle": "Express 30: Agility Drills",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 5,
+              "routineRef": "express-30-yoga-flow",
+              "fallbackTitle": "Express 30: Yoga Flow",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 6,
+              "isRestDay": true,
+              "fallbackTitle": "Rest or Dynamic Mobility"
+            }
+          ]
+        },
+        {
+          "blockName": "Block 3 — Week 9",
+          "repeatWeeks": 1,
+          "weekDays": [
+            {
+              "dayOffset": 0,
+              "routineRef": "express-30-decelerator",
+              "fallbackTitle": "Express 30: Decelerator",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 1,
+              "routineRef": "express-30-combat-conditioning",
+              "fallbackTitle": "Express 30: Combat Conditioning",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 2,
+              "routineRef": "express-30-eccentric-lower",
+              "fallbackTitle": "Express 30: Eccentric Lower",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 3,
+              "routineRef": "express-30-yoga-flow",
+              "fallbackTitle": "Express 30: Yoga Flow",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 4,
+              "routineRef": "express-30-3-speed-plyo",
+              "fallbackTitle": "Express 30: 3-Speed Plyo",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 5,
+              "routineRef": "express-30-eccentric-upper",
+              "fallbackTitle": "Express 30: Eccentric Upper",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 6,
+              "routineRef": "express-30-dynamic-mobility",
+              "fallbackTitle": "Express 30: Dynamic Mobility",
+              "isRestDay": false,
+              "notes": "Active recovery or rest"
+            }
+          ]
+        },
+        {
+          "blockName": "Block 3 — Week 10",
+          "repeatWeeks": 1,
+          "weekDays": [
+            {
+              "dayOffset": 0,
+              "routineRef": "express-30-combat-conditioning",
+              "fallbackTitle": "Express 30: Combat Conditioning",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 1,
+              "routineRef": "express-30-decelerator",
+              "fallbackTitle": "Express 30: Decelerator",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 2,
+              "routineRef": "express-30-3-speed-plyo",
+              "fallbackTitle": "Express 30: 3-Speed Plyo",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 3,
+              "routineRef": "express-30-pilates-core",
+              "fallbackTitle": "Express 30: Pilates Core",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 4,
+              "routineRef": "express-30-decelerator",
+              "fallbackTitle": "Express 30: Decelerator",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 5,
+              "routineRef": "express-30-weighted-cardio",
+              "fallbackTitle": "Express 30: Weighted Cardio",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 6,
+              "routineRef": "express-30-dynamic-mobility",
+              "fallbackTitle": "Express 30: Dynamic Mobility",
+              "isRestDay": false,
+              "notes": "Active recovery or rest"
+            }
+          ]
+        },
+        {
+          "blockName": "Block 3 — Week 11",
+          "repeatWeeks": 1,
+          "weekDays": [
+            {
+              "dayOffset": 0,
+              "routineRef": "express-30-decelerator",
+              "fallbackTitle": "Express 30: Decelerator",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 1,
+              "routineRef": "express-30-combat-conditioning",
+              "fallbackTitle": "Express 30: Combat Conditioning",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 2,
+              "routineRef": "express-30-eccentric-lower",
+              "fallbackTitle": "Express 30: Eccentric Lower",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 3,
+              "routineRef": "express-30-yoga-flow",
+              "fallbackTitle": "Express 30: Yoga Flow",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 4,
+              "routineRef": "express-30-3-speed-plyo",
+              "fallbackTitle": "Express 30: 3-Speed Plyo",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 5,
+              "routineRef": "express-30-eccentric-upper",
+              "fallbackTitle": "Express 30: Eccentric Upper",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 6,
+              "routineRef": "express-30-dynamic-mobility",
+              "fallbackTitle": "Express 30: Dynamic Mobility",
+              "isRestDay": false,
+              "notes": "Active recovery or rest"
+            }
+          ]
+        },
+        {
+          "blockName": "Block 3 — Week 12",
+          "repeatWeeks": 1,
+          "weekDays": [
+            {
+              "dayOffset": 0,
+              "routineRef": "express-30-combat-conditioning",
+              "fallbackTitle": "Express 30: Combat Conditioning",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 1,
+              "routineRef": "express-30-decelerator",
+              "fallbackTitle": "Express 30: Decelerator",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 2,
+              "routineRef": "express-30-3-speed-plyo",
+              "fallbackTitle": "Express 30: 3-Speed Plyo",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 3,
+              "routineRef": "express-30-pilates-core",
+              "fallbackTitle": "Express 30: Pilates Core",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 4,
+              "routineRef": "express-30-decelerator",
+              "fallbackTitle": "Express 30: Decelerator",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 5,
+              "routineRef": "express-30-weighted-cardio",
+              "fallbackTitle": "Express 30: Weighted Cardio",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 6,
+              "routineRef": "express-30-dynamic-mobility",
+              "fallbackTitle": "Express 30: Dynamic Mobility",
+              "isRestDay": false,
+              "notes": "Active recovery or rest"
+            }
+          ]
+        },
+        {
+          "blockName": "Week 13: Final Conditioning Week",
+          "repeatWeeks": 1,
+          "weekDays": [
+            {
+              "dayOffset": 0,
+              "routineRef": "express-30-isometric-stability",
+              "fallbackTitle": "Express 30: Isometric Stability",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 1,
+              "routineRef": "express-30-accelerator",
+              "fallbackTitle": "Express 30: Accelerator",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 2,
+              "routineRef": "express-30-pilates-core",
+              "fallbackTitle": "Express 30: Pilates Core",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 3,
+              "routineRef": "express-30-yoga-flow",
+              "fallbackTitle": "Express 30: Yoga Flow",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 4,
+              "routineRef": "express-30-dynamic-mobility",
+              "fallbackTitle": "Express 30: Dynamic Mobility",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 5,
+              "isRestDay": true,
+              "fallbackTitle": "Rest or Dynamic Mobility"
+            },
+            {
+              "dayOffset": 6,
+              "isRestDay": true,
+              "fallbackTitle": "Final Fit Test & Rest"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
