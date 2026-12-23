@@ -120,24 +120,29 @@
       <li>Workouts, sets, reps, weights, durations, distances, routines, and workout program enrollments.</li>
       <li>Daily challenge progress, custom habit templates, hydration logs, and recovery periods.</li>
       <li>Optional profile details (display name, avatar image, birth date, biological sex, height, goal weight, and training goal).</li>
-      <li>Body weight logs, body fat percentage logs, tape and skinfold caliper measurements, baseline fitness assessments, journal reflections, and progress photos.</li>
+      <li>Body weight logs, body fat percentage logs, tape and skinfold caliper measurements, baseline fitness assessments, journal reflections, and progress photos (including photos captured with our optional in-app guided camera).</li>
     </ul>
+    <p><strong>Camera Permission (Optional, On-Device Only):</strong> Another Phase requests Android's <code>CAMERA</code> permission solely when you choose to take an in-app guided progress photo. Live camera previews and captured images stay strictly on your device in app-private storage, with optional pose alignment guides and overlays computed locally; camera frames and photos are never automatically uploaded, shared, or accessible to zehro.</p>
+    <p><strong>Biometric &amp; Device Credential Privacy Vault (Optional Pro Feature, On-Device Only):</strong> If you enable the Privacy Vault for Progress Photos or the Daily Journal inside <strong>Settings → Privacy &amp; Security</strong>, Another Phase uses Android's system <code>BiometricPrompt</code> (fingerprint, face, or your existing device PIN, pattern, or password) solely on-device before displaying protected entries. Biometric verification is handled exclusively by the Android operating system; Another Phase never accesses, stores, or transmits biometric templates, raw biometric data, or custom PINs. Privacy Vault settings (<code>privacy_vault_settings.preferences_pb</code>) remain strictly on your device and are excluded from cloud backups and <code>.apbackup</code> archives.</p>
     <p>zehro does not have access to this local database or any files stored in your device's private app directory.</p>
 
     <h2>2. Android Health Connect Integration (Optional, On-Device Only)</h2>
     <p>If you choose to connect Android Health Connect inside <strong>Settings → Health Connect</strong>, Another Phase requests only the foreground permissions corresponding to the toggles you enable:</p>
     <ul>
-      <li><strong>Workouts (Free — Write):</strong> <code>ExerciseSession</code>, <code>Distance</code>, and <code>TotalCaloriesBurned</code> to export completed Another Phase workouts to Health Connect.</li>
+      <li><strong>Workouts (Free — Write; Pro — Read Import):</strong> <code>ExerciseSession</code>, <code>Distance</code>, and <code>TotalCaloriesBurned</code> to export completed Another Phase workouts to Health Connect and (for Pro) optionally import workouts logged by companion apps or wearables.</li>
       <li><strong>Body Weight (Pro — Read &amp; Write):</strong> <code>Weight</code> to import smart-scale weigh-ins and export weigh-ins logged in Another Phase.</li>
       <li><strong>Body Fat % (Pro — Read &amp; Write):</strong> <code>BodyFat</code> to import smart-scale body fat readings and export body composition check-ins.</li>
       <li><strong>Hydration (Pro — Read &amp; Write):</strong> <code>Hydration</code> to merge external water intake without double-counting and export water logged in Another Phase.</li>
+      <li><strong>Daily Steps (Pro — Read):</strong> <code>Steps</code> to import deduplicated daily step counts into Steps History and auto-complete Challenge step goals.</li>
+      <li><strong>Sleep Duration (Pro — Read):</strong> <code>SleepSession</code> to import merged nightly sleep duration and bedtime/wake windows into Sleep History and auto-complete Challenge sleep targets.</li>
     </ul>
-    <p><strong>Health Connect Limited Use Disclosure:</strong> Another Phase reads and writes Health Connect data strictly on your device while the app is in the foreground. The use of information received from Health Connect will adhere to the <a href="https://support.google.com/googleplay/android-developer/answer/9888170" rel="noopener noreferrer">Google Play Health Connect Permissions Policy</a>, including the Limited Use requirements. Health Connect data is never transmitted to developer servers, never used for advertising, and never sold or shared with third parties.</p>
+    <p><strong>Health Connect Limited Use Disclosure:</strong> Another Phase reads and writes Health Connect data strictly on your device while the app is in the foreground (with up to a 30-day lookback window; no background or >30-day history permissions are requested). The use of information received from Health Connect will adhere to the <a href="https://support.google.com/googleplay/android-developer/answer/9888170" rel="noopener noreferrer">Google Play Health Connect Permissions Policy</a>, including the Limited Use requirements. Health Connect data is never transmitted to developer servers, never used for advertising, and never sold or shared with third parties.</p>
 
-    <h2>3. Optional Backups (Local &amp; Google Drive AppData)</h2>
+    <h2>3. Optional Backups &amp; User-Initiated Exports</h2>
     <ul>
       <li><strong>Local Encrypted Backups (<code>.apbackup</code>):</strong> You can export a full-app archive to a location you choose via Android's Storage Access Framework, optionally protected with an AES-256-GCM passphrase that you control.</li>
       <li><strong>Google Drive Auto-Backup (Optional):</strong> If you sign in with Google and enable Drive Auto-Backup, Another Phase uses the restricted <code>https://www.googleapis.com/auth/drive.appdata</code> scope. Archives are uploaded directly from your device to your own hidden Google Drive AppData folder (Another Phase cannot view or access any other files in your Google Drive). zehro never receives your Google OAuth tokens, Drive files, or backup passphrases.</li>
+      <li><strong>Phase Reports, Recap Cards &amp; Photo Timelapses:</strong> PDF/PNG Phase Reports, shareable PNG Recap cards, and on-device encoded H.264 MP4 photo timelapses are generated strictly on-device and exported only when you tap Save or Share (writing to your device's <code>Pictures/Another Phase</code> or <code>Movies/Another Phase</code> media library via Android <code>MediaStore</code>, or to a destination you select via the system Share Sheet / Storage Access Framework).</li>
     </ul>
 
     <h2>4. Google Play Billing</h2>
