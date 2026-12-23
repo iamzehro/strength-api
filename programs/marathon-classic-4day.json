@@ -1,0 +1,459 @@
+{
+  "format": "strength.bundle",
+  "schemaVersion": 1,
+  "exercises": [],
+  "routines": [
+    {
+      "refKey": "mar-4d-easy",
+      "name": "Marathon Classic: Easy Aerobic Run",
+      "description": "Conversational Zone 2 aerobic run (RPE 4-5) building weekly volume safely without taxing recovery before long runs.",
+      "category": "Cardio",
+      "trackingMode": "GUIDED",
+      "targetDurationMinutes": 50,
+      "exercises": []
+    },
+    {
+      "refKey": "mar-4d-pace",
+      "name": "Marathon Classic: Midweek Pace Run",
+      "description": "Midweek aerobic or goal marathon-pace run (8-16 km / 5-10 mi, RPE 5.5-6.5) locking in sustainable race rhythm.",
+      "category": "Cardio",
+      "trackingMode": "GUIDED",
+      "targetDurationMinutes": 72,
+      "exercises": []
+    },
+    {
+      "refKey": "mar-4d-long-base",
+      "name": "Marathon Classic: Long Run (Base W1-W8)",
+      "description": "Gradual weekend endurance run building from 10 km (6.2 mi) to 22.5 km (14 mi) at relaxed conversational Zone 2 pace.",
+      "category": "Cardio",
+      "trackingMode": "GUIDED",
+      "targetDurationMinutes": 115,
+      "exercises": []
+    },
+    {
+      "refKey": "mar-4d-long-peak",
+      "name": "Marathon Classic: Long Run (Peak 24-32 km)",
+      "description": "Peak marathon long run scaling from 24 km (15 mi) to 32 km (20 mi) at easy conversational effort with race-day hydration and nutrition practice.",
+      "category": "Cardio",
+      "trackingMode": "GUIDED",
+      "targetDurationMinutes": 185,
+      "exercises": []
+    },
+    {
+      "refKey": "mar-4d-race-day",
+      "name": "Marathon Classic: Marathon Race Day",
+      "description": "Full 42.2 km (26.2 mi) Marathon finish. Start controlled, hydrate at every station, and trust your 18-week aerobic base.",
+      "category": "Cardio",
+      "trackingMode": "GUIDED",
+      "targetDurationMinutes": 245,
+      "exercises": []
+    }
+  ],
+  "programs": [
+    {
+      "name": "Marathon Classic Finisher (4-Day)",
+      "description": "18-week 4-day/week classic Marathon finisher plan with three midweek easy/marathon-pace runs, regular recovery cutbacks, and weekend long runs peaking at 32 km (20 mi) before a 3-week taper.",
+      "structureType": "MULTI_WEEK_SCHEDULE",
+      "phaseBlocks": [
+        {
+          "blockName": "Block 1: Aerobic Foundation (Weeks 1-4)",
+          "repeatWeeks": 4,
+          "weekDays": [
+            {
+              "dayOffset": 0,
+              "isRestDay": true,
+              "fallbackTitle": "Rest / Strength Day",
+              "notes": "Full rest or parallel upper/core strength work."
+            },
+            {
+              "dayOffset": 1,
+              "routineRef": "mar-4d-easy",
+              "fallbackTitle": "Easy Aerobic Run",
+              "isRestDay": false,
+              "notes": "5 km (3.1 mi) relaxed Zone 2 (RPE 4-5)."
+            },
+            {
+              "dayOffset": 2,
+              "routineRef": "mar-4d-pace",
+              "fallbackTitle": "Midweek Steady Run",
+              "isRestDay": false,
+              "notes": "8 km (5.0 mi) comfortable aerobic pace (RPE 5-6)."
+            },
+            {
+              "dayOffset": 3,
+              "isRestDay": true,
+              "fallbackTitle": "Rest / Cross-Train",
+              "notes": "Optional 30m mobility, easy cycling, or rest."
+            },
+            {
+              "dayOffset": 4,
+              "routineRef": "mar-4d-easy",
+              "fallbackTitle": "Easy Aerobic Run",
+              "isRestDay": false,
+              "notes": "5 km (3.1 mi) conversational Zone 2."
+            },
+            {
+              "dayOffset": 5,
+              "isRestDay": true,
+              "fallbackTitle": "Rest Day",
+              "notes": "Recovery day before weekend long run."
+            },
+            {
+              "dayOffset": 6,
+              "routineRef": "mar-4d-long-base",
+              "fallbackTitle": "Weekend Long Run",
+              "isRestDay": false,
+              "notes": "10 km (6.2 mi) easy conversational endurance (RPE 5)."
+            }
+          ],
+          "dayOverrides": {
+            "9": {
+              "dayOffset": 9,
+              "routineRef": "mar-4d-pace",
+              "fallbackTitle": "Midweek Steady Run",
+              "isRestDay": false,
+              "notes": "8 km (5.0 mi) with middle 3 km (1.9 mi) @ goal marathon pace."
+            },
+            "13": {
+              "dayOffset": 13,
+              "routineRef": "mar-4d-long-base",
+              "fallbackTitle": "Weekend Long Run",
+              "isRestDay": false,
+              "notes": "11 km (7.0 mi) easy Zone 2."
+            },
+            "16": {
+              "dayOffset": 16,
+              "routineRef": "mar-4d-pace",
+              "fallbackTitle": "Midweek Marathon-Pace Run",
+              "isRestDay": false,
+              "notes": "9.5 km (6.0 mi) with middle 5 km (3.1 mi) @ goal marathon pace."
+            },
+            "20": {
+              "dayOffset": 20,
+              "routineRef": "mar-4d-long-base",
+              "fallbackTitle": "Weekend Long Run",
+              "isRestDay": false,
+              "notes": "13 km (8.0 mi) conversational Zone 2."
+            },
+            "27": {
+              "dayOffset": 27,
+              "routineRef": "mar-4d-long-base",
+              "fallbackTitle": "Cutback Long Run",
+              "isRestDay": false,
+              "notes": "Cutback week: 11 km (7.0 mi) relaxed recovery long run."
+            }
+          }
+        },
+        {
+          "blockName": "Block 2: Endurance Build (Weeks 5-9)",
+          "repeatWeeks": 5,
+          "weekDays": [
+            {
+              "dayOffset": 0,
+              "isRestDay": true,
+              "fallbackTitle": "Rest / Strength Day",
+              "notes": "Full rest or light parallel strength."
+            },
+            {
+              "dayOffset": 1,
+              "routineRef": "mar-4d-easy",
+              "fallbackTitle": "Easy Aerobic Run",
+              "isRestDay": false,
+              "notes": "6.5 km (4.0 mi) conversational Zone 2."
+            },
+            {
+              "dayOffset": 2,
+              "routineRef": "mar-4d-pace",
+              "fallbackTitle": "Midweek Marathon-Pace Run",
+              "isRestDay": false,
+              "notes": "11 km (7.0 mi): 2 km easy + 7 km (4.3 mi) @ goal marathon pace + cool-down."
+            },
+            {
+              "dayOffset": 3,
+              "isRestDay": true,
+              "fallbackTitle": "Rest / Cross-Train",
+              "notes": "Optional gentle mobility or cycling."
+            },
+            {
+              "dayOffset": 4,
+              "routineRef": "mar-4d-easy",
+              "fallbackTitle": "Easy Aerobic Run",
+              "isRestDay": false,
+              "notes": "6.5 km (4.0 mi) easy Zone 2 + 4x20s strides."
+            },
+            {
+              "dayOffset": 5,
+              "isRestDay": true,
+              "fallbackTitle": "Rest Day",
+              "notes": "Recovery day before weekend long run."
+            },
+            {
+              "dayOffset": 6,
+              "routineRef": "mar-4d-long-base",
+              "fallbackTitle": "Weekend Long Run",
+              "isRestDay": false,
+              "notes": "14.5 km (9.0 mi) relaxed Zone 2 endurance."
+            }
+          ],
+          "dayOverrides": {
+            "13": {
+              "dayOffset": 13,
+              "routineRef": "mar-4d-long-base",
+              "fallbackTitle": "Weekend Long Run",
+              "isRestDay": false,
+              "notes": "16 km (10.0 mi) steady Zone 2 — test race hydration."
+            },
+            "16": {
+              "dayOffset": 16,
+              "routineRef": "mar-4d-pace",
+              "fallbackTitle": "Midweek Marathon-Pace Run",
+              "isRestDay": false,
+              "notes": "13 km (8.0 mi): 2 km easy + 9 km (5.6 mi) @ goal marathon pace + cool-down."
+            },
+            "20": {
+              "dayOffset": 20,
+              "routineRef": "mar-4d-long-base",
+              "fallbackTitle": "Weekend Long Run",
+              "isRestDay": false,
+              "notes": "19.5 km (12.0 mi) conversational Zone 2."
+            },
+            "27": {
+              "dayOffset": 27,
+              "routineRef": "mar-4d-long-base",
+              "fallbackTitle": "Cutback Long Run",
+              "isRestDay": false,
+              "notes": "Cutback week: 14.5 km (9.0 mi) relaxed recovery long run."
+            },
+            "30": {
+              "dayOffset": 30,
+              "routineRef": "mar-4d-pace",
+              "fallbackTitle": "Midweek Marathon-Pace Run",
+              "isRestDay": false,
+              "notes": "14.5 km (9.0 mi): 2 km easy + 10.5 km (6.5 mi) @ goal marathon pace + cool-down."
+            },
+            "34": {
+              "dayOffset": 34,
+              "routineRef": "mar-4d-long-base",
+              "fallbackTitle": "22.5 km Long Run",
+              "isRestDay": false,
+              "notes": "22.5 km (14.0 mi) easy Zone 2 — practice carbs every 35m."
+            }
+          }
+        },
+        {
+          "blockName": "Block 3: Peak Endurance & 32 km Build (Weeks 10-15)",
+          "repeatWeeks": 6,
+          "weekDays": [
+            {
+              "dayOffset": 0,
+              "isRestDay": true,
+              "fallbackTitle": "Rest / Strength Day",
+              "notes": "Full rest or light core/mobility."
+            },
+            {
+              "dayOffset": 1,
+              "routineRef": "mar-4d-easy",
+              "fallbackTitle": "Easy Aerobic Run",
+              "isRestDay": false,
+              "notes": "8 km (5.0 mi) conversational Zone 2."
+            },
+            {
+              "dayOffset": 2,
+              "routineRef": "mar-4d-pace",
+              "fallbackTitle": "Peak Marathon-Pace Run",
+              "isRestDay": false,
+              "notes": "14.5 km (9.0 mi): 2 km easy + 10.5 km (6.5 mi) @ goal marathon pace + cool-down."
+            },
+            {
+              "dayOffset": 3,
+              "isRestDay": true,
+              "fallbackTitle": "Rest / Cross-Train",
+              "notes": "Optional gentle mobility."
+            },
+            {
+              "dayOffset": 4,
+              "routineRef": "mar-4d-easy",
+              "fallbackTitle": "Easy Aerobic Run",
+              "isRestDay": false,
+              "notes": "8 km (5.0 mi) Zone 2 + 4x20s smooth strides."
+            },
+            {
+              "dayOffset": 5,
+              "isRestDay": true,
+              "fallbackTitle": "Rest Day",
+              "notes": "Recovery day before weekend long run."
+            },
+            {
+              "dayOffset": 6,
+              "routineRef": "mar-4d-long-peak",
+              "fallbackTitle": "Peak Long Run",
+              "isRestDay": false,
+              "notes": "24 km (15.0 mi) conversational Zone 2."
+            }
+          ],
+          "dayOverrides": {
+            "9": {
+              "dayOffset": 9,
+              "routineRef": "mar-4d-pace",
+              "fallbackTitle": "16 km Marathon-Pace Run",
+              "isRestDay": false,
+              "notes": "16 km (10.0 mi): 2 km easy + 12 km (7.5 mi) @ goal marathon pace + cool-down."
+            },
+            "13": {
+              "dayOffset": 13,
+              "routineRef": "mar-4d-long-peak",
+              "fallbackTitle": "26 km Long Run",
+              "isRestDay": false,
+              "notes": "26 km (16.0 mi) easy Zone 2 endurance."
+            },
+            "20": {
+              "dayOffset": 20,
+              "routineRef": "mar-4d-long-base",
+              "fallbackTitle": "Cutback Long Run",
+              "isRestDay": false,
+              "notes": "Cutback week: 19.5 km (12.0 mi) relaxed recovery long run."
+            },
+            "23": {
+              "dayOffset": 23,
+              "routineRef": "mar-4d-pace",
+              "fallbackTitle": "16 km Marathon-Pace Run",
+              "isRestDay": false,
+              "notes": "16 km (10.0 mi): 2 km easy + 12 km (7.5 mi) @ goal marathon pace + cool-down."
+            },
+            "27": {
+              "dayOffset": 27,
+              "routineRef": "mar-4d-long-peak",
+              "fallbackTitle": "29 km Long Run",
+              "isRestDay": false,
+              "notes": "29 km (18.0 mi) conversational Zone 2 — rehearse full race nutrition."
+            },
+            "34": {
+              "dayOffset": 34,
+              "routineRef": "mar-4d-long-base",
+              "fallbackTitle": "Cutback Long Run",
+              "isRestDay": false,
+              "notes": "Cutback week: 22.5 km (14.0 mi) relaxed recovery long run."
+            },
+            "41": {
+              "dayOffset": 41,
+              "routineRef": "mar-4d-long-peak",
+              "fallbackTitle": "Peak 32 km Long Run",
+              "isRestDay": false,
+              "notes": "Peak Long Run: 32 km (20.0 mi) steady Zone 2 with final 5 km (3.1 mi) @ goal marathon effort."
+            }
+          }
+        },
+        {
+          "blockName": "Block 4: 3-Week Marathon Taper & Race Day (Weeks 16-18)",
+          "repeatWeeks": 3,
+          "weekDays": [
+            {
+              "dayOffset": 0,
+              "isRestDay": true,
+              "fallbackTitle": "Rest / Mobility Day",
+              "notes": "Full rest and sleep priority."
+            },
+            {
+              "dayOffset": 1,
+              "routineRef": "mar-4d-easy",
+              "fallbackTitle": "Taper Easy Run",
+              "isRestDay": false,
+              "notes": "Taper week 1: 8 km (5.0 mi) relaxed Zone 2."
+            },
+            {
+              "dayOffset": 2,
+              "routineRef": "mar-4d-pace",
+              "fallbackTitle": "Taper Marathon-Pace Run",
+              "isRestDay": false,
+              "notes": "Taper week 1: 11 km (7.0 mi) with middle 6.5 km (4.0 mi) @ goal marathon pace."
+            },
+            {
+              "dayOffset": 3,
+              "isRestDay": true,
+              "fallbackTitle": "Rest Day",
+              "notes": "Full recovery day."
+            },
+            {
+              "dayOffset": 4,
+              "routineRef": "mar-4d-easy",
+              "fallbackTitle": "Taper Easy Run + Strides",
+              "isRestDay": false,
+              "notes": "Taper week 1: 6.5 km (4.0 mi) easy Zone 2 + 4x20s strides."
+            },
+            {
+              "dayOffset": 5,
+              "isRestDay": true,
+              "fallbackTitle": "Rest Day",
+              "notes": "Recovery day."
+            },
+            {
+              "dayOffset": 6,
+              "routineRef": "mar-4d-long-base",
+              "fallbackTitle": "Taper Long Run",
+              "isRestDay": false,
+              "notes": "Taper week 1: 21 km (13.0 mi) relaxed conversational pace."
+            }
+          ],
+          "dayOverrides": {
+            "8": {
+              "dayOffset": 8,
+              "routineRef": "mar-4d-easy",
+              "fallbackTitle": "Taper Easy Run",
+              "isRestDay": false,
+              "notes": "Taper week 2: 6.5 km (4.0 mi) very easy aerobic."
+            },
+            "9": {
+              "dayOffset": 9,
+              "routineRef": "mar-4d-pace",
+              "fallbackTitle": "Taper Pace Tune-Up",
+              "isRestDay": false,
+              "notes": "Taper week 2: 8 km (5.0 mi) with middle 5 km (3.1 mi) @ goal marathon pace."
+            },
+            "11": {
+              "dayOffset": 11,
+              "routineRef": "mar-4d-easy",
+              "fallbackTitle": "Taper Easy Run",
+              "isRestDay": false,
+              "notes": "Taper week 2: 5 km (3.1 mi) relaxed Zone 2."
+            },
+            "13": {
+              "dayOffset": 13,
+              "routineRef": "mar-4d-long-base",
+              "fallbackTitle": "Taper Final Long Run",
+              "isRestDay": false,
+              "notes": "Taper week 2: 13 km (8.0 mi) easy conversational run."
+            },
+            "15": {
+              "dayOffset": 15,
+              "routineRef": "mar-4d-easy",
+              "fallbackTitle": "Race-Week Easy Run",
+              "isRestDay": false,
+              "notes": "Race week: 5 km (3.1 mi) very easy conversational run."
+            },
+            "16": {
+              "dayOffset": 16,
+              "routineRef": "mar-4d-pace",
+              "fallbackTitle": "Race-Week Pace Rhythm",
+              "isRestDay": false,
+              "notes": "Race week: 5 km (3.1 mi) easy with 2 km (1.2 mi) @ goal marathon pace."
+            },
+            "18": {
+              "dayOffset": 18,
+              "routineRef": "mar-4d-easy",
+              "fallbackTitle": "Pre-Race Shakeout",
+              "isRestDay": false,
+              "notes": "Race week: 3 km (2.0 mi) very easy shakeout + 3x15s relaxed strides."
+            },
+            "20": {
+              "dayOffset": 20,
+              "routineRef": "mar-4d-race-day",
+              "fallbackTitle": "Marathon Race Day",
+              "isRestDay": false,
+              "notes": "Race Day: 42.2 km (26.2 mi) — stay calm at the start, fuel early and often, and bring it home strong!"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

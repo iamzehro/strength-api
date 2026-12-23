@@ -1,0 +1,285 @@
+{
+  "format": "strength.bundle",
+  "schemaVersion": 1,
+  "exercises": [],
+  "routines": [
+    {
+      "refKey": "5k-5d-vo2max",
+      "name": "5K Performance: VO2max Track Repeats",
+      "description": "12 min easy warm-up + dynamic drills, structured VO2max intervals (400m-1200m @ 3K-5K effort, RPE 8.5-9) with controlled jog recoveries, and 10 min cool-down.",
+      "category": "Cardio",
+      "trackingMode": "GUIDED",
+      "targetDurationMinutes": 48,
+      "exercises": []
+    },
+    {
+      "refKey": "5k-5d-recovery",
+      "name": "5K Performance: Easy Recovery Run",
+      "description": "Short, gentle Zone 1-2 recovery jog (RPE 3-4) to flush legs and add aerobic volume without muscular stress.",
+      "category": "Cardio",
+      "trackingMode": "GUIDED",
+      "targetDurationMinutes": 35,
+      "exercises": []
+    },
+    {
+      "refKey": "5k-5d-tempo",
+      "name": "5K Performance: Threshold Tempo / Cruise",
+      "description": "10 min warm-up, continuous lactate threshold tempo or 1000m cruise repeats (RPE 7.5-8) with brief 60s jog rests, and 10 min cool-down.",
+      "category": "Cardio",
+      "trackingMode": "GUIDED",
+      "targetDurationMinutes": 45,
+      "exercises": []
+    },
+    {
+      "refKey": "5k-5d-easy-strides",
+      "name": "5K Performance: Aerobic Run + Strides",
+      "description": "Steady Zone 2 aerobic run (RPE 4-5) finishing with 5-6x20s crisp, relaxed neuromuscular strides with full walk-back recoveries.",
+      "category": "Cardio",
+      "trackingMode": "GUIDED",
+      "targetDurationMinutes": 42,
+      "exercises": []
+    },
+    {
+      "refKey": "5k-5d-long-run",
+      "name": "5K Performance: Progressive Long Run",
+      "description": "Aerobic endurance long run peaking at 13 km (8 mi) at relaxed Zone 2 effort, closing steady to reinforce late-race mechanics.",
+      "category": "Cardio",
+      "trackingMode": "GUIDED",
+      "targetDurationMinutes": 62,
+      "exercises": []
+    },
+    {
+      "refKey": "5k-5d-race-day",
+      "name": "5K Performance: 5K Race Day",
+      "description": "12 min progressive warm-up + 4x20s strides, all-out disciplined 5 km (3.1 mi) race effort, and 10 min cool-down jog.",
+      "category": "Cardio",
+      "trackingMode": "GUIDED",
+      "targetDurationMinutes": 45,
+      "exercises": []
+    }
+  ],
+  "programs": [
+    {
+      "name": "5K Performance Builder (5-Day)",
+      "description": "8-week 5-day/week intermediate-to-advanced 5K sharpening program combining VO2max track work, threshold cruise intervals, aerobic strides, recovery mileage, and long runs up to 13 km (8 mi).",
+      "structureType": "MULTI_WEEK_SCHEDULE",
+      "phaseBlocks": [
+        {
+          "blockName": "Block 1: Aerobic Capacity & Speed Foundation (Weeks 1-4)",
+          "repeatWeeks": 4,
+          "weekDays": [
+            {
+              "dayOffset": 0,
+              "isRestDay": true,
+              "fallbackTitle": "Rest / Mobility Day",
+              "notes": "Full rest or parallel upper-body strength work."
+            },
+            {
+              "dayOffset": 1,
+              "routineRef": "5k-5d-vo2max",
+              "fallbackTitle": "VO2max Track Repeats",
+              "isRestDay": false,
+              "notes": "12m warm-up + 8x400m @ 3K-5K effort (90s jog rest) + 10m cool-down (~7.5 km / 4.7 mi, RPE 8-9)."
+            },
+            {
+              "dayOffset": 2,
+              "routineRef": "5k-5d-recovery",
+              "fallbackTitle": "Easy Recovery Run",
+              "isRestDay": false,
+              "notes": "5.5 km (3.5 mi) very easy conversational jog (RPE 3-4)."
+            },
+            {
+              "dayOffset": 3,
+              "routineRef": "5k-5d-tempo",
+              "fallbackTitle": "Threshold Cruise / Tempo",
+              "isRestDay": false,
+              "notes": "10m warm-up + 4x1000m @ threshold pace (60s jog rest) + 10m cool-down (~8 km / 5 mi, RPE 7-8)."
+            },
+            {
+              "dayOffset": 4,
+              "routineRef": "5k-5d-easy-strides",
+              "fallbackTitle": "Aerobic Run + Strides",
+              "isRestDay": false,
+              "notes": "6.5 km (4 mi) easy Zone 2 + 5x20s smooth strides."
+            },
+            {
+              "dayOffset": 5,
+              "isRestDay": true,
+              "fallbackTitle": "Rest / Strength Day",
+              "notes": "Full rest or light core/lower-body maintenance."
+            },
+            {
+              "dayOffset": 6,
+              "routineRef": "5k-5d-long-run",
+              "fallbackTitle": "Progressive Long Run",
+              "isRestDay": false,
+              "notes": "8 km (5 mi) relaxed Zone 2 endurance."
+            }
+          ],
+          "dayOverrides": {
+            "8": {
+              "dayOffset": 8,
+              "routineRef": "5k-5d-vo2max",
+              "fallbackTitle": "600m VO2max Repeats",
+              "isRestDay": false,
+              "notes": "12m warm-up + 6x600m @ 5K effort (90s jog rest) + 10m cool-down (~8 km / 5 mi)."
+            },
+            "13": {
+              "dayOffset": 13,
+              "routineRef": "5k-5d-long-run",
+              "fallbackTitle": "Progressive Long Run",
+              "isRestDay": false,
+              "notes": "9.5 km (6 mi) steady aerobic endurance."
+            },
+            "15": {
+              "dayOffset": 15,
+              "routineRef": "5k-5d-vo2max",
+              "fallbackTitle": "800m VO2max Repeats",
+              "isRestDay": false,
+              "notes": "12m warm-up + 5x800m @ 5K pace (90s-2m jog rest) + 10m cool-down (~8.5 km / 5.3 mi)."
+            },
+            "17": {
+              "dayOffset": 17,
+              "routineRef": "5k-5d-tempo",
+              "fallbackTitle": "Continuous Threshold Tempo",
+              "isRestDay": false,
+              "notes": "10m warm-up + 22m continuous tempo (RPE 7.5-8) + 10m cool-down (~8.5 km / 5.3 mi)."
+            },
+            "20": {
+              "dayOffset": 20,
+              "routineRef": "5k-5d-long-run",
+              "fallbackTitle": "Progressive Long Run",
+              "isRestDay": false,
+              "notes": "11 km (7 mi) easy aerobic run."
+            },
+            "22": {
+              "dayOffset": 22,
+              "routineRef": "5k-5d-vo2max",
+              "fallbackTitle": "Cutback Ladder Intervals",
+              "isRestDay": false,
+              "notes": "Cutback week: 10m warm-up + 2x(400m / 600m / 400m) smooth @ 5K effort + 10m cool-down (~6.5 km / 4 mi)."
+            },
+            "27": {
+              "dayOffset": 27,
+              "routineRef": "5k-5d-long-run",
+              "fallbackTitle": "Cutback Long Run",
+              "isRestDay": false,
+              "notes": "Cutback week: 8 km (5 mi) relaxed recovery long run."
+            }
+          }
+        },
+        {
+          "blockName": "Block 2: 5K Race-Specific Peak & Taper (Weeks 5-8)",
+          "repeatWeeks": 4,
+          "weekDays": [
+            {
+              "dayOffset": 0,
+              "isRestDay": true,
+              "fallbackTitle": "Rest / Mobility Day",
+              "notes": "Full rest or parallel upper-body strength."
+            },
+            {
+              "dayOffset": 1,
+              "routineRef": "5k-5d-vo2max",
+              "fallbackTitle": "1000m Specific Repeats",
+              "isRestDay": false,
+              "notes": "12m warm-up + 4x1000m @ goal 5K pace (2m jog rest) + 10m cool-down (~8.5 km / 5.3 mi, RPE 8.5-9)."
+            },
+            {
+              "dayOffset": 2,
+              "routineRef": "5k-5d-recovery",
+              "fallbackTitle": "Easy Recovery Run",
+              "isRestDay": false,
+              "notes": "6.5 km (4 mi) easy recovery pace (RPE 3-4)."
+            },
+            {
+              "dayOffset": 3,
+              "routineRef": "5k-5d-tempo",
+              "fallbackTitle": "Threshold Tempo Run",
+              "isRestDay": false,
+              "notes": "10m warm-up + 24m continuous tempo (RPE 8) + 10m cool-down (~9 km / 5.6 mi)."
+            },
+            {
+              "dayOffset": 4,
+              "routineRef": "5k-5d-easy-strides",
+              "fallbackTitle": "Aerobic Run + Strides",
+              "isRestDay": false,
+              "notes": "7 km (4.3 mi) easy Zone 2 + 6x20s fast relaxed strides."
+            },
+            {
+              "dayOffset": 5,
+              "isRestDay": true,
+              "fallbackTitle": "Rest Day",
+              "notes": "Full rest prior to weekend long run."
+            },
+            {
+              "dayOffset": 6,
+              "routineRef": "5k-5d-long-run",
+              "fallbackTitle": "Progressive Long Run",
+              "isRestDay": false,
+              "notes": "11 km (7 mi) steady Zone 2 long run."
+            }
+          ],
+          "dayOverrides": {
+            "8": {
+              "dayOffset": 8,
+              "routineRef": "5k-5d-vo2max",
+              "fallbackTitle": "Peak 1200m Repeats",
+              "isRestDay": false,
+              "notes": "12m warm-up + 3x1200m + 1x400m @ goal 5K pace (2m30s jog rest) + 10m cool-down (~9 km / 5.6 mi)."
+            },
+            "13": {
+              "dayOffset": 13,
+              "routineRef": "5k-5d-long-run",
+              "fallbackTitle": "Peak 13 km Long Run",
+              "isRestDay": false,
+              "notes": "Peak long run: 13 km (8 mi) comfortable Zone 2 with final 3 km (1.9 mi) steady."
+            },
+            "15": {
+              "dayOffset": 15,
+              "routineRef": "5k-5d-vo2max",
+              "fallbackTitle": "Alternating 400/800 Repeats",
+              "isRestDay": false,
+              "notes": "12m warm-up + 3x(800m @ 5K pace / 400m @ 3K pace, 2m jog rest) + 10m cool-down (~8.5 km / 5.3 mi)."
+            },
+            "20": {
+              "dayOffset": 20,
+              "routineRef": "5k-5d-long-run",
+              "fallbackTitle": "Taper Long Run",
+              "isRestDay": false,
+              "notes": "Taper begins: 9.5 km (6 mi) easy conversational run."
+            },
+            "22": {
+              "dayOffset": 22,
+              "routineRef": "5k-5d-vo2max",
+              "fallbackTitle": "Race-Week Sharpener",
+              "isRestDay": false,
+              "notes": "Taper sharpener: 10m warm-up + 5x400m @ 5K pace (90s jog rest) + 10m cool-down (~5.5 km / 3.4 mi)."
+            },
+            "24": {
+              "dayOffset": 24,
+              "routineRef": "5k-5d-recovery",
+              "fallbackTitle": "Race-Week Easy Shakeout",
+              "isRestDay": false,
+              "notes": "5 km (3.1 mi) very easy shakeout run."
+            },
+            "25": {
+              "dayOffset": 25,
+              "routineRef": "5k-5d-easy-strides",
+              "fallbackTitle": "Pre-Race Strides",
+              "isRestDay": false,
+              "notes": "3.5 km (2.2 mi) relaxed jog + 4x15s crisp strides."
+            },
+            "27": {
+              "dayOffset": 27,
+              "routineRef": "5k-5d-race-day",
+              "fallbackTitle": "5K Race Day",
+              "isRestDay": false,
+              "notes": "Race Day: 12m progressive warm-up + 5 km (3.1 mi) goal effort — lock into rhythm early, empty the tank final 1 km."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

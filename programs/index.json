@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-23T20:54:00Z",
+  "updatedAt": "2026-12-24T08:26:00Z",
   "programs": [
     {
       "id": "apex-90-classic",
@@ -835,6 +835,357 @@
       "version": 1,
       "tier": "PRO",
       "category": "Hypertrophy",
+      "featuredRank": 0
+    },
+    {
+      "id": "5k-run-walk-foundation-3day",
+      "name": "5K Run-Walk Foundation (3-Day)",
+      "description": "9-week 3-day/week beginner walk-to-run progression building safely from 60-second jog intervals to a continuous 5 km (3.1 mi) run on non-consecutive days.",
+      "file": "5k-run-walk-foundation-3day.json",
+      "series": "5K Training",
+      "variant": "3-Day Run-Walk",
+      "structureType": "MULTI_WEEK_SCHEDULE",
+      "durationWeeks": 9,
+      "daysPerWeek": 3,
+      "sessionMinutes": "30-40m",
+      "difficulty": "Beginner",
+      "equipment": [
+        "Bodyweight"
+      ],
+      "tags": [
+        "Running",
+        "5K",
+        "3-Day",
+        "Beginner"
+      ],
+      "routineCount": 4,
+      "version": 1,
+      "tier": "PRO",
+      "category": "Running & Endurance",
+      "featuredRank": 11
+    },
+    {
+      "id": "5k-speed-endurance-4day",
+      "name": "5K Speed & Endurance (4-Day)",
+      "description": "8-week 4-day/week intermediate 5K training plan pairing easy aerobic mileage, track/hill speedwork, sustained tempo runs, and progressive long runs up to 11 km (7 mi) with a Week 8 race taper.",
+      "file": "5k-speed-endurance-4day.json",
+      "series": "5K Training",
+      "variant": "4-Day Balanced",
+      "structureType": "MULTI_WEEK_SCHEDULE",
+      "durationWeeks": 8,
+      "daysPerWeek": 4,
+      "sessionMinutes": "35-55m",
+      "difficulty": "Intermediate",
+      "equipment": [
+        "Bodyweight"
+      ],
+      "tags": [
+        "Running",
+        "5K",
+        "4-Day",
+        "Speedwork"
+      ],
+      "routineCount": 5,
+      "version": 1,
+      "tier": "PRO",
+      "category": "Running & Endurance",
+      "featuredRank": 0
+    },
+    {
+      "id": "5k-performance-5day",
+      "name": "5K Performance Builder (5-Day)",
+      "description": "8-week 5-day/week intermediate-to-advanced 5K sharpening program combining VO2max track work, threshold cruise intervals, aerobic strides, recovery mileage, and long runs up to 13 km (8 mi).",
+      "file": "5k-performance-5day.json",
+      "series": "5K Training",
+      "variant": "5-Day Performance",
+      "structureType": "MULTI_WEEK_SCHEDULE",
+      "durationWeeks": 8,
+      "daysPerWeek": 5,
+      "sessionMinutes": "40-65m",
+      "difficulty": "Intermediate–Advanced",
+      "equipment": [
+        "Bodyweight"
+      ],
+      "tags": [
+        "Running",
+        "5K",
+        "5-Day",
+        "VO2max"
+      ],
+      "routineCount": 6,
+      "version": 1,
+      "tier": "PRO",
+      "category": "Running & Endurance",
+      "featuredRank": 0
+    },
+    {
+      "id": "10k-foundation-3day",
+      "name": "10K Bridge & Base (3-Day)",
+      "description": "8-week 3-day/week beginner-to-intermediate 10K bridge designed for 5K graduates. Features two non-consecutive midweek aerobic/steady runs, progressive weekend long runs, and cross-training/strength-friendly rest days.",
+      "file": "10k-foundation-3day.json",
+      "series": "10K Training",
+      "variant": "3-Day Bridge",
+      "structureType": "MULTI_WEEK_SCHEDULE",
+      "durationWeeks": 8,
+      "daysPerWeek": 3,
+      "sessionMinutes": "35-65m",
+      "difficulty": "Beginner–Intermediate",
+      "equipment": [
+        "Bodyweight"
+      ],
+      "tags": [
+        "Running",
+        "10K",
+        "3-Day",
+        "Endurance"
+      ],
+      "routineCount": 4,
+      "version": 1,
+      "tier": "PRO",
+      "category": "Running & Endurance",
+      "featuredRank": 0
+    },
+    {
+      "id": "10k-tempo-speed-4day",
+      "name": "10K Tempo & Speed (4-Day)",
+      "description": "8-week 4-day/week intermediate 10K plan balancing easy aerobic runs, 400m-1000m track intervals, progressive lactate tempo blocks, and weekend long runs peaking at 14.5 km (9 mi) with a Week 8 taper.",
+      "file": "10k-tempo-speed-4day.json",
+      "series": "10K Training",
+      "variant": "4-Day Tempo & Speed",
+      "structureType": "MULTI_WEEK_SCHEDULE",
+      "durationWeeks": 8,
+      "daysPerWeek": 4,
+      "sessionMinutes": "40-65m",
+      "difficulty": "Intermediate",
+      "equipment": [
+        "Bodyweight"
+      ],
+      "tags": [
+        "Running",
+        "10K",
+        "4-Day",
+        "Tempo"
+      ],
+      "routineCount": 5,
+      "version": 1,
+      "tier": "PRO",
+      "category": "Running & Endurance",
+      "featuredRank": 12
+    },
+    {
+      "id": "10k-performance-5day",
+      "name": "10K Performance Peak (5-Day)",
+      "description": "10-week 5-day/week intermediate-to-advanced 10K peaking plan combining lactate threshold cruise intervals, VO2max track repeats, aerobic strides, recovery runs, and long runs up to 16 km (10 mi) with a 2-week taper.",
+      "file": "10k-performance-5day.json",
+      "series": "10K Training",
+      "variant": "5-Day Performance",
+      "structureType": "MULTI_WEEK_SCHEDULE",
+      "durationWeeks": 10,
+      "daysPerWeek": 5,
+      "sessionMinutes": "45-70m",
+      "difficulty": "Intermediate–Advanced",
+      "equipment": [
+        "Bodyweight"
+      ],
+      "tags": [
+        "Running",
+        "10K",
+        "5-Day",
+        "Threshold"
+      ],
+      "routineCount": 6,
+      "version": 1,
+      "tier": "PRO",
+      "category": "Running & Endurance",
+      "featuredRank": 0
+    },
+    {
+      "id": "half-marathon-3day-quality",
+      "name": "Half Marathon 3-Run Quality (3-Day)",
+      "description": "12-week 3-day/week quality-focused Half Marathon program built around three non-consecutive key runs: track intervals, threshold/goal-pace tempo, and progressive long runs peaking at 21 km (13 mi) with a 2-week taper. Rest days note optional cross-training or parallel strength work.",
+      "file": "half-marathon-3day-quality.json",
+      "series": "Half Marathon",
+      "variant": "3-Day Quality",
+      "structureType": "MULTI_WEEK_SCHEDULE",
+      "durationWeeks": 12,
+      "daysPerWeek": 3,
+      "sessionMinutes": "45-105m",
+      "difficulty": "Intermediate",
+      "equipment": [
+        "Bodyweight"
+      ],
+      "tags": [
+        "Running",
+        "Half Marathon",
+        "3-Day",
+        "Quality"
+      ],
+      "routineCount": 5,
+      "version": 1,
+      "tier": "PRO",
+      "category": "Running & Endurance",
+      "featuredRank": 0
+    },
+    {
+      "id": "half-marathon-classic-4day",
+      "name": "Half Marathon Classic Builder (4-Day)",
+      "description": "12-week 4-day/week beginner-to-intermediate Half Marathon finisher plan featuring two midweek easy runs, a goal-pace/tempo run, regular cutback weeks, and weekend long runs peaking at 19.5 km (12 mi) before a 2-week taper.",
+      "file": "half-marathon-classic-4day.json",
+      "series": "Half Marathon",
+      "variant": "4-Day Classic",
+      "structureType": "MULTI_WEEK_SCHEDULE",
+      "durationWeeks": 12,
+      "daysPerWeek": 4,
+      "sessionMinutes": "40-115m",
+      "difficulty": "Beginner–Intermediate",
+      "equipment": [
+        "Bodyweight"
+      ],
+      "tags": [
+        "Running",
+        "Half Marathon",
+        "4-Day",
+        "Finisher"
+      ],
+      "routineCount": 5,
+      "version": 1,
+      "tier": "PRO",
+      "category": "Running & Endurance",
+      "featuredRank": 13
+    },
+    {
+      "id": "half-marathon-performance-5day",
+      "name": "Half Marathon Performance (5-Day)",
+      "description": "12-week 5-day/week intermediate-to-advanced Half Marathon performance plan featuring VO2max track/hill work, lactate threshold tempos, midweek medium-aerobic runs, recovery mileage, and long runs peaking at 24 km (15 mi) with a 2-week taper.",
+      "file": "half-marathon-performance-5day.json",
+      "series": "Half Marathon",
+      "variant": "5-Day Performance",
+      "structureType": "MULTI_WEEK_SCHEDULE",
+      "durationWeeks": 12,
+      "daysPerWeek": 5,
+      "sessionMinutes": "45-120m",
+      "difficulty": "Intermediate–Advanced",
+      "equipment": [
+        "Bodyweight"
+      ],
+      "tags": [
+        "Running",
+        "Half Marathon",
+        "5-Day",
+        "Threshold"
+      ],
+      "routineCount": 7,
+      "version": 1,
+      "tier": "PRO",
+      "category": "Running & Endurance",
+      "featuredRank": 0
+    },
+    {
+      "id": "marathon-3day-quality",
+      "name": "Marathon 3-Run Quality (3-Day)",
+      "description": "16-week 3-day/week quality-focused Marathon build centered on three key sessions: track intervals, marathon/threshold tempo runs, and progressive long runs peaking twice at 32 km (20 mi) with a 3-week taper. Rest days guide optional low-impact cross-training or parallel strength.",
+      "file": "marathon-3day-quality.json",
+      "series": "Marathon",
+      "variant": "3-Day Quality",
+      "structureType": "MULTI_WEEK_SCHEDULE",
+      "durationWeeks": 16,
+      "daysPerWeek": 3,
+      "sessionMinutes": "50-180m",
+      "difficulty": "Intermediate",
+      "equipment": [
+        "Bodyweight"
+      ],
+      "tags": [
+        "Running",
+        "Marathon",
+        "3-Day",
+        "Quality"
+      ],
+      "routineCount": 5,
+      "version": 1,
+      "tier": "PRO",
+      "category": "Running & Endurance",
+      "featuredRank": 0
+    },
+    {
+      "id": "marathon-classic-4day",
+      "name": "Marathon Classic Finisher (4-Day)",
+      "description": "18-week 4-day/week classic Marathon finisher plan with three midweek easy/marathon-pace runs, regular recovery cutbacks, and weekend long runs peaking at 32 km (20 mi) before a 3-week taper.",
+      "file": "marathon-classic-4day.json",
+      "series": "Marathon",
+      "variant": "4-Day Classic",
+      "structureType": "MULTI_WEEK_SCHEDULE",
+      "durationWeeks": 18,
+      "daysPerWeek": 4,
+      "sessionMinutes": "45-190m",
+      "difficulty": "Beginner–Intermediate",
+      "equipment": [
+        "Bodyweight"
+      ],
+      "tags": [
+        "Running",
+        "Marathon",
+        "4-Day",
+        "Finisher"
+      ],
+      "routineCount": 5,
+      "version": 1,
+      "tier": "PRO",
+      "category": "Running & Endurance",
+      "featuredRank": 14
+    },
+    {
+      "id": "marathon-high-mileage-5day",
+      "name": "Marathon High-Mileage Builder (5-Day)",
+      "description": "18-week 5-day/week intermediate-to-advanced Marathon build featuring signature midweek medium-long runs (up to 22.5 km / 14 mi), lactate threshold tempos, marathon-pace long runs peaking multiple times at 32 km (20 mi), and a 3-week taper.",
+      "file": "marathon-high-mileage-5day.json",
+      "series": "Marathon",
+      "variant": "5-Day High-Mileage",
+      "structureType": "MULTI_WEEK_SCHEDULE",
+      "durationWeeks": 18,
+      "daysPerWeek": 5,
+      "sessionMinutes": "45-180m",
+      "difficulty": "Intermediate–Advanced",
+      "equipment": [
+        "Bodyweight"
+      ],
+      "tags": [
+        "Running",
+        "Marathon",
+        "5-Day",
+        "High-Mileage"
+      ],
+      "routineCount": 7,
+      "version": 1,
+      "tier": "PRO",
+      "category": "Running & Endurance",
+      "featuredRank": 0
+    },
+    {
+      "id": "marathon-cumulative-fatigue-6day",
+      "name": "Marathon Cumulative Fatigue (6-Day)",
+      "description": "18-week 6-day/week advanced Marathon plan built around cumulative fatigue: 1 rest day/week, speed-into-strength intervals, weekly goal marathon-pace simulator runs, pre-long-run aerobic mileage, and long runs intentionally capped at 26 km (16 mi) followed by a 2-week taper.",
+      "file": "marathon-cumulative-fatigue-6day.json",
+      "series": "Marathon",
+      "variant": "6-Day Cumulative Fatigue",
+      "structureType": "MULTI_WEEK_SCHEDULE",
+      "durationWeeks": 18,
+      "daysPerWeek": 6,
+      "sessionMinutes": "45-150m",
+      "difficulty": "Advanced",
+      "equipment": [
+        "Bodyweight"
+      ],
+      "tags": [
+        "Running",
+        "Marathon",
+        "6-Day",
+        "Cumulative Fatigue"
+      ],
+      "routineCount": 6,
+      "version": 1,
+      "tier": "PRO",
+      "category": "Running & Endurance",
       "featuredRank": 0
     }
   ]

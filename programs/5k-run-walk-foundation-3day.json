@@ -1,0 +1,337 @@
+{
+  "format": "strength.bundle",
+  "schemaVersion": 1,
+  "exercises": [],
+  "routines": [
+    {
+      "refKey": "5k-rw-base-intervals",
+      "name": "5K Run-Walk: Early Intervals (W1-W4)",
+      "description": "Guided beginner walk-to-jog progression with 5 min brisk walk warm-up, alternating easy conversational jog and brisk walk intervals, and 5 min walk cool-down.",
+      "category": "Cardio",
+      "trackingMode": "GUIDED",
+      "targetDurationMinutes": 30,
+      "exercises": []
+    },
+    {
+      "refKey": "5k-rw-mid-build",
+      "name": "5K Run-Walk: Extended Run Blocks (W5-W6)",
+      "description": "Transition from short intervals to 8-25 min continuous conversational running blocks, framed by a 5 min brisk walk warm-up and 5 min cool-down.",
+      "category": "Cardio",
+      "trackingMode": "GUIDED",
+      "targetDurationMinutes": 35,
+      "exercises": []
+    },
+    {
+      "refKey": "5k-rw-continuous-run",
+      "name": "5K Run-Walk: Continuous Endurance (W7-W9)",
+      "description": "Steady continuous easy-effort running (25-30 min) with 5 min brisk walk warm-up and cool-down to cement aerobic stamina for 5 km (3.1 mi).",
+      "category": "Cardio",
+      "trackingMode": "GUIDED",
+      "targetDurationMinutes": 38,
+      "exercises": []
+    },
+    {
+      "refKey": "5k-rw-milestone",
+      "name": "5K Run-Walk: 5K Graduation Run",
+      "description": "Celebration 5 km (3.1 mi) continuous completion run at a comfortable conversational pace, plus 5 min brisk walk warm-up and cool-down.",
+      "category": "Cardio",
+      "trackingMode": "GUIDED",
+      "targetDurationMinutes": 42,
+      "exercises": []
+    }
+  ],
+  "programs": [
+    {
+      "name": "5K Run-Walk Foundation (3-Day)",
+      "description": "9-week 3-day/week beginner walk-to-run progression building safely from 60-second jog intervals to a continuous 5 km (3.1 mi) run on non-consecutive days.",
+      "structureType": "MULTI_WEEK_SCHEDULE",
+      "phaseBlocks": [
+        {
+          "blockName": "Phase 1: Walk-to-Jog Adaptation (Weeks 1-4)",
+          "repeatWeeks": 4,
+          "weekDays": [
+            {
+              "dayOffset": 0,
+              "routineRef": "5k-rw-base-intervals",
+              "fallbackTitle": "Walk-to-Jog Session 1",
+              "isRestDay": false,
+              "notes": "5m brisk walk warm-up + 8x(60s easy jog / 90s walk) + 5m walk cool-down (~2.7 km / 1.7 mi, RPE 4-5)."
+            },
+            {
+              "dayOffset": 1,
+              "isRestDay": true,
+              "fallbackTitle": "Rest / Mobility Day",
+              "notes": "Recovery day — optional gentle stretching, walking, or parallel beginner strength work."
+            },
+            {
+              "dayOffset": 2,
+              "routineRef": "5k-rw-base-intervals",
+              "fallbackTitle": "Walk-to-Jog Session 2",
+              "isRestDay": false,
+              "notes": "5m brisk walk warm-up + 8x(60s easy jog / 90s walk) + 5m walk cool-down (~2.7 km / 1.7 mi, conversational pace)."
+            },
+            {
+              "dayOffset": 3,
+              "isRestDay": true,
+              "fallbackTitle": "Rest / Strength Day",
+              "notes": "Full rest or parallel upper/full-body strength training."
+            },
+            {
+              "dayOffset": 4,
+              "routineRef": "5k-rw-base-intervals",
+              "fallbackTitle": "Walk-to-Jog Session 3",
+              "isRestDay": false,
+              "notes": "5m brisk walk warm-up + 8x(60s easy jog / 90s walk) + 5m walk cool-down (~2.7 km / 1.7 mi, RPE 4-5)."
+            },
+            {
+              "dayOffset": 5,
+              "isRestDay": true,
+              "fallbackTitle": "Rest Day",
+              "notes": "Recovery and hydration."
+            },
+            {
+              "dayOffset": 6,
+              "isRestDay": true,
+              "fallbackTitle": "Rest / Light Walk",
+              "notes": "Optional 20m easy walk or full rest before next week."
+            }
+          ],
+          "dayOverrides": {
+            "7": {
+              "dayOffset": 7,
+              "routineRef": "5k-rw-base-intervals",
+              "fallbackTitle": "Week 2 Walk-Jog Session 1",
+              "isRestDay": false,
+              "notes": "5m warm-up + 6x(90s easy jog / 2m walk) + 5m cool-down (~3.0 km / 1.9 mi, RPE 4-5)."
+            },
+            "9": {
+              "dayOffset": 9,
+              "routineRef": "5k-rw-base-intervals",
+              "fallbackTitle": "Week 2 Walk-Jog Session 2",
+              "isRestDay": false,
+              "notes": "5m warm-up + 6x(90s easy jog / 2m walk) + 5m cool-down (~3.0 km / 1.9 mi)."
+            },
+            "11": {
+              "dayOffset": 11,
+              "routineRef": "5k-rw-base-intervals",
+              "fallbackTitle": "Week 2 Walk-Jog Session 3",
+              "isRestDay": false,
+              "notes": "5m warm-up + 6x(90s easy jog / 2m walk) + 5m cool-down (~3.0 km / 1.9 mi)."
+            },
+            "14": {
+              "dayOffset": 14,
+              "routineRef": "5k-rw-base-intervals",
+              "fallbackTitle": "Week 3 Mixed Intervals 1",
+              "isRestDay": false,
+              "notes": "5m warm-up + 2 rounds of (90s jog / 90s walk + 3m jog / 3m walk) + 5m cool-down (~3.2 km / 2.0 mi)."
+            },
+            "16": {
+              "dayOffset": 16,
+              "routineRef": "5k-rw-base-intervals",
+              "fallbackTitle": "Week 3 Mixed Intervals 2",
+              "isRestDay": false,
+              "notes": "5m warm-up + 2 rounds of (90s jog / 90s walk + 3m jog / 3m walk) + 5m cool-down (~3.2 km / 2.0 mi)."
+            },
+            "18": {
+              "dayOffset": 18,
+              "routineRef": "5k-rw-base-intervals",
+              "fallbackTitle": "Week 3 Mixed Intervals 3",
+              "isRestDay": false,
+              "notes": "5m warm-up + 2 rounds of (90s jog / 90s walk + 3m jog / 3m walk) + 5m cool-down (~3.2 km / 2.0 mi)."
+            },
+            "21": {
+              "dayOffset": 21,
+              "routineRef": "5k-rw-base-intervals",
+              "fallbackTitle": "Week 4 Pyramid Intervals 1",
+              "isRestDay": false,
+              "notes": "5m warm-up + 3m jog / 90s walk / 5m jog / 2m30s walk / 3m jog / 90s walk / 5m jog + 5m cool-down (~3.5 km / 2.2 mi)."
+            },
+            "23": {
+              "dayOffset": 23,
+              "routineRef": "5k-rw-base-intervals",
+              "fallbackTitle": "Week 4 Pyramid Intervals 2",
+              "isRestDay": false,
+              "notes": "5m warm-up + 3m jog / 90s walk / 5m jog / 2m30s walk / 3m jog / 90s walk / 5m jog + 5m cool-down (~3.5 km / 2.2 mi)."
+            },
+            "25": {
+              "dayOffset": 25,
+              "routineRef": "5k-rw-base-intervals",
+              "fallbackTitle": "Week 4 Pyramid Intervals 3",
+              "isRestDay": false,
+              "notes": "5m warm-up + 3m jog / 90s walk / 5m jog / 2m30s walk / 3m jog / 90s walk / 5m jog + 5m cool-down (~3.5 km / 2.2 mi)."
+            }
+          }
+        },
+        {
+          "blockName": "Phase 2: Bridge to Continuous Running (Weeks 5-6)",
+          "repeatWeeks": 2,
+          "weekDays": [
+            {
+              "dayOffset": 0,
+              "routineRef": "5k-rw-mid-build",
+              "fallbackTitle": "Extended Run Block 1",
+              "isRestDay": false,
+              "notes": "5m warm-up + 3x(5m easy jog / 3m walk) + 5m cool-down (~3.4 km / 2.1 mi, RPE 5)."
+            },
+            {
+              "dayOffset": 1,
+              "isRestDay": true,
+              "fallbackTitle": "Rest / Mobility Day",
+              "notes": "Recovery day — light mobility or parallel strength session."
+            },
+            {
+              "dayOffset": 2,
+              "routineRef": "5k-rw-mid-build",
+              "fallbackTitle": "Extended Run Block 2",
+              "isRestDay": false,
+              "notes": "5m warm-up + 2x(8m easy jog / 5m walk) + 5m cool-down (~3.6 km / 2.2 mi, stay relaxed)."
+            },
+            {
+              "dayOffset": 3,
+              "isRestDay": true,
+              "fallbackTitle": "Rest / Strength Day",
+              "notes": "Full rest or parallel strength training."
+            },
+            {
+              "dayOffset": 4,
+              "routineRef": "5k-rw-mid-build",
+              "fallbackTitle": "First 20-Min Continuous Run",
+              "isRestDay": false,
+              "notes": "5m warm-up + 20m continuous conversational jog + 5m cool-down (~3.2 km / 2.0 mi, RPE 5)."
+            },
+            {
+              "dayOffset": 5,
+              "isRestDay": true,
+              "fallbackTitle": "Rest Day",
+              "notes": "Recovery day."
+            },
+            {
+              "dayOffset": 6,
+              "isRestDay": true,
+              "fallbackTitle": "Rest / Light Walk",
+              "notes": "Full rest or gentle 20m walk."
+            }
+          ],
+          "dayOverrides": {
+            "7": {
+              "dayOffset": 7,
+              "routineRef": "5k-rw-mid-build",
+              "fallbackTitle": "Week 6 Step-Up Intervals",
+              "isRestDay": false,
+              "notes": "5m warm-up + 5m jog / 3m walk / 8m jog / 3m walk / 5m jog + 5m cool-down (~3.7 km / 2.3 mi)."
+            },
+            "9": {
+              "dayOffset": 9,
+              "routineRef": "5k-rw-mid-build",
+              "fallbackTitle": "Week 6 Twin 10-Min Runs",
+              "isRestDay": false,
+              "notes": "5m warm-up + 2x(10m continuous jog / 3m walk) + 5m cool-down (~3.8 km / 2.4 mi)."
+            },
+            "11": {
+              "dayOffset": 11,
+              "routineRef": "5k-rw-mid-build",
+              "fallbackTitle": "Week 6 25-Min Continuous Run",
+              "isRestDay": false,
+              "notes": "5m warm-up + 25m continuous easy jog + 5m cool-down (~4.0 km / 2.5 mi, RPE 5)."
+            }
+          }
+        },
+        {
+          "blockName": "Phase 3: Continuous 5K Endurance (Weeks 7-9)",
+          "repeatWeeks": 3,
+          "weekDays": [
+            {
+              "dayOffset": 0,
+              "routineRef": "5k-rw-continuous-run",
+              "fallbackTitle": "Continuous Easy Run 1",
+              "isRestDay": false,
+              "notes": "5m warm-up + 25m continuous easy jog + 5m cool-down (~4.0 km / 2.5 mi, RPE 5)."
+            },
+            {
+              "dayOffset": 1,
+              "isRestDay": true,
+              "fallbackTitle": "Rest / Mobility Day",
+              "notes": "Full rest, foam rolling, or light strength work."
+            },
+            {
+              "dayOffset": 2,
+              "routineRef": "5k-rw-continuous-run",
+              "fallbackTitle": "Continuous Easy Run 2",
+              "isRestDay": false,
+              "notes": "5m warm-up + 25m continuous easy jog + 5m cool-down (~4.0 km / 2.5 mi, RPE 5)."
+            },
+            {
+              "dayOffset": 3,
+              "isRestDay": true,
+              "fallbackTitle": "Rest / Strength Day",
+              "notes": "Full rest or parallel strength training."
+            },
+            {
+              "dayOffset": 4,
+              "routineRef": "5k-rw-continuous-run",
+              "fallbackTitle": "Continuous Easy Run 3",
+              "isRestDay": false,
+              "notes": "5m warm-up + 25m continuous easy jog + 5m cool-down (~4.0 km / 2.5 mi, RPE 5)."
+            },
+            {
+              "dayOffset": 5,
+              "isRestDay": true,
+              "fallbackTitle": "Rest Day",
+              "notes": "Recovery day."
+            },
+            {
+              "dayOffset": 6,
+              "isRestDay": true,
+              "fallbackTitle": "Rest Day",
+              "notes": "Full rest before next week."
+            }
+          ],
+          "dayOverrides": {
+            "7": {
+              "dayOffset": 7,
+              "routineRef": "5k-rw-continuous-run",
+              "fallbackTitle": "Week 8 28-Min Run 1",
+              "isRestDay": false,
+              "notes": "5m warm-up + 28m continuous easy jog + 5m cool-down (~4.5 km / 2.8 mi, RPE 5)."
+            },
+            "9": {
+              "dayOffset": 9,
+              "routineRef": "5k-rw-continuous-run",
+              "fallbackTitle": "Week 8 28-Min Run 2",
+              "isRestDay": false,
+              "notes": "5m warm-up + 28m continuous easy jog + 5m cool-down (~4.5 km / 2.8 mi, RPE 5)."
+            },
+            "11": {
+              "dayOffset": 11,
+              "routineRef": "5k-rw-continuous-run",
+              "fallbackTitle": "Week 8 28-Min Run 3",
+              "isRestDay": false,
+              "notes": "5m warm-up + 28m continuous easy jog + 5m cool-down (~4.5 km / 2.8 mi, RPE 5)."
+            },
+            "14": {
+              "dayOffset": 14,
+              "routineRef": "5k-rw-continuous-run",
+              "fallbackTitle": "Week 9 30-Min Tune-Up 1",
+              "isRestDay": false,
+              "notes": "5m warm-up + 30m continuous easy run + 5m cool-down (~4.8 km / 3.0 mi, RPE 5)."
+            },
+            "16": {
+              "dayOffset": 16,
+              "routineRef": "5k-rw-continuous-run",
+              "fallbackTitle": "Week 9 30-Min Tune-Up 2",
+              "isRestDay": false,
+              "notes": "5m warm-up + 25-30m relaxed run + 5m cool-down (~4.5 km / 2.8 mi, stay fresh for graduation)."
+            },
+            "18": {
+              "dayOffset": 18,
+              "routineRef": "5k-rw-milestone",
+              "fallbackTitle": "5K Graduation Run",
+              "isRestDay": false,
+              "notes": "Goal Day: 5m warm-up + 5 km (3.1 mi) continuous run at comfortable, even effort + 5m cool-down."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

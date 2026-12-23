@@ -1,0 +1,256 @@
+{
+  "format": "strength.bundle",
+  "schemaVersion": 1,
+  "exercises": [],
+  "routines": [
+    {
+      "refKey": "10k-3d-easy-run",
+      "name": "10K Bridge & Base: Easy Aerobic Run",
+      "description": "Conversational Zone 2 aerobic run (RPE 4-5) to build durable joints and mitochondrial capacity on three weekly runs.",
+      "category": "Cardio",
+      "trackingMode": "GUIDED",
+      "targetDurationMinutes": 38,
+      "exercises": []
+    },
+    {
+      "refKey": "10k-3d-steady-strides",
+      "name": "10K Bridge & Base: Steady Run + Strides",
+      "description": "Comfortably steady midweek aerobic run (RPE 5-6) finishing with 4-6x20s smooth strides or controlled surges to keep turnover crisp.",
+      "category": "Cardio",
+      "trackingMode": "GUIDED",
+      "targetDurationMinutes": 42,
+      "exercises": []
+    },
+    {
+      "refKey": "10k-3d-long-run",
+      "name": "10K Bridge & Base: Progressive Long Run",
+      "description": "Gradual endurance long run bridging safely from 5 km (3.1 mi) up to 9 km (5.6 mi) at easy conversational effort (RPE 5).",
+      "category": "Cardio",
+      "trackingMode": "GUIDED",
+      "targetDurationMinutes": 60,
+      "exercises": []
+    },
+    {
+      "refKey": "10k-3d-milestone",
+      "name": "10K Bridge & Base: 10K Milestone Run",
+      "description": "10 min light walk/jog warm-up, steady 10 km (6.2 mi) continuous goal run at sustainable effort, and 5-10 min walk cool-down.",
+      "category": "Cardio",
+      "trackingMode": "GUIDED",
+      "targetDurationMinutes": 68,
+      "exercises": []
+    }
+  ],
+  "programs": [
+    {
+      "name": "10K Bridge & Base (3-Day)",
+      "description": "8-week 3-day/week beginner-to-intermediate 10K bridge designed for 5K graduates. Features two non-consecutive midweek aerobic/steady runs, progressive weekend long runs, and cross-training/strength-friendly rest days.",
+      "structureType": "MULTI_WEEK_SCHEDULE",
+      "phaseBlocks": [
+        {
+          "blockName": "Block 1: Aerobic Bridge (Weeks 1-4)",
+          "repeatWeeks": 4,
+          "weekDays": [
+            {
+              "dayOffset": 0,
+              "isRestDay": true,
+              "fallbackTitle": "Rest / Strength Day",
+              "notes": "Full rest or parallel full-body/upper strength workout."
+            },
+            {
+              "dayOffset": 1,
+              "routineRef": "10k-3d-easy-run",
+              "fallbackTitle": "Easy Aerobic Run",
+              "isRestDay": false,
+              "notes": "4 km (2.5 mi) relaxed conversational Zone 2 (RPE 4-5)."
+            },
+            {
+              "dayOffset": 2,
+              "isRestDay": true,
+              "fallbackTitle": "Cross-Train / Mobility",
+              "notes": "Optional 25-35m low-impact cycling, swimming, mobility, or strength."
+            },
+            {
+              "dayOffset": 3,
+              "routineRef": "10k-3d-steady-strides",
+              "fallbackTitle": "Steady Run + Strides",
+              "isRestDay": false,
+              "notes": "5 km (3.1 mi) comfortable aerobic pace + 4x20s smooth strides."
+            },
+            {
+              "dayOffset": 4,
+              "isRestDay": true,
+              "fallbackTitle": "Rest / Strength Day",
+              "notes": "Full rest or parallel strength session."
+            },
+            {
+              "dayOffset": 5,
+              "routineRef": "10k-3d-long-run",
+              "fallbackTitle": "Progressive Long Run",
+              "isRestDay": false,
+              "notes": "5 km (3.1 mi) easy conversational endurance (RPE 5)."
+            },
+            {
+              "dayOffset": 6,
+              "isRestDay": true,
+              "fallbackTitle": "Rest Day",
+              "notes": "Full recovery day or gentle walk."
+            }
+          ],
+          "dayOverrides": {
+            "8": {
+              "dayOffset": 8,
+              "routineRef": "10k-3d-easy-run",
+              "fallbackTitle": "Easy Aerobic Run",
+              "isRestDay": false,
+              "notes": "4.5 km (2.8 mi) conversational Zone 2."
+            },
+            "12": {
+              "dayOffset": 12,
+              "routineRef": "10k-3d-long-run",
+              "fallbackTitle": "Progressive Long Run",
+              "isRestDay": false,
+              "notes": "6.5 km (4.0 mi) steady conversational run."
+            },
+            "15": {
+              "dayOffset": 15,
+              "routineRef": "10k-3d-easy-run",
+              "fallbackTitle": "Easy Aerobic Run",
+              "isRestDay": false,
+              "notes": "5 km (3.1 mi) relaxed Zone 2."
+            },
+            "17": {
+              "dayOffset": 17,
+              "routineRef": "10k-3d-steady-strides",
+              "fallbackTitle": "Steady Run + Tempo Finish",
+              "isRestDay": false,
+              "notes": "5.5 km (3.4 mi): first 4 km easy, final 1.5 km (1 mi) comfortably brisk (RPE 6-7)."
+            },
+            "19": {
+              "dayOffset": 19,
+              "routineRef": "10k-3d-long-run",
+              "fallbackTitle": "Progressive Long Run",
+              "isRestDay": false,
+              "notes": "7.5 km (4.7 mi) easy aerobic endurance."
+            },
+            "24": {
+              "dayOffset": 24,
+              "routineRef": "10k-3d-steady-strides",
+              "fallbackTitle": "Cutback Easy + Strides",
+              "isRestDay": false,
+              "notes": "Cutback week: 4.5 km (2.8 mi) easy + 4x20s strides."
+            },
+            "26": {
+              "dayOffset": 26,
+              "routineRef": "10k-3d-long-run",
+              "fallbackTitle": "Cutback Long Run",
+              "isRestDay": false,
+              "notes": "Cutback week: 6 km (3.7 mi) relaxed recovery long run."
+            }
+          }
+        },
+        {
+          "blockName": "Block 2: 10K Stamina & Graduation (Weeks 5-8)",
+          "repeatWeeks": 4,
+          "weekDays": [
+            {
+              "dayOffset": 0,
+              "isRestDay": true,
+              "fallbackTitle": "Rest / Strength Day",
+              "notes": "Full rest or parallel strength workout."
+            },
+            {
+              "dayOffset": 1,
+              "routineRef": "10k-3d-easy-run",
+              "fallbackTitle": "Easy Aerobic Run",
+              "isRestDay": false,
+              "notes": "5 km (3.1 mi) conversational Zone 2 (RPE 4-5)."
+            },
+            {
+              "dayOffset": 2,
+              "isRestDay": true,
+              "fallbackTitle": "Cross-Train / Mobility",
+              "notes": "Optional 30m low-impact cardio, mobility, or core work."
+            },
+            {
+              "dayOffset": 3,
+              "routineRef": "10k-3d-steady-strides",
+              "fallbackTitle": "Steady Tempo Builder",
+              "isRestDay": false,
+              "notes": "6.5 km (4.0 mi): 10m easy warm-up + 15m comfortably brisk (RPE 6-7) + easy cool-down."
+            },
+            {
+              "dayOffset": 4,
+              "isRestDay": true,
+              "fallbackTitle": "Rest / Strength Day",
+              "notes": "Full rest or light parallel strength."
+            },
+            {
+              "dayOffset": 5,
+              "routineRef": "10k-3d-long-run",
+              "fallbackTitle": "Progressive Long Run",
+              "isRestDay": false,
+              "notes": "8 km (5.0 mi) relaxed Zone 2 endurance."
+            },
+            {
+              "dayOffset": 6,
+              "isRestDay": true,
+              "fallbackTitle": "Rest Day",
+              "notes": "Full recovery day."
+            }
+          ],
+          "dayOverrides": {
+            "10": {
+              "dayOffset": 10,
+              "routineRef": "10k-3d-steady-strides",
+              "fallbackTitle": "Peak Steady Tempo",
+              "isRestDay": false,
+              "notes": "7 km (4.3 mi): 10m warm-up + 20m comfortably hard (RPE 7) + cool-down."
+            },
+            "12": {
+              "dayOffset": 12,
+              "routineRef": "10k-3d-long-run",
+              "fallbackTitle": "Peak 9 km Long Run",
+              "isRestDay": false,
+              "notes": "Peak build run: 9 km (5.6 mi) easy conversational endurance (RPE 5)."
+            },
+            "17": {
+              "dayOffset": 17,
+              "routineRef": "10k-3d-steady-strides",
+              "fallbackTitle": "Taper Steady + Strides",
+              "isRestDay": false,
+              "notes": "Taper week: 5 km (3.1 mi) easy + 4x20s crisp strides."
+            },
+            "19": {
+              "dayOffset": 19,
+              "routineRef": "10k-3d-long-run",
+              "fallbackTitle": "Taper Long Run",
+              "isRestDay": false,
+              "notes": "Taper week: 6.5 km (4.0 mi) relaxed aerobic run."
+            },
+            "22": {
+              "dayOffset": 22,
+              "routineRef": "10k-3d-easy-run",
+              "fallbackTitle": "Goal-Week Easy Run",
+              "isRestDay": false,
+              "notes": "4.5 km (2.8 mi) easy conversational pace."
+            },
+            "24": {
+              "dayOffset": 24,
+              "routineRef": "10k-3d-easy-run",
+              "fallbackTitle": "Pre-Race Shakeout",
+              "isRestDay": false,
+              "notes": "3 km (1.9 mi) very easy shakeout + 3x15s relaxed strides."
+            },
+            "26": {
+              "dayOffset": 26,
+              "routineRef": "10k-3d-milestone",
+              "fallbackTitle": "10K Milestone Run",
+              "isRestDay": false,
+              "notes": "Goal Day: 10 km (6.2 mi) continuous run — start relaxed for the first 5 km, finish steady!"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
