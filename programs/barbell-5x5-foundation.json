@@ -1,0 +1,179 @@
+{
+  "format": "strength.bundle",
+  "schemaVersion": 1,
+  "exercises": [],
+  "routines": [
+    {
+      "refKey": "barbell-5x5-foundation-workout-a",
+      "name": "Barbell 5×5 Foundation: Workout A",
+      "description": "Primary compound strength session: Squat 5×5, Bench Press 5×5, and Bent-Over Row 5×5 using straight-set linear progression.",
+      "category": "Strength",
+      "trackingMode": "STRENGTH",
+      "exercises": [
+        {
+          "exerciseName": "Barbell Back Squat",
+          "note": "Working sets only. Add 2.5 kg next session when all 5 sets of 5 are completed cleanly. Deload 10% after 3 consecutive misses.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 180,
+          "sets": [
+            { "setType": "WORKING", "reps": 5 },
+            { "setType": "WORKING", "reps": 5 },
+            { "setType": "WORKING", "reps": 5 },
+            { "setType": "WORKING", "reps": 5 },
+            { "setType": "WORKING", "reps": 5 }
+          ]
+        },
+        {
+          "exerciseName": "Barbell Bench Press",
+          "note": "Control the eccentric and touch mid-chest lightly. Add 2.5 kg next session when all 5 sets of 5 are completed cleanly. Deload 10% after 3 consecutive misses.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 180,
+          "sets": [
+            { "setType": "WORKING", "reps": 5 },
+            { "setType": "WORKING", "reps": 5 },
+            { "setType": "WORKING", "reps": 5 },
+            { "setType": "WORKING", "reps": 5 },
+            { "setType": "WORKING", "reps": 5 }
+          ]
+        },
+        {
+          "exerciseName": "Barbell Bent Over Row",
+          "note": "Keep torso angle locked ~15–30° above parallel and pull to lower chest. Add 2.5 kg next session when all 5 sets of 5 are completed cleanly. Deload 10% after 3 consecutive misses.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 180,
+          "sets": [
+            { "setType": "WORKING", "reps": 5 },
+            { "setType": "WORKING", "reps": 5 },
+            { "setType": "WORKING", "reps": 5 },
+            { "setType": "WORKING", "reps": 5 },
+            { "setType": "WORKING", "reps": 5 }
+          ]
+        }
+      ]
+    },
+    {
+      "refKey": "barbell-5x5-foundation-workout-b",
+      "name": "Barbell 5×5 Foundation: Workout B",
+      "description": "Alternating compound strength session: Squat 5×5, Overhead Press 5×5, and Deadlift 1×5 using straight-set linear progression.",
+      "category": "Strength",
+      "trackingMode": "STRENGTH",
+      "exercises": [
+        {
+          "exerciseName": "Barbell Back Squat",
+          "note": "Working sets only. Add 2.5 kg next session when all 5 sets of 5 are completed cleanly. Deload 10% after 3 consecutive misses.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 180,
+          "sets": [
+            { "setType": "WORKING", "reps": 5 },
+            { "setType": "WORKING", "reps": 5 },
+            { "setType": "WORKING", "reps": 5 },
+            { "setType": "WORKING", "reps": 5 },
+            { "setType": "WORKING", "reps": 5 }
+          ]
+        },
+        {
+          "exerciseName": "Barbell Overhead Press",
+          "note": "Brace glutes and core; press to full overhead lockout. Add 2.5 kg next session when all 5 sets of 5 are completed cleanly. Deload 10% after 3 consecutive misses.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 180,
+          "sets": [
+            { "setType": "WORKING", "reps": 5 },
+            { "setType": "WORKING", "reps": 5 },
+            { "setType": "WORKING", "reps": 5 },
+            { "setType": "WORKING", "reps": 5 },
+            { "setType": "WORKING", "reps": 5 }
+          ]
+        },
+        {
+          "exerciseName": "Barbell Deadlift",
+          "note": "Full reset on every rep. Single working top set of 5. Add 5 kg next session when 5 clean reps are completed. Deload 10% after 3 consecutive misses.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 240,
+          "sets": [
+            { "setType": "WORKING", "reps": 5 }
+          ]
+        }
+      ]
+    }
+  ],
+  "programs": [
+    {
+      "name": "Barbell 5×5 Foundation",
+      "description": "12-week 3-day/week linear barbell progression alternating Workout A (Squat 5×5, Bench 5×5, Row 5×5) and Workout B (Squat 5×5, Overhead Press 5×5, Deadlift 1×5) on non-consecutive days. Odd weeks follow A/B/A; even weeks follow B/A/B. Progression: +2.5 kg on Squat/Bench/Row/OHP and +5 kg on Deadlift per completed session; deload 10% after 3 consecutive misses.",
+      "structureType": "MULTI_WEEK_SCHEDULE",
+      "phaseBlocks": [
+        {
+          "blockName": "Linear Progression (Weeks 1–12)",
+          "repeatWeeks": 12,
+          "weekDays": [
+            {
+              "dayOffset": 0,
+              "routineRef": "barbell-5x5-foundation-workout-a",
+              "fallbackTitle": "Workout A",
+              "isRestDay": false,
+              "notes": "Session 1 — Workout A (odd weeks)"
+            },
+            {
+              "dayOffset": 1,
+              "isRestDay": true,
+              "fallbackTitle": "Rest Day",
+              "notes": "Recovery day"
+            },
+            {
+              "dayOffset": 2,
+              "routineRef": "barbell-5x5-foundation-workout-b",
+              "fallbackTitle": "Workout B",
+              "isRestDay": false,
+              "notes": "Session 2 — Workout B (odd weeks)"
+            },
+            {
+              "dayOffset": 3,
+              "isRestDay": true,
+              "fallbackTitle": "Rest Day",
+              "notes": "Recovery day"
+            },
+            {
+              "dayOffset": 4,
+              "routineRef": "barbell-5x5-foundation-workout-a",
+              "fallbackTitle": "Workout A",
+              "isRestDay": false,
+              "notes": "Session 3 — Workout A (odd weeks)"
+            },
+            {
+              "dayOffset": 5,
+              "isRestDay": true,
+              "fallbackTitle": "Rest Day",
+              "notes": "Recovery day"
+            },
+            {
+              "dayOffset": 6,
+              "isRestDay": true,
+              "fallbackTitle": "Rest Day",
+              "notes": "Recovery day"
+            }
+          ],
+          "dayOverrides": {
+            "7": { "dayOffset": 7, "routineRef": "barbell-5x5-foundation-workout-b", "fallbackTitle": "Workout B", "isRestDay": false, "notes": "Even week — Session 1 (Workout B)" },
+            "9": { "dayOffset": 9, "routineRef": "barbell-5x5-foundation-workout-a", "fallbackTitle": "Workout A", "isRestDay": false, "notes": "Even week — Session 2 (Workout A)" },
+            "11": { "dayOffset": 11, "routineRef": "barbell-5x5-foundation-workout-b", "fallbackTitle": "Workout B", "isRestDay": false, "notes": "Even week — Session 3 (Workout B)" },
+            "21": { "dayOffset": 21, "routineRef": "barbell-5x5-foundation-workout-b", "fallbackTitle": "Workout B", "isRestDay": false, "notes": "Even week — Session 1 (Workout B)" },
+            "23": { "dayOffset": 23, "routineRef": "barbell-5x5-foundation-workout-a", "fallbackTitle": "Workout A", "isRestDay": false, "notes": "Even week — Session 2 (Workout A)" },
+            "25": { "dayOffset": 25, "routineRef": "barbell-5x5-foundation-workout-b", "fallbackTitle": "Workout B", "isRestDay": false, "notes": "Even week — Session 3 (Workout B)" },
+            "35": { "dayOffset": 35, "routineRef": "barbell-5x5-foundation-workout-b", "fallbackTitle": "Workout B", "isRestDay": false, "notes": "Even week — Session 1 (Workout B)" },
+            "37": { "dayOffset": 37, "routineRef": "barbell-5x5-foundation-workout-a", "fallbackTitle": "Workout A", "isRestDay": false, "notes": "Even week — Session 2 (Workout A)" },
+            "39": { "dayOffset": 39, "routineRef": "barbell-5x5-foundation-workout-b", "fallbackTitle": "Workout B", "isRestDay": false, "notes": "Even week — Session 3 (Workout B)" },
+            "49": { "dayOffset": 49, "routineRef": "barbell-5x5-foundation-workout-b", "fallbackTitle": "Workout B", "isRestDay": false, "notes": "Even week — Session 1 (Workout B)" },
+            "51": { "dayOffset": 51, "routineRef": "barbell-5x5-foundation-workout-a", "fallbackTitle": "Workout A", "isRestDay": false, "notes": "Even week — Session 2 (Workout A)" },
+            "53": { "dayOffset": 53, "routineRef": "barbell-5x5-foundation-workout-b", "fallbackTitle": "Workout B", "isRestDay": false, "notes": "Even week — Session 3 (Workout B)" },
+            "63": { "dayOffset": 63, "routineRef": "barbell-5x5-foundation-workout-b", "fallbackTitle": "Workout B", "isRestDay": false, "notes": "Even week — Session 1 (Workout B)" },
+            "65": { "dayOffset": 65, "routineRef": "barbell-5x5-foundation-workout-a", "fallbackTitle": "Workout A", "isRestDay": false, "notes": "Even week — Session 2 (Workout A)" },
+            "67": { "dayOffset": 67, "routineRef": "barbell-5x5-foundation-workout-b", "fallbackTitle": "Workout B", "isRestDay": false, "notes": "Even week — Session 3 (Workout B)" },
+            "77": { "dayOffset": 77, "routineRef": "barbell-5x5-foundation-workout-b", "fallbackTitle": "Workout B", "isRestDay": false, "notes": "Even week — Session 1 (Workout B)" },
+            "79": { "dayOffset": 79, "routineRef": "barbell-5x5-foundation-workout-a", "fallbackTitle": "Workout A", "isRestDay": false, "notes": "Even week — Session 2 (Workout A)" },
+            "81": { "dayOffset": 81, "routineRef": "barbell-5x5-foundation-workout-b", "fallbackTitle": "Workout B", "isRestDay": false, "notes": "Even week — Session 3 (Workout B)" }
+          }
+        }
+      ]
+    }
+  ]
+}

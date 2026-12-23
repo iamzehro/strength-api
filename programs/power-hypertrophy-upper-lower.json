@@ -1,0 +1,1209 @@
+{
+  "format": "strength.bundle",
+  "schemaVersion": 1,
+  "exercises": [],
+  "routines": [
+    {
+      "refKey": "pwrhyper-upper-power",
+      "name": "Power Hypertrophy Upper/Lower: Upper Power",
+      "description": "Heavy low-rep barbell strength work for chest, back, and shoulders paired with moderate-rep arm accessories.",
+      "category": "Hypertrophy",
+      "trackingMode": "STRENGTH",
+      "exercises": [
+        {
+          "exerciseName": "Barbell Bench Press",
+          "note": "Heavy power work @ RPE 8-9. Add 2.5 kg next session when all sets hit 5 clean reps.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 210,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 5
+            },
+            {
+              "setType": "WORKING",
+              "reps": 5
+            },
+            {
+              "setType": "WORKING",
+              "reps": 5
+            },
+            {
+              "setType": "WORKING",
+              "reps": 5
+            }
+          ]
+        },
+        {
+          "exerciseName": "Incline Dumbbell Press",
+          "note": "6-10 reps @ RPE 8. Double progression: add weight once all sets hit 10 reps.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 150,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 6,
+              "targetRepsMax": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 6,
+              "targetRepsMax": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 6,
+              "targetRepsMax": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 6,
+              "targetRepsMax": 10
+            }
+          ]
+        },
+        {
+          "exerciseName": "Barbell Bent Over Row",
+          "note": "Heavy power work @ RPE 8-9. Keep torso angle locked; pull to lower sternum.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 210,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 5
+            },
+            {
+              "setType": "WORKING",
+              "reps": 5
+            },
+            {
+              "setType": "WORKING",
+              "reps": 5
+            },
+            {
+              "setType": "WORKING",
+              "reps": 5
+            }
+          ]
+        },
+        {
+          "exerciseName": "Lat Pulldown",
+          "note": "6-10 reps @ RPE 8. Full stretch at the top, drive elbows to hips.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 120,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 6,
+              "targetRepsMax": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 6,
+              "targetRepsMax": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 6,
+              "targetRepsMax": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 6,
+              "targetRepsMax": 10
+            }
+          ]
+        },
+        {
+          "exerciseName": "Barbell Overhead Press",
+          "note": "5-8 reps @ RPE 8. Brace glutes and core; no leg drive.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 180,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 5,
+              "targetRepsMax": 8
+            },
+            {
+              "setType": "WORKING",
+              "reps": 5,
+              "targetRepsMax": 8
+            },
+            {
+              "setType": "WORKING",
+              "reps": 5,
+              "targetRepsMax": 8
+            }
+          ]
+        },
+        {
+          "exerciseName": "Barbell Biceps Curl",
+          "note": "6-10 reps @ RPE 8. Elbows pinned to sides, strict reps only.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 90,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 6,
+              "targetRepsMax": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 6,
+              "targetRepsMax": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 6,
+              "targetRepsMax": 10
+            }
+          ]
+        },
+        {
+          "exerciseName": "EZ-Bar Skull Crusher",
+          "note": "6-10 reps @ RPE 8. Lower to forehead with control; keep elbows tucked.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 90,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 6,
+              "targetRepsMax": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 6,
+              "targetRepsMax": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 6,
+              "targetRepsMax": 10
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "refKey": "pwrhyper-lower-power",
+      "name": "Power Hypertrophy Upper/Lower: Lower Power",
+      "description": "Heavy low-rep squat and deadlift strength work with machine-based posterior chain and calf volume.",
+      "category": "Hypertrophy",
+      "trackingMode": "STRENGTH",
+      "exercises": [
+        {
+          "exerciseName": "Barbell Back Squat",
+          "note": "Heavy power work @ RPE 8-9. Hit parallel depth every rep. Add 2.5 kg when all sets hit 5 reps.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 240,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 5
+            },
+            {
+              "setType": "WORKING",
+              "reps": 5
+            },
+            {
+              "setType": "WORKING",
+              "reps": 5
+            },
+            {
+              "setType": "WORKING",
+              "reps": 5
+            }
+          ]
+        },
+        {
+          "exerciseName": "Barbell Deadlift",
+          "note": "Heavy power work @ RPE 8-9. Full reset on every rep. Add 5 kg when all sets hit 5 clean reps.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 240,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 5
+            },
+            {
+              "setType": "WORKING",
+              "reps": 5
+            },
+            {
+              "setType": "WORKING",
+              "reps": 5
+            }
+          ]
+        },
+        {
+          "exerciseName": "Leg Press",
+          "note": "10-15 reps @ RPE 8. Controlled tempo; do not let the pelvis curl off the pad.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 150,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            }
+          ]
+        },
+        {
+          "exerciseName": "Lying Leg Curl",
+          "note": "6-10 reps @ RPE 8. Squeeze hamstrings hard at peak flexion.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 90,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 6,
+              "targetRepsMax": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 6,
+              "targetRepsMax": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 6,
+              "targetRepsMax": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 6,
+              "targetRepsMax": 10
+            }
+          ]
+        },
+        {
+          "exerciseName": "Standing Calf Raise",
+          "note": "6-10 reps @ RPE 8-9. Full stretch at bottom, pause at the top.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 6,
+              "targetRepsMax": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 6,
+              "targetRepsMax": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 6,
+              "targetRepsMax": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 6,
+              "targetRepsMax": 10
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "refKey": "pwrhyper-upper-hypertrophy",
+      "name": "Power Hypertrophy Upper/Lower: Upper Hypertrophy",
+      "description": "Higher-rep dumbbell and cable hypertrophy session for chest, back, shoulders, and arms.",
+      "category": "Hypertrophy",
+      "trackingMode": "STRENGTH",
+      "exercises": [
+        {
+          "exerciseName": "Incline Dumbbell Press",
+          "note": "8-12 reps @ RPE 8-9. Deep stretch at bottom, squeeze at top. Double progression.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 120,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 15
+            }
+          ]
+        },
+        {
+          "exerciseName": "Mid Cable Chest Fly",
+          "note": "10-15 reps @ RPE 8-9. Slight forward lean; hug the midline at the finish.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 90,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 15
+            }
+          ]
+        },
+        {
+          "exerciseName": "Seated Cable Row",
+          "note": "8-12 reps @ RPE 8. Tall chest, drive elbows back, no torso swing.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 120,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 15
+            }
+          ]
+        },
+        {
+          "exerciseName": "Single-Arm Dumbbell Row",
+          "note": "8-12 reps per arm @ RPE 8. Full stretch at the bottom, pull to the hip.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 90,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 15
+            }
+          ]
+        },
+        {
+          "exerciseName": "Dumbbell Lateral Raise",
+          "note": "10-15 reps @ RPE 8-9. Lead with elbows, stop at shoulder height.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 15
+            }
+          ]
+        },
+        {
+          "exerciseName": "Incline Dumbbell Curl",
+          "note": "8-12 reps @ RPE 8. Let arms hang fully; supinate hard at the top.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 15
+            }
+          ]
+        },
+        {
+          "exerciseName": "Cable Triceps Rope Pushdown",
+          "note": "10-15 reps @ RPE 8-9. Split the rope at the bottom; elbows stay glued.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 15
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "refKey": "pwrhyper-lower-hypertrophy",
+      "name": "Power Hypertrophy Upper/Lower: Lower Hypertrophy",
+      "description": "Higher-rep squat pattern, hinge, and machine isolation hypertrophy work for quads, hamstrings, and calves.",
+      "category": "Hypertrophy",
+      "trackingMode": "STRENGTH",
+      "exercises": [
+        {
+          "exerciseName": "Front Squat",
+          "note": "8-12 reps @ RPE 8-9. Keep elbows high and torso upright. Double progression.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 180,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 15
+            }
+          ]
+        },
+        {
+          "exerciseName": "Romanian Deadlift",
+          "note": "8-12 reps @ RPE 8. Hinge hips back until deep hamstring stretch; soft knees.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 150,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 15
+            }
+          ]
+        },
+        {
+          "exerciseName": "Leg Extension",
+          "note": "10-15 reps @ RPE 8-9. Pause and squeeze quads for a full beat at the top.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 90,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 15
+            }
+          ]
+        },
+        {
+          "exerciseName": "Seated Leg Curl",
+          "note": "10-15 reps @ RPE 8-9. Control the negative; do not let the stack slam.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 90,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 15
+            }
+          ]
+        },
+        {
+          "exerciseName": "Seated Calf Raise",
+          "note": "10-15 reps @ RPE 8-9. Full stretch at bottom, hard pause at the top.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 15
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "refKey": "pwrhyper-upper-power-deload",
+      "name": "Power Hypertrophy Upper/Lower: Upper Power (Deload)",
+      "description": "Week 8 deload: same heavy upper body movements at roughly 60-70% of working loads, half the top-end sets.",
+      "category": "Hypertrophy",
+      "trackingMode": "STRENGTH",
+      "exercises": [
+        {
+          "exerciseName": "Barbell Bench Press",
+          "note": "Deload week: work at 60-70% of recent heavy loads @ RPE 6-7. Focus on crisp bar speed.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 180,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 5
+            },
+            {
+              "setType": "WORKING",
+              "reps": 5
+            }
+          ]
+        },
+        {
+          "exerciseName": "Incline Dumbbell Press",
+          "note": "Deload week: light load, controlled tempo @ RPE 6-7.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 120,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 12
+            }
+          ]
+        },
+        {
+          "exerciseName": "Barbell Bent Over Row",
+          "note": "Deload week: light load, perfect torso angle @ RPE 6-7.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 180,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 5
+            },
+            {
+              "setType": "WORKING",
+              "reps": 5
+            }
+          ]
+        },
+        {
+          "exerciseName": "Lat Pulldown",
+          "note": "Deload week: light load, full stretch, smooth reps @ RPE 6-7.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 90,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 12
+            }
+          ]
+        },
+        {
+          "exerciseName": "Barbell Overhead Press",
+          "note": "Deload week: light load @ RPE 6-7. Keep technique sharp.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 150,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 10
+            }
+          ]
+        },
+        {
+          "exerciseName": "Barbell Biceps Curl",
+          "note": "Deload week: light pump work only.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 12
+            }
+          ]
+        },
+        {
+          "exerciseName": "EZ-Bar Skull Crusher",
+          "note": "Deload week: light pump work only.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 12
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "refKey": "pwrhyper-lower-power-deload",
+      "name": "Power Hypertrophy Upper/Lower: Lower Power (Deload)",
+      "description": "Week 8 deload: same squat and deadlift patterns at roughly 60-70% of working loads with reduced volume.",
+      "category": "Hypertrophy",
+      "trackingMode": "STRENGTH",
+      "exercises": [
+        {
+          "exerciseName": "Barbell Back Squat",
+          "note": "Deload week: work at 60-70% of recent heavy loads @ RPE 6-7. Groove depth and bar path.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 180,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 5
+            },
+            {
+              "setType": "WORKING",
+              "reps": 5
+            }
+          ]
+        },
+        {
+          "exerciseName": "Barbell Deadlift",
+          "note": "Deload week: light technique-focused reps @ RPE 6-7. Full reset each rep.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 180,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 5
+            },
+            {
+              "setType": "WORKING",
+              "reps": 5
+            }
+          ]
+        },
+        {
+          "exerciseName": "Leg Press",
+          "note": "Deload week: moderate load, smooth tempo @ RPE 6-7.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 120,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 15
+            }
+          ]
+        },
+        {
+          "exerciseName": "Lying Leg Curl",
+          "note": "Deload week: light pump work only.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 90,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 12
+            }
+          ]
+        },
+        {
+          "exerciseName": "Standing Calf Raise",
+          "note": "Deload week: light pump work only.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 12
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "refKey": "pwrhyper-upper-hypertrophy-deload",
+      "name": "Power Hypertrophy Upper/Lower: Upper Hypertrophy (Deload)",
+      "description": "Week 8 deload: same upper body hypertrophy movements at reduced volume and RPE 6-7 loads.",
+      "category": "Hypertrophy",
+      "trackingMode": "STRENGTH",
+      "exercises": [
+        {
+          "exerciseName": "Incline Dumbbell Press",
+          "note": "Deload week: light load @ RPE 6-7.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 120,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 15
+            }
+          ]
+        },
+        {
+          "exerciseName": "Mid Cable Chest Fly",
+          "note": "10-15 reps @ RPE 6-7. Light pump; squeeze at finish.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 75,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 15
+            }
+          ]
+        },
+        {
+          "exerciseName": "Seated Cable Row",
+          "note": "Deload week: light load, tall chest @ RPE 6-7.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 120,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 15
+            }
+          ]
+        },
+        {
+          "exerciseName": "Single-Arm Dumbbell Row",
+          "note": "Deload week: light pump work only.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 90,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 15
+            }
+          ]
+        },
+        {
+          "exerciseName": "Dumbbell Lateral Raise",
+          "note": "Deload week: light pump work only.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 15,
+              "targetRepsMax": 20
+            },
+            {
+              "setType": "WORKING",
+              "reps": 15,
+              "targetRepsMax": 20
+            }
+          ]
+        },
+        {
+          "exerciseName": "Incline Dumbbell Curl",
+          "note": "Deload week: light pump work only.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 15
+            }
+          ]
+        },
+        {
+          "exerciseName": "Cable Triceps Rope Pushdown",
+          "note": "Deload week: light pump work only.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 15
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "refKey": "pwrhyper-lower-hypertrophy-deload",
+      "name": "Power Hypertrophy Upper/Lower: Lower Hypertrophy (Deload)",
+      "description": "Week 8 deload: same lower body hypertrophy movements at reduced volume and RPE 6-7 loads.",
+      "category": "Hypertrophy",
+      "trackingMode": "STRENGTH",
+      "exercises": [
+        {
+          "exerciseName": "Front Squat",
+          "note": "Deload week: light load @ RPE 6-7. Groove upright torso mechanics.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 150,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 15
+            }
+          ]
+        },
+        {
+          "exerciseName": "Romanian Deadlift",
+          "note": "Deload week: light load, deep stretch @ RPE 6-7.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 120,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 15
+            }
+          ]
+        },
+        {
+          "exerciseName": "Leg Extension",
+          "note": "Deload week: light pump work only.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 90,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 15,
+              "targetRepsMax": 20
+            },
+            {
+              "setType": "WORKING",
+              "reps": 15,
+              "targetRepsMax": 20
+            }
+          ]
+        },
+        {
+          "exerciseName": "Seated Leg Curl",
+          "note": "Deload week: light pump work only.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 90,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 15,
+              "targetRepsMax": 20
+            },
+            {
+              "setType": "WORKING",
+              "reps": 15,
+              "targetRepsMax": 20
+            }
+          ]
+        },
+        {
+          "exerciseName": "Seated Calf Raise",
+          "note": "Deload week: light pump work only.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 15,
+              "targetRepsMax": 20
+            },
+            {
+              "setType": "WORKING",
+              "reps": 15,
+              "targetRepsMax": 20
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "programs": [
+    {
+      "name": "Power Hypertrophy Upper / Lower (4-Day)",
+      "description": "8-week 4-day/week Upper/Lower split pairing two heavy Power days (heavy Barbell Bench, Row, Squat, Deadlift @ 3-5 reps) with two higher-rep Hypertrophy days (dumbbell/cable/machine variations @ 8-15 reps), finishing with a Week 8 deload. Double progression and RPE 8-9 coaching throughout.",
+      "structureType": "MULTI_WEEK_SCHEDULE",
+      "phaseBlocks": [
+        {
+          "blockName": "Weeks 1-7: Power & Hypertrophy Build",
+          "repeatWeeks": 7,
+          "weekDays": [
+            {
+              "dayOffset": 0,
+              "routineRef": "pwrhyper-upper-power",
+              "fallbackTitle": "Upper Power",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 1,
+              "routineRef": "pwrhyper-lower-power",
+              "fallbackTitle": "Lower Power",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 2,
+              "isRestDay": true,
+              "fallbackTitle": "Rest Day"
+            },
+            {
+              "dayOffset": 3,
+              "routineRef": "pwrhyper-upper-hypertrophy",
+              "fallbackTitle": "Upper Hypertrophy",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 4,
+              "routineRef": "pwrhyper-lower-hypertrophy",
+              "fallbackTitle": "Lower Hypertrophy",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 5,
+              "isRestDay": true,
+              "fallbackTitle": "Rest Day"
+            },
+            {
+              "dayOffset": 6,
+              "isRestDay": true,
+              "fallbackTitle": "Rest Day"
+            }
+          ]
+        },
+        {
+          "blockName": "Week 8: Deload",
+          "repeatWeeks": 1,
+          "weekDays": [
+            {
+              "dayOffset": 0,
+              "routineRef": "pwrhyper-upper-power-deload",
+              "fallbackTitle": "Upper Power (Deload)",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 1,
+              "routineRef": "pwrhyper-lower-power-deload",
+              "fallbackTitle": "Lower Power (Deload)",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 2,
+              "isRestDay": true,
+              "fallbackTitle": "Rest Day"
+            },
+            {
+              "dayOffset": 3,
+              "routineRef": "pwrhyper-upper-hypertrophy-deload",
+              "fallbackTitle": "Upper Hypertrophy (Deload)",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 4,
+              "routineRef": "pwrhyper-lower-hypertrophy-deload",
+              "fallbackTitle": "Lower Hypertrophy (Deload)",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 5,
+              "isRestDay": true,
+              "fallbackTitle": "Rest Day"
+            },
+            {
+              "dayOffset": 6,
+              "isRestDay": true,
+              "fallbackTitle": "Rest Day"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1868 @@
+{
+  "format": "strength.bundle",
+  "schemaVersion": 1,
+  "exercises": [],
+  "routines": [
+    {
+      "refKey": "ws4-press-day-w1",
+      "name": "Wave Strength & Volume: Press Day Week 1",
+      "description": "Week 1 Press Day — percentage-wave main lift + supplemental 5x10 volume and balanced assistance.",
+      "category": "Strength",
+      "trackingMode": "STRENGTH",
+      "exercises": [
+        {
+          "exerciseName": "Barbell Overhead Press",
+          "note": "Week 1 5s Wave: 5/5/5+ AMRAP @ 65/75/85% Training Max. Final set is an AMRAP — rep out with 1-2 reps in reserve.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 180,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 5
+            },
+            {
+              "setType": "WORKING",
+              "reps": 5
+            },
+            {
+              "setType": "FAILURE",
+              "reps": 5
+            }
+          ]
+        },
+        {
+          "exerciseName": "Barbell Overhead Press",
+          "note": "Supplemental: 5x10 @ 50-60% Training Max. Focus on crisp bar speed and consistent rest.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 90,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10
+            }
+          ]
+        },
+        {
+          "exerciseName": "Chin-Up",
+          "note": "Assistance: 3x8-12 vertical pull. Superset with Dumbbell Lateral Raise.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 90,
+          "groupKey": "ws4-press-assist-w1",
+          "groupName": "Press Day Assistance",
+          "betweenExerciseRestSeconds": 15,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            }
+          ]
+        },
+        {
+          "exerciseName": "Dumbbell Lateral Raise",
+          "note": "Assistance: 3x12-15 controlled lateral raises. Superset with Chin-Up.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 90,
+          "groupKey": "ws4-press-assist-w1",
+          "groupName": "Press Day Assistance",
+          "betweenExerciseRestSeconds": 15,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 15
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "refKey": "ws4-deadlift-day-w1",
+      "name": "Wave Strength & Volume: Deadlift Day Week 1",
+      "description": "Week 1 Deadlift Day — percentage-wave main lift + supplemental 5x10 volume and balanced assistance.",
+      "category": "Strength",
+      "trackingMode": "STRENGTH",
+      "exercises": [
+        {
+          "exerciseName": "Barbell Deadlift",
+          "note": "Week 1 5s Wave: 5/5/5+ AMRAP @ 65/75/85% Training Max. Final set is an AMRAP — rep out with 1-2 reps in reserve. Full reset each rep.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 240,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 5
+            },
+            {
+              "setType": "WORKING",
+              "reps": 5
+            },
+            {
+              "setType": "FAILURE",
+              "reps": 5
+            }
+          ]
+        },
+        {
+          "exerciseName": "Barbell Deadlift",
+          "note": "Supplemental: 5x10 @ 50-60% Training Max. Focus on crisp bar speed and consistent rest.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 120,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10
+            }
+          ]
+        },
+        {
+          "exerciseName": "Hanging Leg Raise",
+          "note": "Assistance: 3x10-15 controlled leg raises. Superset with Single-Arm Dumbbell Row.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 90,
+          "groupKey": "ws4-deadlift-assist-w1",
+          "groupName": "Deadlift Day Assistance",
+          "betweenExerciseRestSeconds": 15,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            }
+          ]
+        },
+        {
+          "exerciseName": "Single-Arm Dumbbell Row",
+          "note": "Assistance: 3x10-15 per side. Superset with Hanging Leg Raise.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 90,
+          "groupKey": "ws4-deadlift-assist-w1",
+          "groupName": "Deadlift Day Assistance",
+          "betweenExerciseRestSeconds": 15,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "refKey": "ws4-bench-day-w1",
+      "name": "Wave Strength & Volume: Bench Day Week 1",
+      "description": "Week 1 Bench Day — percentage-wave main lift + supplemental 5x10 volume and balanced assistance.",
+      "category": "Strength",
+      "trackingMode": "STRENGTH",
+      "exercises": [
+        {
+          "exerciseName": "Barbell Bench Press",
+          "note": "Week 1 5s Wave: 5/5/5+ AMRAP @ 65/75/85% Training Max. Final set is an AMRAP — rep out with 1-2 reps in reserve. Control eccentric, pause lightly on chest.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 180,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 5
+            },
+            {
+              "setType": "WORKING",
+              "reps": 5
+            },
+            {
+              "setType": "FAILURE",
+              "reps": 5
+            }
+          ]
+        },
+        {
+          "exerciseName": "Barbell Bench Press",
+          "note": "Supplemental: 5x10 @ 50-60% Training Max. Focus on crisp bar speed and consistent rest.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 90,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10
+            }
+          ]
+        },
+        {
+          "exerciseName": "Single-Arm Dumbbell Row",
+          "note": "Assistance: 3x10-15 per side. Superset with Dumbbell Biceps Curl.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 90,
+          "groupKey": "ws4-bench-assist-w1",
+          "groupName": "Bench Day Assistance",
+          "betweenExerciseRestSeconds": 15,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            }
+          ]
+        },
+        {
+          "exerciseName": "Dumbbell Biceps Curl",
+          "note": "Assistance: 3x10-15 strict curls. Superset with Single-Arm Dumbbell Row.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 90,
+          "groupKey": "ws4-bench-assist-w1",
+          "groupName": "Bench Day Assistance",
+          "betweenExerciseRestSeconds": 15,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "refKey": "ws4-squat-day-w1",
+      "name": "Wave Strength & Volume: Squat Day Week 1",
+      "description": "Week 1 Squat Day — percentage-wave main lift + supplemental 5x10 volume and balanced assistance.",
+      "category": "Strength",
+      "trackingMode": "STRENGTH",
+      "exercises": [
+        {
+          "exerciseName": "Barbell Back Squat",
+          "note": "Week 1 5s Wave: 5/5/5+ AMRAP @ 65/75/85% Training Max. Final set is an AMRAP — rep out with 1-2 reps in reserve.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 180,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 5
+            },
+            {
+              "setType": "WORKING",
+              "reps": 5
+            },
+            {
+              "setType": "FAILURE",
+              "reps": 5
+            }
+          ]
+        },
+        {
+          "exerciseName": "Barbell Back Squat",
+          "note": "Supplemental: 5x10 @ 50-60% Training Max. Focus on crisp bar speed and consistent rest.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 120,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10
+            }
+          ]
+        },
+        {
+          "exerciseName": "Dumbbell Romanian Deadlift",
+          "note": "Assistance: 3x10-12 hamstring hinge. Superset with Hanging Leg Raise.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 90,
+          "groupKey": "ws4-squat-assist-w1",
+          "groupName": "Squat Day Assistance",
+          "betweenExerciseRestSeconds": 15,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 12
+            }
+          ]
+        },
+        {
+          "exerciseName": "Hanging Leg Raise",
+          "note": "Assistance: 3x10-15 controlled core work. Superset with Dumbbell Romanian Deadlift.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 90,
+          "groupKey": "ws4-squat-assist-w1",
+          "groupName": "Squat Day Assistance",
+          "betweenExerciseRestSeconds": 15,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "refKey": "ws4-press-day-w2",
+      "name": "Wave Strength & Volume: Press Day Week 2",
+      "description": "Week 2 Press Day — percentage-wave main lift + supplemental 5x10 volume and balanced assistance.",
+      "category": "Strength",
+      "trackingMode": "STRENGTH",
+      "exercises": [
+        {
+          "exerciseName": "Barbell Overhead Press",
+          "note": "Week 2 3s Wave: 3/3/3+ AMRAP @ 70/80/90% Training Max. Final set is an AMRAP — rep out with 1-2 reps in reserve.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 180,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 3
+            },
+            {
+              "setType": "WORKING",
+              "reps": 3
+            },
+            {
+              "setType": "FAILURE",
+              "reps": 3
+            }
+          ]
+        },
+        {
+          "exerciseName": "Barbell Overhead Press",
+          "note": "Supplemental: 5x10 @ 50-60% Training Max. Focus on crisp bar speed and consistent rest.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 90,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10
+            }
+          ]
+        },
+        {
+          "exerciseName": "Chin-Up",
+          "note": "Assistance: 3x8-12 vertical pull. Superset with Dumbbell Lateral Raise.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 90,
+          "groupKey": "ws4-press-assist-w2",
+          "groupName": "Press Day Assistance",
+          "betweenExerciseRestSeconds": 15,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            }
+          ]
+        },
+        {
+          "exerciseName": "Dumbbell Lateral Raise",
+          "note": "Assistance: 3x12-15 controlled lateral raises. Superset with Chin-Up.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 90,
+          "groupKey": "ws4-press-assist-w2",
+          "groupName": "Press Day Assistance",
+          "betweenExerciseRestSeconds": 15,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 15
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "refKey": "ws4-deadlift-day-w2",
+      "name": "Wave Strength & Volume: Deadlift Day Week 2",
+      "description": "Week 2 Deadlift Day — percentage-wave main lift + supplemental 5x10 volume and balanced assistance.",
+      "category": "Strength",
+      "trackingMode": "STRENGTH",
+      "exercises": [
+        {
+          "exerciseName": "Barbell Deadlift",
+          "note": "Week 2 3s Wave: 3/3/3+ AMRAP @ 70/80/90% Training Max. Final set is an AMRAP — rep out with 1-2 reps in reserve. Full reset each rep.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 240,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 3
+            },
+            {
+              "setType": "WORKING",
+              "reps": 3
+            },
+            {
+              "setType": "FAILURE",
+              "reps": 3
+            }
+          ]
+        },
+        {
+          "exerciseName": "Barbell Deadlift",
+          "note": "Supplemental: 5x10 @ 50-60% Training Max. Focus on crisp bar speed and consistent rest.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 120,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10
+            }
+          ]
+        },
+        {
+          "exerciseName": "Hanging Leg Raise",
+          "note": "Assistance: 3x10-15 controlled leg raises. Superset with Single-Arm Dumbbell Row.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 90,
+          "groupKey": "ws4-deadlift-assist-w2",
+          "groupName": "Deadlift Day Assistance",
+          "betweenExerciseRestSeconds": 15,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            }
+          ]
+        },
+        {
+          "exerciseName": "Single-Arm Dumbbell Row",
+          "note": "Assistance: 3x10-15 per side. Superset with Hanging Leg Raise.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 90,
+          "groupKey": "ws4-deadlift-assist-w2",
+          "groupName": "Deadlift Day Assistance",
+          "betweenExerciseRestSeconds": 15,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "refKey": "ws4-bench-day-w2",
+      "name": "Wave Strength & Volume: Bench Day Week 2",
+      "description": "Week 2 Bench Day — percentage-wave main lift + supplemental 5x10 volume and balanced assistance.",
+      "category": "Strength",
+      "trackingMode": "STRENGTH",
+      "exercises": [
+        {
+          "exerciseName": "Barbell Bench Press",
+          "note": "Week 2 3s Wave: 3/3/3+ AMRAP @ 70/80/90% Training Max. Final set is an AMRAP — rep out with 1-2 reps in reserve. Control eccentric, pause lightly on chest.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 180,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 3
+            },
+            {
+              "setType": "WORKING",
+              "reps": 3
+            },
+            {
+              "setType": "FAILURE",
+              "reps": 3
+            }
+          ]
+        },
+        {
+          "exerciseName": "Barbell Bench Press",
+          "note": "Supplemental: 5x10 @ 50-60% Training Max. Focus on crisp bar speed and consistent rest.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 90,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10
+            }
+          ]
+        },
+        {
+          "exerciseName": "Single-Arm Dumbbell Row",
+          "note": "Assistance: 3x10-15 per side. Superset with Dumbbell Biceps Curl.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 90,
+          "groupKey": "ws4-bench-assist-w2",
+          "groupName": "Bench Day Assistance",
+          "betweenExerciseRestSeconds": 15,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            }
+          ]
+        },
+        {
+          "exerciseName": "Dumbbell Biceps Curl",
+          "note": "Assistance: 3x10-15 strict curls. Superset with Single-Arm Dumbbell Row.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 90,
+          "groupKey": "ws4-bench-assist-w2",
+          "groupName": "Bench Day Assistance",
+          "betweenExerciseRestSeconds": 15,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "refKey": "ws4-squat-day-w2",
+      "name": "Wave Strength & Volume: Squat Day Week 2",
+      "description": "Week 2 Squat Day — percentage-wave main lift + supplemental 5x10 volume and balanced assistance.",
+      "category": "Strength",
+      "trackingMode": "STRENGTH",
+      "exercises": [
+        {
+          "exerciseName": "Barbell Back Squat",
+          "note": "Week 2 3s Wave: 3/3/3+ AMRAP @ 70/80/90% Training Max. Final set is an AMRAP — rep out with 1-2 reps in reserve.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 180,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 3
+            },
+            {
+              "setType": "WORKING",
+              "reps": 3
+            },
+            {
+              "setType": "FAILURE",
+              "reps": 3
+            }
+          ]
+        },
+        {
+          "exerciseName": "Barbell Back Squat",
+          "note": "Supplemental: 5x10 @ 50-60% Training Max. Focus on crisp bar speed and consistent rest.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 120,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10
+            }
+          ]
+        },
+        {
+          "exerciseName": "Dumbbell Romanian Deadlift",
+          "note": "Assistance: 3x10-12 hamstring hinge. Superset with Hanging Leg Raise.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 90,
+          "groupKey": "ws4-squat-assist-w2",
+          "groupName": "Squat Day Assistance",
+          "betweenExerciseRestSeconds": 15,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 12
+            }
+          ]
+        },
+        {
+          "exerciseName": "Hanging Leg Raise",
+          "note": "Assistance: 3x10-15 controlled core work. Superset with Dumbbell Romanian Deadlift.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 90,
+          "groupKey": "ws4-squat-assist-w2",
+          "groupName": "Squat Day Assistance",
+          "betweenExerciseRestSeconds": 15,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "refKey": "ws4-press-day-w3",
+      "name": "Wave Strength & Volume: Press Day Week 3",
+      "description": "Week 3 Press Day — percentage-wave main lift + supplemental 5x10 volume and balanced assistance.",
+      "category": "Strength",
+      "trackingMode": "STRENGTH",
+      "exercises": [
+        {
+          "exerciseName": "Barbell Overhead Press",
+          "note": "Week 3 5-3-1+ Peak Wave @ 75/85/95% Training Max. Final single+ set is an AMRAP — rep out with 1 rep in reserve.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 180,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 5
+            },
+            {
+              "setType": "WORKING",
+              "reps": 3
+            },
+            {
+              "setType": "FAILURE",
+              "reps": 1
+            }
+          ]
+        },
+        {
+          "exerciseName": "Barbell Overhead Press",
+          "note": "Supplemental: 5x10 @ 50-60% Training Max. Focus on crisp bar speed and consistent rest.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 90,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10
+            }
+          ]
+        },
+        {
+          "exerciseName": "Chin-Up",
+          "note": "Assistance: 3x8-12 vertical pull. Superset with Dumbbell Lateral Raise.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 90,
+          "groupKey": "ws4-press-assist-w3",
+          "groupName": "Press Day Assistance",
+          "betweenExerciseRestSeconds": 15,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            }
+          ]
+        },
+        {
+          "exerciseName": "Dumbbell Lateral Raise",
+          "note": "Assistance: 3x12-15 controlled lateral raises. Superset with Chin-Up.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 90,
+          "groupKey": "ws4-press-assist-w3",
+          "groupName": "Press Day Assistance",
+          "betweenExerciseRestSeconds": 15,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 15
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "refKey": "ws4-deadlift-day-w3",
+      "name": "Wave Strength & Volume: Deadlift Day Week 3",
+      "description": "Week 3 Deadlift Day — percentage-wave main lift + supplemental 5x10 volume and balanced assistance.",
+      "category": "Strength",
+      "trackingMode": "STRENGTH",
+      "exercises": [
+        {
+          "exerciseName": "Barbell Deadlift",
+          "note": "Week 3 5-3-1+ Peak Wave @ 75/85/95% Training Max. Final single+ set is an AMRAP — rep out with 1 rep in reserve. Full reset each rep.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 240,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 5
+            },
+            {
+              "setType": "WORKING",
+              "reps": 3
+            },
+            {
+              "setType": "FAILURE",
+              "reps": 1
+            }
+          ]
+        },
+        {
+          "exerciseName": "Barbell Deadlift",
+          "note": "Supplemental: 5x10 @ 50-60% Training Max. Focus on crisp bar speed and consistent rest.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 120,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10
+            }
+          ]
+        },
+        {
+          "exerciseName": "Hanging Leg Raise",
+          "note": "Assistance: 3x10-15 controlled leg raises. Superset with Single-Arm Dumbbell Row.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 90,
+          "groupKey": "ws4-deadlift-assist-w3",
+          "groupName": "Deadlift Day Assistance",
+          "betweenExerciseRestSeconds": 15,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            }
+          ]
+        },
+        {
+          "exerciseName": "Single-Arm Dumbbell Row",
+          "note": "Assistance: 3x10-15 per side. Superset with Hanging Leg Raise.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 90,
+          "groupKey": "ws4-deadlift-assist-w3",
+          "groupName": "Deadlift Day Assistance",
+          "betweenExerciseRestSeconds": 15,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "refKey": "ws4-bench-day-w3",
+      "name": "Wave Strength & Volume: Bench Day Week 3",
+      "description": "Week 3 Bench Day — percentage-wave main lift + supplemental 5x10 volume and balanced assistance.",
+      "category": "Strength",
+      "trackingMode": "STRENGTH",
+      "exercises": [
+        {
+          "exerciseName": "Barbell Bench Press",
+          "note": "Week 3 5-3-1+ Peak Wave @ 75/85/95% Training Max. Final single+ set is an AMRAP — rep out with 1 rep in reserve. Control eccentric, pause lightly on chest.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 180,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 5
+            },
+            {
+              "setType": "WORKING",
+              "reps": 3
+            },
+            {
+              "setType": "FAILURE",
+              "reps": 1
+            }
+          ]
+        },
+        {
+          "exerciseName": "Barbell Bench Press",
+          "note": "Supplemental: 5x10 @ 50-60% Training Max. Focus on crisp bar speed and consistent rest.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 90,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10
+            }
+          ]
+        },
+        {
+          "exerciseName": "Single-Arm Dumbbell Row",
+          "note": "Assistance: 3x10-15 per side. Superset with Dumbbell Biceps Curl.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 90,
+          "groupKey": "ws4-bench-assist-w3",
+          "groupName": "Bench Day Assistance",
+          "betweenExerciseRestSeconds": 15,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            }
+          ]
+        },
+        {
+          "exerciseName": "Dumbbell Biceps Curl",
+          "note": "Assistance: 3x10-15 strict curls. Superset with Single-Arm Dumbbell Row.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 90,
+          "groupKey": "ws4-bench-assist-w3",
+          "groupName": "Bench Day Assistance",
+          "betweenExerciseRestSeconds": 15,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "refKey": "ws4-squat-day-w3",
+      "name": "Wave Strength & Volume: Squat Day Week 3",
+      "description": "Week 3 Squat Day — percentage-wave main lift + supplemental 5x10 volume and balanced assistance.",
+      "category": "Strength",
+      "trackingMode": "STRENGTH",
+      "exercises": [
+        {
+          "exerciseName": "Barbell Back Squat",
+          "note": "Week 3 5-3-1+ Peak Wave @ 75/85/95% Training Max. Final single+ set is an AMRAP — rep out with 1 rep in reserve.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 180,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 5
+            },
+            {
+              "setType": "WORKING",
+              "reps": 3
+            },
+            {
+              "setType": "FAILURE",
+              "reps": 1
+            }
+          ]
+        },
+        {
+          "exerciseName": "Barbell Back Squat",
+          "note": "Supplemental: 5x10 @ 50-60% Training Max. Focus on crisp bar speed and consistent rest.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 120,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10
+            }
+          ]
+        },
+        {
+          "exerciseName": "Dumbbell Romanian Deadlift",
+          "note": "Assistance: 3x10-12 hamstring hinge. Superset with Hanging Leg Raise.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 90,
+          "groupKey": "ws4-squat-assist-w3",
+          "groupName": "Squat Day Assistance",
+          "betweenExerciseRestSeconds": 15,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 12
+            }
+          ]
+        },
+        {
+          "exerciseName": "Hanging Leg Raise",
+          "note": "Assistance: 3x10-15 controlled core work. Superset with Dumbbell Romanian Deadlift.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 90,
+          "groupKey": "ws4-squat-assist-w3",
+          "groupName": "Squat Day Assistance",
+          "betweenExerciseRestSeconds": 15,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "refKey": "ws4-press-day-w4",
+      "name": "Wave Strength & Volume: Press Day Week 4",
+      "description": "Week 4 Press Day — percentage-wave main lift + supplemental 5x10 volume and balanced assistance.",
+      "category": "Strength",
+      "trackingMode": "STRENGTH",
+      "exercises": [
+        {
+          "exerciseName": "Barbell Overhead Press",
+          "note": "Week 4 Deload: 3x5 @ 40/50/60% Training Max. No AMRAP. Focus on technique, bar speed, and recovery.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 180,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 5
+            },
+            {
+              "setType": "WORKING",
+              "reps": 5
+            },
+            {
+              "setType": "WORKING",
+              "reps": 5
+            }
+          ]
+        },
+        {
+          "exerciseName": "Barbell Overhead Press",
+          "note": "Deload supplemental: 3x10 light @ 40-50% Training Max.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 90,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10
+            }
+          ]
+        },
+        {
+          "exerciseName": "Chin-Up",
+          "note": "Deload assistance: 2x8 light. Superset with Dumbbell Lateral Raise.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 90,
+          "groupKey": "ws4-press-assist-w4",
+          "groupName": "Press Day Assistance",
+          "betweenExerciseRestSeconds": 15,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 8
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8
+            }
+          ]
+        },
+        {
+          "exerciseName": "Dumbbell Lateral Raise",
+          "note": "Deload assistance: 2x12 light. Superset with Chin-Up.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 90,
+          "groupKey": "ws4-press-assist-w4",
+          "groupName": "Press Day Assistance",
+          "betweenExerciseRestSeconds": 15,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "refKey": "ws4-deadlift-day-w4",
+      "name": "Wave Strength & Volume: Deadlift Day Week 4",
+      "description": "Week 4 Deadlift Day — percentage-wave main lift + supplemental 5x10 volume and balanced assistance.",
+      "category": "Strength",
+      "trackingMode": "STRENGTH",
+      "exercises": [
+        {
+          "exerciseName": "Barbell Deadlift",
+          "note": "Week 4 Deload: 3x5 @ 40/50/60% Training Max. No AMRAP. Focus on technique, bar speed, and recovery. Full reset each rep.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 240,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 5
+            },
+            {
+              "setType": "WORKING",
+              "reps": 5
+            },
+            {
+              "setType": "WORKING",
+              "reps": 5
+            }
+          ]
+        },
+        {
+          "exerciseName": "Barbell Deadlift",
+          "note": "Deload supplemental: 3x10 light @ 40-50% Training Max.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 120,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10
+            }
+          ]
+        },
+        {
+          "exerciseName": "Hanging Leg Raise",
+          "note": "Deload assistance: 2x10 light. Superset with Single-Arm Dumbbell Row.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 90,
+          "groupKey": "ws4-deadlift-assist-w4",
+          "groupName": "Deadlift Day Assistance",
+          "betweenExerciseRestSeconds": 15,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10
+            }
+          ]
+        },
+        {
+          "exerciseName": "Single-Arm Dumbbell Row",
+          "note": "Deload assistance: 2x10 light per side. Superset with Hanging Leg Raise.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 90,
+          "groupKey": "ws4-deadlift-assist-w4",
+          "groupName": "Deadlift Day Assistance",
+          "betweenExerciseRestSeconds": 15,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "refKey": "ws4-bench-day-w4",
+      "name": "Wave Strength & Volume: Bench Day Week 4",
+      "description": "Week 4 Bench Day — percentage-wave main lift + supplemental 5x10 volume and balanced assistance.",
+      "category": "Strength",
+      "trackingMode": "STRENGTH",
+      "exercises": [
+        {
+          "exerciseName": "Barbell Bench Press",
+          "note": "Week 4 Deload: 3x5 @ 40/50/60% Training Max. No AMRAP. Focus on technique, bar speed, and recovery. Control eccentric, pause lightly on chest.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 180,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 5
+            },
+            {
+              "setType": "WORKING",
+              "reps": 5
+            },
+            {
+              "setType": "WORKING",
+              "reps": 5
+            }
+          ]
+        },
+        {
+          "exerciseName": "Barbell Bench Press",
+          "note": "Deload supplemental: 3x10 light @ 40-50% Training Max.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 90,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10
+            }
+          ]
+        },
+        {
+          "exerciseName": "Single-Arm Dumbbell Row",
+          "note": "Deload assistance: 2x10 light per side. Superset with Dumbbell Biceps Curl.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 90,
+          "groupKey": "ws4-bench-assist-w4",
+          "groupName": "Bench Day Assistance",
+          "betweenExerciseRestSeconds": 15,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10
+            }
+          ]
+        },
+        {
+          "exerciseName": "Dumbbell Biceps Curl",
+          "note": "Deload assistance: 2x10 light. Superset with Single-Arm Dumbbell Row.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 90,
+          "groupKey": "ws4-bench-assist-w4",
+          "groupName": "Bench Day Assistance",
+          "betweenExerciseRestSeconds": 15,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "refKey": "ws4-squat-day-w4",
+      "name": "Wave Strength & Volume: Squat Day Week 4",
+      "description": "Week 4 Squat Day — percentage-wave main lift + supplemental 5x10 volume and balanced assistance.",
+      "category": "Strength",
+      "trackingMode": "STRENGTH",
+      "exercises": [
+        {
+          "exerciseName": "Barbell Back Squat",
+          "note": "Week 4 Deload: 3x5 @ 40/50/60% Training Max. No AMRAP. Focus on technique, bar speed, and recovery.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 180,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 5
+            },
+            {
+              "setType": "WORKING",
+              "reps": 5
+            },
+            {
+              "setType": "WORKING",
+              "reps": 5
+            }
+          ]
+        },
+        {
+          "exerciseName": "Barbell Back Squat",
+          "note": "Deload supplemental: 3x10 light @ 40-50% Training Max.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 120,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10
+            }
+          ]
+        },
+        {
+          "exerciseName": "Dumbbell Romanian Deadlift",
+          "note": "Deload assistance: 2x10 light. Superset with Hanging Leg Raise.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 90,
+          "groupKey": "ws4-squat-assist-w4",
+          "groupName": "Squat Day Assistance",
+          "betweenExerciseRestSeconds": 15,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10
+            }
+          ]
+        },
+        {
+          "exerciseName": "Hanging Leg Raise",
+          "note": "Deload assistance: 2x10 light. Superset with Dumbbell Romanian Deadlift.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 90,
+          "groupKey": "ws4-squat-assist-w4",
+          "groupName": "Squat Day Assistance",
+          "betweenExerciseRestSeconds": 15,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "programs": [
+    {
+      "name": "4-Week Wave Strength & Volume",
+      "description": "Repeatable 4-week percentage-wave strength block across 4 upper/lower days per week. Each main lift follows a 5s / 3s / 5-3-1+ wave with an AMRAP top set, backed by 5x10 supplemental volume at 50-60% Training Max plus balanced assistance work. Week 4 is a light deload. Set your Training Max at roughly 90% of your current 1RM and let the wave percentages drive loading.",
+      "structureType": "MULTI_WEEK_SCHEDULE",
+      "phaseBlocks": [
+        {
+          "blockName": "Week 1: 5s Wave (65/75/85% TM)",
+          "repeatWeeks": 1,
+          "weekDays": [
+            {
+              "dayOffset": 0,
+              "routineRef": "ws4-press-day-w1",
+              "fallbackTitle": "Press Day",
+              "isRestDay": false,
+              "notes": "Session 1: Overhead Press 5/5/5+ @ 65/75/85% Training Max. Final set AMRAP."
+            },
+            {
+              "dayOffset": 1,
+              "routineRef": "ws4-deadlift-day-w1",
+              "fallbackTitle": "Deadlift Day",
+              "isRestDay": false,
+              "notes": "Session 2: Deadlift 5/5/5+ @ 65/75/85% Training Max. Final set AMRAP."
+            },
+            {
+              "dayOffset": 2,
+              "isRestDay": true,
+              "fallbackTitle": "Rest Day"
+            },
+            {
+              "dayOffset": 3,
+              "routineRef": "ws4-bench-day-w1",
+              "fallbackTitle": "Bench Day",
+              "isRestDay": false,
+              "notes": "Session 3: Bench Press 5/5/5+ @ 65/75/85% Training Max. Final set AMRAP."
+            },
+            {
+              "dayOffset": 4,
+              "routineRef": "ws4-squat-day-w1",
+              "fallbackTitle": "Squat Day",
+              "isRestDay": false,
+              "notes": "Session 4: Back Squat 5/5/5+ @ 65/75/85% Training Max. Final set AMRAP."
+            },
+            {
+              "dayOffset": 5,
+              "isRestDay": true,
+              "fallbackTitle": "Rest Day"
+            },
+            {
+              "dayOffset": 6,
+              "isRestDay": true,
+              "fallbackTitle": "Rest Day"
+            }
+          ]
+        },
+        {
+          "blockName": "Week 2: 3s Wave (70/80/90% TM)",
+          "repeatWeeks": 1,
+          "weekDays": [
+            {
+              "dayOffset": 0,
+              "routineRef": "ws4-press-day-w2",
+              "fallbackTitle": "Press Day",
+              "isRestDay": false,
+              "notes": "Session 1: Overhead Press 3/3/3+ @ 70/80/90% Training Max. Final set AMRAP."
+            },
+            {
+              "dayOffset": 1,
+              "routineRef": "ws4-deadlift-day-w2",
+              "fallbackTitle": "Deadlift Day",
+              "isRestDay": false,
+              "notes": "Session 2: Deadlift 3/3/3+ @ 70/80/90% Training Max. Final set AMRAP."
+            },
+            {
+              "dayOffset": 2,
+              "isRestDay": true,
+              "fallbackTitle": "Rest Day"
+            },
+            {
+              "dayOffset": 3,
+              "routineRef": "ws4-bench-day-w2",
+              "fallbackTitle": "Bench Day",
+              "isRestDay": false,
+              "notes": "Session 3: Bench Press 3/3/3+ @ 70/80/90% Training Max. Final set AMRAP."
+            },
+            {
+              "dayOffset": 4,
+              "routineRef": "ws4-squat-day-w2",
+              "fallbackTitle": "Squat Day",
+              "isRestDay": false,
+              "notes": "Session 4: Back Squat 3/3/3+ @ 70/80/90% Training Max. Final set AMRAP."
+            },
+            {
+              "dayOffset": 5,
+              "isRestDay": true,
+              "fallbackTitle": "Rest Day"
+            },
+            {
+              "dayOffset": 6,
+              "isRestDay": true,
+              "fallbackTitle": "Rest Day"
+            }
+          ]
+        },
+        {
+          "blockName": "Week 3: Peak Wave (75/85/95% TM)",
+          "repeatWeeks": 1,
+          "weekDays": [
+            {
+              "dayOffset": 0,
+              "routineRef": "ws4-press-day-w3",
+              "fallbackTitle": "Press Day",
+              "isRestDay": false,
+              "notes": "Session 1: Overhead Press 5-3-1+ @ 75/85/95% Training Max. Final single+ set AMRAP."
+            },
+            {
+              "dayOffset": 1,
+              "routineRef": "ws4-deadlift-day-w3",
+              "fallbackTitle": "Deadlift Day",
+              "isRestDay": false,
+              "notes": "Session 2: Deadlift 5-3-1+ @ 75/85/95% Training Max. Final single+ set AMRAP."
+            },
+            {
+              "dayOffset": 2,
+              "isRestDay": true,
+              "fallbackTitle": "Rest Day"
+            },
+            {
+              "dayOffset": 3,
+              "routineRef": "ws4-bench-day-w3",
+              "fallbackTitle": "Bench Day",
+              "isRestDay": false,
+              "notes": "Session 3: Bench Press 5-3-1+ @ 75/85/95% Training Max. Final single+ set AMRAP."
+            },
+            {
+              "dayOffset": 4,
+              "routineRef": "ws4-squat-day-w3",
+              "fallbackTitle": "Squat Day",
+              "isRestDay": false,
+              "notes": "Session 4: Back Squat 5-3-1+ @ 75/85/95% Training Max. Final single+ set AMRAP."
+            },
+            {
+              "dayOffset": 5,
+              "isRestDay": true,
+              "fallbackTitle": "Rest Day"
+            },
+            {
+              "dayOffset": 6,
+              "isRestDay": true,
+              "fallbackTitle": "Rest Day"
+            }
+          ]
+        },
+        {
+          "blockName": "Week 4: Deload (40/50/60% TM)",
+          "repeatWeeks": 1,
+          "weekDays": [
+            {
+              "dayOffset": 0,
+              "routineRef": "ws4-press-day-w4",
+              "fallbackTitle": "Press Day",
+              "isRestDay": false,
+              "notes": "Session 1: Overhead Press 3x5 @ 40/50/60% Training Max. No AMRAP — technique focus."
+            },
+            {
+              "dayOffset": 1,
+              "routineRef": "ws4-deadlift-day-w4",
+              "fallbackTitle": "Deadlift Day",
+              "isRestDay": false,
+              "notes": "Session 2: Deadlift 3x5 @ 40/50/60% Training Max. No AMRAP — technique focus."
+            },
+            {
+              "dayOffset": 2,
+              "isRestDay": true,
+              "fallbackTitle": "Rest Day"
+            },
+            {
+              "dayOffset": 3,
+              "routineRef": "ws4-bench-day-w4",
+              "fallbackTitle": "Bench Day",
+              "isRestDay": false,
+              "notes": "Session 3: Bench Press 3x5 @ 40/50/60% Training Max. No AMRAP — technique focus."
+            },
+            {
+              "dayOffset": 4,
+              "routineRef": "ws4-squat-day-w4",
+              "fallbackTitle": "Squat Day",
+              "isRestDay": false,
+              "notes": "Session 4: Back Squat 3x5 @ 40/50/60% Training Max. No AMRAP — technique focus."
+            },
+            {
+              "dayOffset": 5,
+              "isRestDay": true,
+              "fallbackTitle": "Rest Day"
+            },
+            {
+              "dayOffset": 6,
+              "isRestDay": true,
+              "fallbackTitle": "Rest Day"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

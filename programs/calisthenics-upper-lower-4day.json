@@ -1,0 +1,815 @@
+{
+  "format": "strength.bundle",
+  "schemaVersion": 1,
+  "exercises": [
+    {
+      "name": "Single-Leg Calf Raise",
+      "aliases": [
+        "Bodyweight Single-Leg Calf Raise",
+        "Unilateral Calf Raise"
+      ],
+      "bodyParts": [
+        "Legs"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "targetMuscles": [
+        "Gastrocnemius",
+        "Soleus"
+      ],
+      "secondaryMuscles": [
+        "Tibialis Anterior"
+      ],
+      "primaryMovementPattern": "Isolation",
+      "category": "Bodyweight",
+      "difficulty": "Beginner",
+      "mechanics": "Isolation",
+      "trackingType": "BODYWEIGHT_REPS",
+      "instructions": [
+        "Stand on one foot near a wall or a spot for light balance support, the other foot lifted off the floor.",
+        "Rise onto the ball of the standing foot as high as possible, keeping the knee straight and the toe of the standing foot pointed straight ahead.",
+        "Pause briefly at the top, then lower under control until the heel touches the floor or nearly touches it.",
+        "Complete all reps on one leg, then switch sides."
+      ],
+      "formCues": [
+        "Drive through the big toe, not the toe of the raised foot",
+        "Keep the standing knee straight so the calf does the work",
+        "Lower with control, never bounce on the foot",
+        "Switch legs only after completing the prescribed rep count"
+      ],
+      "commonMistakes": [
+        "Swinging the knee forward at the bottom",
+        "Rising on the toes of the lifted foot",
+        "Counting reps across both legs on a single leg set"
+      ]
+    },
+    {
+      "name": "Bodyweight Bulgarian Split Squat",
+      "aliases": [
+        "Bodyweight Split Squat with Rear Foot Elevated",
+        "Rear Foot Elevated Split Squat"
+      ],
+      "bodyParts": [
+        "Legs"
+      ],
+      "equipment": [
+        "Bodyweight",
+        "Bench"
+      ],
+      "targetMuscles": [
+        "Quadriceps",
+        "Glutes"
+      ],
+      "secondaryMuscles": [
+        "Hamstrings",
+        "Core",
+        "Hip Flexors"
+      ],
+      "primaryMovementPattern": "Lunge",
+      "category": "Bodyweight",
+      "difficulty": "Intermediate",
+      "mechanics": "Compound",
+      "trackingType": "BODYWEIGHT_REPS",
+      "instructions": [
+        "Place the rear foot elevated on a bench and set the front foot about two steps ahead, hip-width apart.",
+        "Lower by bending the front knee and driving the hips back until the front thigh is at or below parallel with the floor.",
+        "Keep the front knee tracking over the front foot and the chest proud throughout the rep.",
+        "Push through the front foot to return to the standing position, then switch legs."
+      ],
+      "formCues": [
+        "Keep the front shin near vertical and track the knee over the front toes",
+        "Brace the core with a slight forward torso lean to load the front leg",
+        "Drive smoothly through the full front foot without pushing off the rear toes"
+      ],
+      "commonMistakes": [
+        "Kicking the elevated foot up during the rep",
+        "Going too deep when the front hip is unable to stay under the shoulder",
+        "Skipping the prescribed rep count per leg"
+      ]
+    }
+  ],
+  "routines": [
+    {
+      "refKey": "cali-ul-upper-strength",
+      "name": "Calisthenics Upper / Lower: Upper Strength Session",
+      "description": "Upper push/pull volume: vertical pull, vertical push, horizontal pull, horizontal push, and an isometric core finisher.",
+      "category": "Calisthenics",
+      "trackingMode": "STRENGTH",
+      "exercises": [
+        {
+          "exerciseName": "Pull-Up",
+          "note": "Antagonist pair with Parallel Bar Dip. Control the descent and add a rep each week toward the top of the range.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 150,
+          "groupKey": "cali-ul-upper-push-pull",
+          "groupName": "Pull-Up & Dip Pair",
+          "betweenExerciseRestSeconds": 30,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 5,
+              "targetRepsMax": 8
+            },
+            {
+              "setType": "WORKING",
+              "reps": 5,
+              "targetRepsMax": 8
+            },
+            {
+              "setType": "WORKING",
+              "reps": 5,
+              "targetRepsMax": 8
+            }
+          ]
+        },
+        {
+          "exerciseName": "Parallel Bar Dip",
+          "note": "Lower to full elbow bend with upright/slight lean; keep shoulders packed.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 150,
+          "groupKey": "cali-ul-upper-push-pull",
+          "groupName": "Pull-Up & Dip Pair",
+          "betweenExerciseRestSeconds": 30,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 5,
+              "targetRepsMax": 8
+            },
+            {
+              "setType": "WORKING",
+              "reps": 5,
+              "targetRepsMax": 8
+            },
+            {
+              "setType": "WORKING",
+              "reps": 5,
+              "targetRepsMax": 8
+            }
+          ]
+        },
+        {
+          "exerciseName": "Pike Push-Up",
+          "note": "Shoulder taps on a low surface are optional; keep hips high and push the crown toward the floor.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 120,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 3,
+              "targetRepsMax": 6
+            },
+            {
+              "setType": "WORKING",
+              "reps": 3,
+              "targetRepsMax": 8
+            },
+            {
+              "setType": "WORKING",
+              "reps": 3,
+              "targetRepsMax": 8
+            }
+          ]
+        },
+        {
+          "exerciseName": "Inverted Row",
+          "note": "Body rigid from heels to shoulders; row to lower sternum.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 120,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            }
+          ]
+        },
+        {
+          "exerciseName": "Diamond Push-Up",
+          "note": "Elbows in line with the body; progress from knee support if needed.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 90,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            }
+          ]
+        },
+        {
+          "exerciseName": "Hollow Body Hold",
+          "note": "Posterior pelvic tilt, squeeze glutes and brace abs for the full hold.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "durationSeconds": 40
+            },
+            {
+              "setType": "WORKING",
+              "durationSeconds": 40
+            },
+            {
+              "setType": "WORKING",
+              "durationSeconds": 40
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "refKey": "cali-ul-lower-core-a",
+      "name": "Calisthenics Upper / Lower: Lower & Core A Session",
+      "description": "Unilateral leg work, posterior chain, hanging core, and a side plank.",
+      "category": "Calisthenics",
+      "trackingMode": "STRENGTH",
+      "exercises": [
+        {
+          "exerciseName": "Assisted Pistol Squat",
+          "note": "Progress from the assisted variation as strength allows; use the same box for every set.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 150,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 5,
+              "targetRepsMax": 7
+            },
+            {
+              "setType": "WORKING",
+              "reps": 5,
+              "targetRepsMax": 7
+            },
+            {
+              "setType": "WORKING",
+              "reps": 5,
+              "targetRepsMax": 7
+            }
+          ]
+        },
+        {
+          "exerciseName": "Jump Squat",
+          "note": "Land softly and immediately push back up to standing; reset between reps.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 90,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            }
+          ]
+        },
+        {
+          "exerciseName": "Single-Leg Calf Raise",
+          "note": "Alternate legs each set and add one rep when all sets reach the top of the range.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 15
+            }
+          ]
+        },
+        {
+          "exerciseName": "Reverse Nordic Curl",
+          "note": "Keep the hips supported; lower by sliding the chest toward the floor under control.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 90,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 6,
+              "targetRepsMax": 8
+            },
+            {
+              "setType": "WORKING",
+              "reps": 6,
+              "targetRepsMax": 8
+            },
+            {
+              "setType": "WORKING",
+              "reps": 6,
+              "targetRepsMax": 8
+            }
+          ]
+        },
+        {
+          "exerciseName": "Hanging Leg Raise",
+          "note": "Hinge at the hips and raise until the shoulders pass the bar; lower under control.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            }
+          ]
+        },
+        {
+          "exerciseName": "Side Plank",
+          "note": "Hold for the full duration on each side without hip rotation.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "durationSeconds": 30
+            },
+            {
+              "setType": "WORKING",
+              "durationSeconds": 30
+            },
+            {
+              "setType": "WORKING",
+              "durationSeconds": 30
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "refKey": "cali-ul-upper-volume-rings",
+      "name": "Calisthenics Upper / Lower: Upper Volume / Rings Session",
+      "description": "Ring-supported horizontal work plus vertical push progression and ring triceps finisher.",
+      "category": "Calisthenics",
+      "trackingMode": "STRENGTH",
+      "exercises": [
+        {
+          "exerciseName": "Ring Row",
+          "note": "Pull with straight arms to the top of the rings; keep shoulders set.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 120,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            }
+          ]
+        },
+        {
+          "exerciseName": "Ring Push-Up",
+          "note": "Keep the body straight and lower the chest to the ring surface.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 120,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            }
+          ]
+        },
+        {
+          "exerciseName": "Ring Dip",
+          "note": "Lower to about a quarter-depth dip with control.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 180,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 6,
+              "targetRepsMax": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 6,
+              "targetRepsMax": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 6,
+              "targetRepsMax": 10
+            }
+          ]
+        },
+        {
+          "exerciseName": "Wall Handstand Hold",
+          "note": "Engage the core and glutes, then hold at the top position.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 90,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "durationSeconds": 25
+            },
+            {
+              "setType": "WORKING",
+              "durationSeconds": 25
+            },
+            {
+              "setType": "WORKING",
+              "durationSeconds": 25
+            },
+            {
+              "setType": "WORKING",
+              "durationSeconds": 25
+            }
+          ]
+        },
+        {
+          "exerciseName": "Ring Tricep Extension",
+          "note": "Grouped finisher with Ring Face Pull.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            }
+          ],
+          "groupKey": "cali-ul-rings-finisher",
+          "groupName": "Ring Triceps & Face Pull Pair",
+          "betweenExerciseRestSeconds": 20
+        },
+        {
+          "exerciseName": "Ring Face Pull",
+          "note": "Pull the ring handles to the forehead with external rotation.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 15
+            }
+          ],
+          "groupKey": "cali-ul-rings-finisher",
+          "groupName": "Ring Triceps & Face Pull Pair",
+          "betweenExerciseRestSeconds": 20
+        }
+      ]
+    },
+    {
+      "refKey": "cali-ul-lower-core-b",
+      "name": "Calisthenics Upper / Lower: Lower & Core B Session",
+      "description": "Split squat progression, reverse lunges, single-leg glute/calf work, and a floor L-sit.",
+      "category": "Calisthenics",
+      "trackingMode": "STRENGTH",
+      "exercises": [
+        {
+          "exerciseName": "Bodyweight Bulgarian Split Squat",
+          "note": "Keep the front knee over the front foot; go to the prescribed depth and switch legs each set.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 150,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            }
+          ]
+        },
+        {
+          "exerciseName": "Bodyweight Reverse Lunge",
+          "note": "Step back into a deep reverse lunge and push through the front foot to return.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 90,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 12
+            }
+          ]
+        },
+        {
+          "exerciseName": "Single-Leg Glute Bridge",
+          "note": "Alternate legs each set and add a rep when all sets reach the top of the range.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 12
+            }
+          ]
+        },
+        {
+          "exerciseName": "Single-Leg Calf Raise",
+          "note": "Alternate legs each set; pause at the top.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 15
+            }
+          ]
+        },
+        {
+          "exerciseName": "Hanging Knee Raise",
+          "note": "Hinge at the hips until shoulders pass the bar; lower under control.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 14
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 14
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 14
+            }
+          ]
+        },
+        {
+          "exerciseName": "Floor L-Sit",
+          "note": "Posterior pelvic tilt and straight arms; hold for the full duration.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "durationSeconds": 20
+            },
+            {
+              "setType": "WORKING",
+              "durationSeconds": 20
+            },
+            {
+              "setType": "WORKING",
+              "durationSeconds": 20
+            },
+            {
+              "setType": "WORKING",
+              "durationSeconds": 20
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "programs": [
+    {
+      "name": "Calisthenics Upper / Lower (4-Day)",
+      "description": "8-week intermediate 4-day-per-week upper/lower calisthenics progression building vertical and horizontal push/pull strength, unilateral leg power, and core control in two 4-week phase blocks.",
+      "structureType": "MULTI_WEEK_SCHEDULE",
+      "phaseBlocks": [
+        {
+          "blockName": "Volume Accumulation (Weeks 1-4)",
+          "repeatWeeks": 4,
+          "weekDays": [
+            {
+              "dayOffset": 0,
+              "routineRef": "cali-ul-upper-strength",
+              "fallbackTitle": "Upper Strength Session",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 1,
+              "routineRef": "cali-ul-lower-core-a",
+              "fallbackTitle": "Lower & Core A Session",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 2,
+              "isRestDay": true,
+              "fallbackTitle": "Rest Day"
+            },
+            {
+              "dayOffset": 3,
+              "routineRef": "cali-ul-upper-volume-rings",
+              "fallbackTitle": "Upper Volume / Rings Session",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 4,
+              "routineRef": "cali-ul-lower-core-b",
+              "fallbackTitle": "Lower & Core B Session",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 5,
+              "isRestDay": true,
+              "fallbackTitle": "Rest Day"
+            },
+            {
+              "dayOffset": 6,
+              "isRestDay": true,
+              "fallbackTitle": "Rest Day"
+            }
+          ]
+        },
+        {
+          "blockName": "Intensity & Skill Progression (Weeks 5-8)",
+          "repeatWeeks": 4,
+          "weekDays": [
+            {
+              "dayOffset": 0,
+              "routineRef": "cali-ul-upper-strength",
+              "fallbackTitle": "Upper Strength Session",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 1,
+              "routineRef": "cali-ul-lower-core-a",
+              "fallbackTitle": "Lower & Core A Session",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 2,
+              "isRestDay": true,
+              "fallbackTitle": "Rest Day"
+            },
+            {
+              "dayOffset": 3,
+              "routineRef": "cali-ul-upper-volume-rings",
+              "fallbackTitle": "Upper Volume / Rings Session",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 4,
+              "routineRef": "cali-ul-lower-core-b",
+              "fallbackTitle": "Lower & Core B Session",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 5,
+              "isRestDay": true,
+              "fallbackTitle": "Rest Day"
+            },
+            {
+              "dayOffset": 6,
+              "isRestDay": true,
+              "fallbackTitle": "Rest Day"
+            }
+          ],
+          "dayOverrides": {
+            "21": {
+              "dayOffset": 21,
+              "routineRef": "cali-ul-upper-strength",
+              "fallbackTitle": "Upper Strength Session",
+              "notes": "Deload week: perform half the prescribed working sets at RPE 6-7."
+            },
+            "22": {
+              "dayOffset": 22,
+              "routineRef": "cali-ul-lower-core-a",
+              "fallbackTitle": "Lower & Core A Session",
+              "notes": "Deload week: reduce working sets and lower rep targets by half."
+            },
+            "24": {
+              "dayOffset": 24,
+              "routineRef": "cali-ul-upper-volume-rings",
+              "fallbackTitle": "Upper Volume / Rings Session",
+              "notes": "Deload week: reduce working sets and lower rep targets by half."
+            },
+            "25": {
+              "dayOffset": 25,
+              "routineRef": "cali-ul-lower-core-b",
+              "fallbackTitle": "Lower & Core B Session",
+              "notes": "Deload week: reduce working sets and lower rep targets by half."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

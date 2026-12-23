@@ -1,0 +1,447 @@
+{
+  "format": "strength.bundle",
+  "schemaVersion": 1,
+  "exercises": [],
+  "routines": [
+    {
+      "refKey": "workout-a",
+      "name": "Full-Body 5×5 + Accessories: Workout A",
+      "description": "Primary 5×5 compound barbell session with accessory work for traps, arms, posterior chain, and core.",
+      "category": "Strength",
+      "trackingMode": "STRENGTH",
+      "exercises": [
+        {
+          "exerciseName": "Barbell Back Squat",
+          "note": "Add 2.5 kg next session when all 5 sets hit 5 reps.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 180,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 5
+            },
+            {
+              "setType": "WORKING",
+              "reps": 5
+            },
+            {
+              "setType": "WORKING",
+              "reps": 5
+            },
+            {
+              "setType": "WORKING",
+              "reps": 5
+            },
+            {
+              "setType": "WORKING",
+              "reps": 5
+            }
+          ]
+        },
+        {
+          "exerciseName": "Barbell Bench Press",
+          "note": "Control eccentric, pause lightly on chest. Add 2.5 kg when all sets hit 5 reps.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 180,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 5
+            },
+            {
+              "setType": "WORKING",
+              "reps": 5
+            },
+            {
+              "setType": "WORKING",
+              "reps": 5
+            },
+            {
+              "setType": "WORKING",
+              "reps": 5
+            },
+            {
+              "setType": "WORKING",
+              "reps": 5
+            }
+          ]
+        },
+        {
+          "exerciseName": "Barbell Bent Over Row",
+          "note": "Add 2.5 kg when all sets hit 5 reps.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 180,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 5
+            },
+            {
+              "setType": "WORKING",
+              "reps": 5
+            },
+            {
+              "setType": "WORKING",
+              "reps": 5
+            },
+            {
+              "setType": "WORKING",
+              "reps": 5
+            },
+            {
+              "setType": "WORKING",
+              "reps": 5
+            }
+          ]
+        },
+        {
+          "exerciseName": "Barbell Shrug",
+          "note": "Squeeze traps at top, hold 1s. Use 60-90s rest.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 90,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 8
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8
+            }
+          ]
+        },
+        {
+          "exerciseName": "EZ-Bar Skull Crusher",
+          "note": "Keep elbows tucked. Use 60-90s rest.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 90,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 8
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8
+            }
+          ]
+        },
+        {
+          "exerciseName": "Barbell Biceps Curl",
+          "note": "Full extension, controlled negative. Use 60-90s rest.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 90,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 8
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8
+            }
+          ]
+        },
+        {
+          "exerciseName": "Hyperextension",
+          "note": "Bodyweight; add weight when 2x15 easy. Use 60s rest.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10
+            }
+          ]
+        },
+        {
+          "exerciseName": "Cable Crunch",
+          "note": "Target 10-15 reps. Use 60s rest.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "refKey": "workout-b",
+      "name": "Full-Body 5×5 + Accessories: Workout B",
+      "description": "Heavy hinge and vertical push 5×5 session with close-grip pressing and arm/core accessories.",
+      "category": "Strength",
+      "trackingMode": "STRENGTH",
+      "exercises": [
+        {
+          "exerciseName": "Barbell Back Squat",
+          "note": "Add 2.5 kg next session when all 5 sets hit 5 reps.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 180,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 5
+            },
+            {
+              "setType": "WORKING",
+              "reps": 5
+            },
+            {
+              "setType": "WORKING",
+              "reps": 5
+            },
+            {
+              "setType": "WORKING",
+              "reps": 5
+            },
+            {
+              "setType": "WORKING",
+              "reps": 5
+            }
+          ]
+        },
+        {
+          "exerciseName": "Barbell Deadlift",
+          "note": "Single heavy set; full reset each rep. Add 5 kg when 5 reps clean.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 240,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 5
+            }
+          ]
+        },
+        {
+          "exerciseName": "Barbell Overhead Press",
+          "note": "Add 2.5 kg when all 5 sets hit 5 reps.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 180,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 5
+            },
+            {
+              "setType": "WORKING",
+              "reps": 5
+            },
+            {
+              "setType": "WORKING",
+              "reps": 5
+            },
+            {
+              "setType": "WORKING",
+              "reps": 5
+            },
+            {
+              "setType": "WORKING",
+              "reps": 5
+            }
+          ]
+        },
+        {
+          "exerciseName": "Barbell Bent Over Row",
+          "note": "Use ~90% of your 5RM. Add 2.5 kg when all sets hit 5 reps.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 180,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 5
+            },
+            {
+              "setType": "WORKING",
+              "reps": 5
+            },
+            {
+              "setType": "WORKING",
+              "reps": 5
+            },
+            {
+              "setType": "WORKING",
+              "reps": 5
+            },
+            {
+              "setType": "WORKING",
+              "reps": 5
+            }
+          ]
+        },
+        {
+          "exerciseName": "Close-Grip Barbell Bench Press",
+          "note": "Narrow grip targets triceps. Use 60-90s rest.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 90,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 8
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8
+            }
+          ]
+        },
+        {
+          "exerciseName": "Barbell Biceps Curl",
+          "note": "Full extension, controlled negative. Use 60-90s rest.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 90,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 8
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8
+            }
+          ]
+        },
+        {
+          "exerciseName": "Cable Crunch",
+          "note": "Target 10-15 reps. Use 60s rest.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "programs": [
+    {
+      "name": "Full-Body 5×5 + Accessories",
+      "description": "High-volume novice barbell strength plus hypertrophy split pairing 5×5 compounds with targeted arm, posterior-chain, and core accessories across 12 weeks. Alternating workouts keep frequency high while managing fatigue.",
+      "structureType": "MULTI_WEEK_SCHEDULE",
+      "phaseBlocks": [
+        {
+          "blockName": "Linear Progression (Weeks 1–12)",
+          "repeatWeeks": 12,
+          "weekDays": [
+            {
+              "dayOffset": 0,
+              "isRestDay": false,
+              "fallbackTitle": "Workout A",
+              "routineRef": "workout-a",
+              "notes": "Session 1 — Workout A (odd weeks)"
+            },
+            {
+              "dayOffset": 1,
+              "isRestDay": true,
+              "fallbackTitle": "Rest Day",
+              "notes": "Recovery day"
+            },
+            {
+              "dayOffset": 2,
+              "isRestDay": false,
+              "fallbackTitle": "Workout B",
+              "routineRef": "workout-b",
+              "notes": "Session 2 — Workout B (odd weeks)"
+            },
+            {
+              "dayOffset": 3,
+              "isRestDay": true,
+              "fallbackTitle": "Rest Day",
+              "notes": "Recovery day"
+            },
+            {
+              "dayOffset": 4,
+              "isRestDay": false,
+              "fallbackTitle": "Workout A",
+              "routineRef": "workout-a",
+              "notes": "Session 3 — Workout A (odd weeks)"
+            },
+            {
+              "dayOffset": 5,
+              "isRestDay": true,
+              "fallbackTitle": "Rest Day",
+              "notes": "Recovery day"
+            },
+            {
+              "dayOffset": 6,
+              "isRestDay": true,
+              "fallbackTitle": "Rest Day",
+              "notes": "Recovery day"
+            }
+          ],
+          "dayOverrides": {
+            "7": { "dayOffset": 7, "routineRef": "workout-b", "fallbackTitle": "Workout B", "isRestDay": false, "notes": "Even week — Session 1 (Workout B)" },
+            "9": { "dayOffset": 9, "routineRef": "workout-a", "fallbackTitle": "Workout A", "isRestDay": false, "notes": "Even week — Session 2 (Workout A)" },
+            "11": { "dayOffset": 11, "routineRef": "workout-b", "fallbackTitle": "Workout B", "isRestDay": false, "notes": "Even week — Session 3 (Workout B)" },
+            "21": { "dayOffset": 21, "routineRef": "workout-b", "fallbackTitle": "Workout B", "isRestDay": false, "notes": "Even week — Session 1 (Workout B)" },
+            "23": { "dayOffset": 23, "routineRef": "workout-a", "fallbackTitle": "Workout A", "isRestDay": false, "notes": "Even week — Session 2 (Workout A)" },
+            "25": { "dayOffset": 25, "routineRef": "workout-b", "fallbackTitle": "Workout B", "isRestDay": false, "notes": "Even week — Session 3 (Workout B)" },
+            "35": { "dayOffset": 35, "routineRef": "workout-b", "fallbackTitle": "Workout B", "isRestDay": false, "notes": "Even week — Session 1 (Workout B)" },
+            "37": { "dayOffset": 37, "routineRef": "workout-a", "fallbackTitle": "Workout A", "isRestDay": false, "notes": "Even week — Session 2 (Workout A)" },
+            "39": { "dayOffset": 39, "routineRef": "workout-b", "fallbackTitle": "Workout B", "isRestDay": false, "notes": "Even week — Session 3 (Workout B)" },
+            "49": { "dayOffset": 49, "routineRef": "workout-b", "fallbackTitle": "Workout B", "isRestDay": false, "notes": "Even week — Session 1 (Workout B)" },
+            "51": { "dayOffset": 51, "routineRef": "workout-a", "fallbackTitle": "Workout A", "isRestDay": false, "notes": "Even week — Session 2 (Workout A)" },
+            "53": { "dayOffset": 53, "routineRef": "workout-b", "fallbackTitle": "Workout B", "isRestDay": false, "notes": "Even week — Session 3 (Workout B)" },
+            "63": { "dayOffset": 63, "routineRef": "workout-b", "fallbackTitle": "Workout B", "isRestDay": false, "notes": "Even week — Session 1 (Workout B)" },
+            "65": { "dayOffset": 65, "routineRef": "workout-a", "fallbackTitle": "Workout A", "isRestDay": false, "notes": "Even week — Session 2 (Workout A)" },
+            "67": { "dayOffset": 67, "routineRef": "workout-b", "fallbackTitle": "Workout B", "isRestDay": false, "notes": "Even week — Session 3 (Workout B)" },
+            "77": { "dayOffset": 77, "routineRef": "workout-b", "fallbackTitle": "Workout B", "isRestDay": false, "notes": "Even week — Session 1 (Workout B)" },
+            "79": { "dayOffset": 79, "routineRef": "workout-a", "fallbackTitle": "Workout A", "isRestDay": false, "notes": "Even week — Session 2 (Workout A)" },
+            "81": { "dayOffset": 81, "routineRef": "workout-b", "fallbackTitle": "Workout B", "isRestDay": false, "notes": "Even week — Session 3 (Workout B)" }
+          }
+        }
+      ]
+    }
+  ]
+}

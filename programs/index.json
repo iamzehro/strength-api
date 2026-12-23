@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T12:43:00Z",
+  "updatedAt": "2026-12-23T11:08:00Z",
   "programs": [
     {
       "id": "apex-90-classic",
@@ -26,6 +26,9 @@
         "Home Gym"
       ],
       "version": 4,
+      "tier": "PRO",
+      "category": "Athletic & Functional",
+      "featuredRank": 1,
       "routineCount": 11
     },
     {
@@ -52,7 +55,10 @@
         "90-Day"
       ],
       "version": 4,
-      "routineCount": 11
+      "category": "Athletic & Functional",
+      "featuredRank": 0,
+      "routineCount": 11,
+      "tier": "PRO"
     },
     {
       "id": "apex-90-doubles",
@@ -78,7 +84,10 @@
         "90-Day"
       ],
       "version": 4,
-      "routineCount": 12
+      "category": "Athletic & Functional",
+      "featuredRank": 0,
+      "routineCount": 12,
+      "tier": "PRO"
     },
     {
       "id": "apex-kinetic",
@@ -106,7 +115,10 @@
         "90-Day"
       ],
       "version": 4,
-      "routineCount": 12
+      "category": "Athletic & Functional",
+      "featuredRank": 0,
+      "routineCount": 12,
+      "tier": "PRO"
     },
     {
       "id": "express-30-classic",
@@ -132,6 +144,9 @@
         "90-Day"
       ],
       "version": 4,
+      "tier": "PRO",
+      "category": "Conditioning & HIIT",
+      "featuredRank": 2,
       "routineCount": 16
     },
     {
@@ -158,7 +173,10 @@
         "90-Day"
       ],
       "version": 4,
-      "routineCount": 14
+      "category": "Conditioning & HIIT",
+      "featuredRank": 0,
+      "routineCount": 14,
+      "tier": "PRO"
     },
     {
       "id": "express-30-mass",
@@ -184,7 +202,10 @@
         "90-Day"
       ],
       "version": 4,
-      "routineCount": 13
+      "category": "Conditioning & HIIT",
+      "featuredRank": 0,
+      "routineCount": 13,
+      "tier": "PRO"
     },
     {
       "id": "express-30-doubles",
@@ -210,7 +231,10 @@
         "90-Day"
       ],
       "version": 4,
-      "routineCount": 18
+      "category": "Conditioning & HIIT",
+      "featuredRank": 0,
+      "routineCount": 18,
+      "tier": "PRO"
     },
     {
       "id": "express-30-peak",
@@ -236,7 +260,10 @@
         "4-Week"
       ],
       "version": 4,
-      "routineCount": 9
+      "category": "Conditioning & HIIT",
+      "featuredRank": 0,
+      "routineCount": 9,
+      "tier": "PRO"
     },
     {
       "id": "iron-mass-bulk",
@@ -264,7 +291,10 @@
         "12-Week"
       ],
       "version": 4,
-      "routineCount": 11
+      "category": "Hypertrophy",
+      "featuredRank": 4,
+      "routineCount": 11,
+      "tier": "PRO"
     },
     {
       "id": "iron-mass-lean",
@@ -292,7 +322,10 @@
         "12-Week"
       ],
       "version": 4,
-      "routineCount": 12
+      "category": "Hypertrophy",
+      "featuredRank": 0,
+      "routineCount": 12,
+      "tier": "PRO"
     },
     {
       "id": "iron-mass-tempo",
@@ -319,7 +352,10 @@
         "4-Week"
       ],
       "version": 4,
-      "routineCount": 6
+      "category": "Hypertrophy",
+      "featuredRank": 0,
+      "routineCount": 6,
+      "tier": "PRO"
     },
     {
       "id": "lift-and-burn-4",
@@ -344,7 +380,10 @@
         "Core"
       ],
       "version": 4,
-      "routineCount": 10
+      "category": "Conditioning & HIIT",
+      "featuredRank": 5,
+      "routineCount": 10,
+      "tier": "PRO"
     },
     {
       "id": "lift-and-burn-5",
@@ -370,7 +409,10 @@
         "Home Gym"
       ],
       "version": 4,
-      "routineCount": 20
+      "category": "Conditioning & HIIT",
+      "featuredRank": 0,
+      "routineCount": 20,
+      "tier": "PRO"
     },
     {
       "id": "iron-mass-lift-hybrid",
@@ -398,7 +440,10 @@
         "5-Day"
       ],
       "version": 4,
-      "routineCount": 10
+      "category": "Hypertrophy",
+      "featuredRank": 0,
+      "routineCount": 10,
+      "tier": "PRO"
     },
     {
       "id": "sculpt-and-build-12",
@@ -423,7 +468,10 @@
         "Home Gym"
       ],
       "version": 4,
-      "routineCount": 18
+      "category": "Hypertrophy",
+      "featuredRank": 6,
+      "routineCount": 18,
+      "tier": "PRO"
     },
     {
       "id": "functional-grit-6",
@@ -450,7 +498,10 @@
         "6-Week"
       ],
       "version": 4,
-      "routineCount": 11
+      "category": "Athletic & Functional",
+      "featuredRank": 0,
+      "routineCount": 11,
+      "tier": "PRO"
     },
     {
       "id": "functional-grit-prep",
@@ -476,7 +527,253 @@
         "4-Week"
       ],
       "version": 4,
+      "tier": "PRO",
+      "category": "Athletic & Functional",
+      "featuredRank": 3,
       "routineCount": 11
+    },
+    {
+      "id": "barbell-5x5-foundation",
+      "name": "Barbell 5×5 Foundation",
+      "description": "12-week 3-day/week linear barbell progression alternating Workout A (Squat 5×5, Bench 5×5, Row 5×5) and Workout B (Squat 5×5, Overhead Press 5×5, Deadlift 1×5) on non-consecutive days. Odd weeks follow A/B/A; even weeks follow B/A/B. Progression: +2.5 kg on Squat/Bench/Row/OHP, +5 kg on Deadlift per completed session. Deload 10% after 3 consecutive missed reps.",
+      "file": "barbell-5x5-foundation.json",
+      "series": "Barbell Foundations",
+      "variant": "Classic 5×5",
+      "structureType": "MULTI_WEEK_SCHEDULE",
+      "durationWeeks": 12,
+      "daysPerWeek": 3,
+      "sessionMinutes": "45-60m",
+      "difficulty": "Beginner",
+      "equipment": [
+        "Barbell",
+        "Squat Rack",
+        "Bench"
+      ],
+      "tags": [
+        "Strength",
+        "Barbell",
+        "3-Day",
+        "Linear Progression"
+      ],
+      "routineCount": 2,
+      "version": 1,
+      "tier": "PRO",
+      "category": "Strength & Barbell",
+      "featuredRank": 7
+    },
+    {
+      "id": "barbell-5x5-accessories",
+      "name": "Full-Body 5×5 + Accessories",
+      "description": "High-volume novice barbell strength plus hypertrophy split pairing 5×5 compounds with targeted arm, posterior-chain, and core accessories across 12 weeks. Alternating workouts keep frequency high while managing fatigue.",
+      "file": "barbell-5x5-accessories.json",
+      "series": "Barbell Foundations",
+      "variant": "5×5 + Accessories",
+      "structureType": "MULTI_WEEK_SCHEDULE",
+      "durationWeeks": 12,
+      "daysPerWeek": 3,
+      "sessionMinutes": "60-75m",
+      "difficulty": "Beginner",
+      "equipment": [
+        "Barbell",
+        "Squat Rack",
+        "Bench",
+        "Cable Machine",
+        "EZ-Bar",
+        "Hyperextension Bench"
+      ],
+      "tags": [
+        "Strength",
+        "Barbell",
+        "3-Day",
+        "Accessories"
+      ],
+      "routineCount": 2,
+      "version": 1,
+      "tier": "PRO",
+      "category": "Strength & Barbell",
+      "featuredRank": 0
+    },
+    {
+      "id": "amrap-linear-barbell-3day",
+      "name": "AMRAP Linear Barbell (3-Day)",
+      "file": "amrap-linear-barbell-3day.json",
+      "series": "Barbell Foundations",
+      "variant": "AMRAP LP",
+      "structureType": "MULTI_WEEK_SCHEDULE",
+      "durationWeeks": 12,
+      "daysPerWeek": 3,
+      "sessionMinutes": "45-60m",
+      "difficulty": "Beginner",
+      "equipment": [
+        "Barbell",
+        "Squat Rack",
+        "Bench",
+        "Pull-Up Bar"
+      ],
+      "tags": [
+        "Strength",
+        "Barbell",
+        "3-Day",
+        "Linear Progression"
+      ],
+      "routineCount": 2,
+      "version": 1,
+      "tier": "PRO",
+      "category": "Strength & Barbell",
+      "featuredRank": 0,
+      "description": "12-week 3-day/week upper-first linear barbell progression alternating Workout A (Overhead Press, Chin-Up, Back Squat) and Workout B (Bench Press, Bent Over Row, Deadlift). Odd weeks follow A/B/A; even weeks follow B/A/B. Final set of every exercise is an AMRAP (target 5 reps) for autoregulation."
+    },
+    {
+      "id": "tiered-strength-4day",
+      "name": "Tiered 4-Day Barbell (T1/T2/T3)",
+      "description": "Continuous 4-workout full-body tiered progression split with rotating days for balanced muscle development.",
+      "file": "tiered-strength-4day.json",
+      "series": "Barbell Strength",
+      "variant": "Tiered 4-Day",
+      "structureType": "REPEATING_SPLIT",
+      "durationWeeks": 0,
+      "daysPerWeek": 4,
+      "sessionMinutes": "50-65m",
+      "difficulty": "Beginner–Intermediate",
+      "equipment": [
+        "Barbell",
+        "Squat Rack",
+        "Bench",
+        "Lat Pulldown Machine",
+        "Dumbbell",
+        "Cable Machine"
+      ],
+      "category": "Strength & Barbell",
+      "tags": [
+        "Strength",
+        "Barbell",
+        "4-Day",
+        "Tiered"
+      ],
+      "routineCount": 4,
+      "version": 1,
+      "tier": "PRO",
+      "featuredRank": 8
+    },
+    {
+      "id": "wave-strength-volume-4day",
+      "name": "4-Week Wave Strength & Volume",
+      "description": "Repeatable 4-week percentage-wave strength block across 4 upper/lower days per week. Each main lift follows a 5s / 3s / 5-3-1+ wave with an AMRAP top set, backed by 5x10 supplemental volume at 50-60% Training Max plus balanced assistance work. Week 4 is a light deload.",
+      "file": "wave-strength-volume-4day.json",
+      "series": "Barbell Strength",
+      "variant": "Wave Cycle",
+      "structureType": "MULTI_WEEK_SCHEDULE",
+      "durationWeeks": 4,
+      "daysPerWeek": 4,
+      "sessionMinutes": "50-65m",
+      "difficulty": "Intermediate",
+      "equipment": [
+        "Barbell",
+        "Squat Rack",
+        "Bench",
+        "Dumbbell",
+        "Pull-Up Bar"
+      ],
+      "tags": [
+        "Strength",
+        "Barbell",
+        "Wave Periodization",
+        "4-Day"
+      ],
+      "routineCount": 16,
+      "version": 1,
+      "tier": "PRO",
+      "category": "Strength & Barbell",
+      "featuredRank": 0
+    },
+    {
+      "id": "foundational-bodyweight-3day",
+      "name": "Foundational Bodyweight (3-Day)",
+      "description": "8-week flexible 3-session/week full-body calisthenics block pairing three compound antagonist pairs with a three-move core triplet.",
+      "file": "foundational-bodyweight-3day.json",
+      "series": "Calisthenics Core",
+      "variant": "Full Body",
+      "structureType": "FLEXIBLE_WEEKLY",
+      "durationWeeks": 8,
+      "daysPerWeek": 3,
+      "sessionMinutes": "45-55m",
+      "difficulty": "Beginner–Intermediate",
+      "equipment": [
+        "Bodyweight",
+        "Pull-Up Bar",
+        "Dip Bars"
+      ],
+      "tags": [
+        "Bodyweight",
+        "Calisthenics",
+        "3-Day"
+      ],
+      "version": 1,
+      "tier": "PRO",
+      "category": "Bodyweight",
+      "featuredRank": 9,
+      "routineCount": 1
+    },
+    {
+      "id": "calisthenics-upper-lower-4day",
+      "name": "Calisthenics Upper / Lower (4-Day)",
+      "description": "8-week intermediate 4-day/week upper/lower calisthenics progression building vertical and horizontal push/pull strength, unilateral leg power, and core control across two 4-week phase blocks.",
+      "file": "calisthenics-upper-lower-4day.json",
+      "series": "Calisthenics Core",
+      "variant": "Upper/Lower",
+      "structureType": "MULTI_WEEK_SCHEDULE",
+      "durationWeeks": 8,
+      "daysPerWeek": 4,
+      "sessionMinutes": "45-60m",
+      "difficulty": "Intermediate",
+      "equipment": [
+        "Bodyweight",
+        "Pull-Up Bar",
+        "Dip Bars",
+        "Gymnastic Rings"
+      ],
+      "tags": [
+        "Calisthenics",
+        "Bodyweight",
+        "Upper/Lower",
+        "4-Day"
+      ],
+      "routineCount": 4,
+      "version": 1,
+      "tier": "PRO",
+      "category": "Bodyweight",
+      "featuredRank": 0
+    },
+    {
+      "id": "power-hypertrophy-upper-lower",
+      "name": "Power Hypertrophy Upper / Lower (4-Day)",
+      "description": "8-week 4-day/week Upper/Lower split pairing two heavy Power days (heavy Barbell Bench Press, Row, Squat, Deadlift @ 3-5 reps) with two higher-rep Hypertrophy days (dumbbell/cable/machine variations @ 8-15 reps), finishing with a Week 8 deload. Double progression and RPE 8-9 coaching throughout.",
+      "file": "power-hypertrophy-upper-lower.json",
+      "structureType": "MULTI_WEEK_SCHEDULE",
+      "routineCount": 8,
+      "tier": "PRO",
+      "version": 1,
+      "category": "Hypertrophy",
+      "equipment": [
+        "Barbell",
+        "Dumbbell",
+        "Cable Machine",
+        "Bench",
+        "Leg Press Machine"
+      ],
+      "daysPerWeek": 4,
+      "featuredRank": 10,
+      "series": "Gym Hypertrophy",
+      "variant": "Upper/Lower",
+      "durationWeeks": 8,
+      "difficulty": "Intermediate",
+      "sessionMinutes": "55-70m",
+      "tags": [
+        "Upper/Lower",
+        "Power",
+        "Hypertrophy",
+        "8 Weeks"
+      ]
     }
   ]
 }

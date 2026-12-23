@@ -1,0 +1,169 @@
+{
+  "format": "strength.bundle",
+  "schemaVersion": 1,
+  "exercises": [],
+  "routines": [
+    {
+      "refKey": "amrap-lp-workout-a",
+      "name": "AMRAP Linear Barbell (3-Day): Workout A",
+      "description": "Upper-first strength session: Overhead Press 2x5 + 1x5+ AMRAP, Chin-Up 2x5 + 1x5+ AMRAP, Back Squat 2x5 + 1x5+ AMRAP. Linear progression with final-set autoregulation.",
+      "category": "Strength",
+      "trackingMode": "STRENGTH",
+      "exercises": [
+        {
+          "exerciseName": "Barbell Overhead Press",
+          "note": "Working sets only. Add 1.25 kg next session when all sets hit target reps. Double increment if AMRAP set reaches 10+ reps. Reset 10% if AMRAP under 5 reps.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 180,
+          "sets": [
+            { "setType": "WORKING", "reps": 5 },
+            { "setType": "WORKING", "reps": 5 },
+            { "setType": "FAILURE", "reps": 5 }
+          ]
+        },
+        {
+          "exerciseName": "Chin-Up",
+          "note": "Bodyweight. Add load once hitting 3x10. Add 1.25 kg (or double if 10+ reps on AMRAP) when all sets hit target. Reset 10% if AMRAP under 5 reps.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 120,
+          "sets": [
+            { "setType": "WORKING", "reps": 5 },
+            { "setType": "WORKING", "reps": 5 },
+            { "setType": "FAILURE", "reps": 5 }
+          ]
+        },
+        {
+          "exerciseName": "Barbell Back Squat",
+          "note": "Working sets only. Add 2.5 kg next session when all sets hit target reps. Double increment if AMRAP set reaches 10+ reps. Reset 10% if AMRAP under 5 reps.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 180,
+          "sets": [
+            { "setType": "WORKING", "reps": 5 },
+            { "setType": "WORKING", "reps": 5 },
+            { "setType": "FAILURE", "reps": 5 }
+          ]
+        }
+      ]
+    },
+    {
+      "refKey": "amrap-lp-workout-b",
+      "name": "AMRAP Linear Barbell (3-Day): Workout B",
+      "description": "Alternating strength session: Bench Press 2x5 + 1x5+ AMRAP, Bent Over Row 2x5 + 1x5+ AMRAP, Deadlift 1x5+ AMRAP. Linear progression with final-set autoregulation.",
+      "category": "Strength",
+      "trackingMode": "STRENGTH",
+      "exercises": [
+        {
+          "exerciseName": "Barbell Bench Press",
+          "note": "Control eccentric, pause lightly on chest. Add 1.25 kg next session when all sets hit target reps. Double increment if AMRAP set reaches 10+ reps. Reset 10% if AMRAP under 5 reps.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 180,
+          "sets": [
+            { "setType": "WORKING", "reps": 5 },
+            { "setType": "WORKING", "reps": 5 },
+            { "setType": "FAILURE", "reps": 5 }
+          ]
+        },
+        {
+          "exerciseName": "Barbell Bent Over Row",
+          "note": "Strict torso angle ~15-30 deg above parallel; pull to lower ribs. Add 1.25 kg next session when all sets hit target reps. Double increment if AMRAP set reaches 10+ reps. Reset 10% if AMRAP under 5 reps.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 120,
+          "sets": [
+            { "setType": "WORKING", "reps": 5 },
+            { "setType": "WORKING", "reps": 5 },
+            { "setType": "FAILURE", "reps": 5 }
+          ]
+        },
+        {
+          "exerciseName": "Barbell Deadlift",
+          "note": "Full reset every rep. Single 1x5+ AMRAP top set. Add 2.5 kg next session when 5+ clean reps are hit (double increment if 10+ reps). Reset 10% if under 5 reps.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 240,
+          "sets": [
+            { "setType": "FAILURE", "reps": 5 }
+          ]
+        }
+      ]
+    }
+  ],
+  "programs": [
+    {
+      "name": "AMRAP Linear Barbell (3-Day)",
+      "description": "12-week 3-day/week upper-first linear barbell progression alternating Workout A (Overhead Press, Chin-Up, Back Squat) and Workout B (Bench Press, Bent Over Row, Deadlift). Odd weeks follow A/B/A; even weeks follow B/A/B. Final set of every exercise is an AMRAP (target 5 reps) for autoregulation. Progression: upper lifts +1.25 kg, lower lifts +2.5 kg per completed session. Double the increment if the AMRAP set reaches 10+ reps. Deload 10% if AMRAP falls under 5 reps. Equipment: Barbell, Squat Rack, Bench, Pull-Up Bar.",
+      "structureType": "MULTI_WEEK_SCHEDULE",
+      "phaseBlocks": [
+        {
+          "blockName": "Linear Progression (Weeks 1-12)",
+          "repeatWeeks": 12,
+          "weekDays": [
+            {
+              "dayOffset": 0,
+              "routineRef": "amrap-lp-workout-a",
+              "fallbackTitle": "Workout A",
+              "isRestDay": false,
+              "notes": "Session 1 — Workout A (odd weeks)"
+            },
+            {
+              "dayOffset": 1,
+              "isRestDay": true,
+              "fallbackTitle": "Rest Day",
+              "notes": "Recovery day"
+            },
+            {
+              "dayOffset": 2,
+              "routineRef": "amrap-lp-workout-b",
+              "fallbackTitle": "Workout B",
+              "isRestDay": false,
+              "notes": "Session 2 — Workout B (odd weeks)"
+            },
+            {
+              "dayOffset": 3,
+              "isRestDay": true,
+              "fallbackTitle": "Rest Day",
+              "notes": "Recovery day"
+            },
+            {
+              "dayOffset": 4,
+              "routineRef": "amrap-lp-workout-a",
+              "fallbackTitle": "Workout A",
+              "isRestDay": false,
+              "notes": "Session 3 — Workout A (odd weeks)"
+            },
+            {
+              "dayOffset": 5,
+              "isRestDay": true,
+              "fallbackTitle": "Rest Day",
+              "notes": "Recovery day"
+            },
+            {
+              "dayOffset": 6,
+              "isRestDay": true,
+              "fallbackTitle": "Rest Day",
+              "notes": "Recovery day"
+            }
+          ],
+          "dayOverrides": {
+            "7": { "dayOffset": 7, "routineRef": "amrap-lp-workout-b", "fallbackTitle": "Workout B", "isRestDay": false, "notes": "Even week — Session 1 (Workout B)" },
+            "9": { "dayOffset": 9, "routineRef": "amrap-lp-workout-a", "fallbackTitle": "Workout A", "isRestDay": false, "notes": "Even week — Session 2 (Workout A)" },
+            "11": { "dayOffset": 11, "routineRef": "amrap-lp-workout-b", "fallbackTitle": "Workout B", "isRestDay": false, "notes": "Even week — Session 3 (Workout B)" },
+            "21": { "dayOffset": 21, "routineRef": "amrap-lp-workout-b", "fallbackTitle": "Workout B", "isRestDay": false, "notes": "Even week — Session 1 (Workout B)" },
+            "23": { "dayOffset": 23, "routineRef": "amrap-lp-workout-a", "fallbackTitle": "Workout A", "isRestDay": false, "notes": "Even week — Session 2 (Workout A)" },
+            "25": { "dayOffset": 25, "routineRef": "amrap-lp-workout-b", "fallbackTitle": "Workout B", "isRestDay": false, "notes": "Even week — Session 3 (Workout B)" },
+            "35": { "dayOffset": 35, "routineRef": "amrap-lp-workout-b", "fallbackTitle": "Workout B", "isRestDay": false, "notes": "Even week — Session 1 (Workout B)" },
+            "37": { "dayOffset": 37, "routineRef": "amrap-lp-workout-a", "fallbackTitle": "Workout A", "isRestDay": false, "notes": "Even week — Session 2 (Workout A)" },
+            "39": { "dayOffset": 39, "routineRef": "amrap-lp-workout-b", "fallbackTitle": "Workout B", "isRestDay": false, "notes": "Even week — Session 3 (Workout B)" },
+            "49": { "dayOffset": 49, "routineRef": "amrap-lp-workout-b", "fallbackTitle": "Workout B", "isRestDay": false, "notes": "Even week — Session 1 (Workout B)" },
+            "51": { "dayOffset": 51, "routineRef": "amrap-lp-workout-a", "fallbackTitle": "Workout A", "isRestDay": false, "notes": "Even week — Session 2 (Workout A)" },
+            "53": { "dayOffset": 53, "routineRef": "amrap-lp-workout-b", "fallbackTitle": "Workout B", "isRestDay": false, "notes": "Even week — Session 3 (Workout B)" },
+            "63": { "dayOffset": 63, "routineRef": "amrap-lp-workout-b", "fallbackTitle": "Workout B", "isRestDay": false, "notes": "Even week — Session 1 (Workout B)" },
+            "65": { "dayOffset": 65, "routineRef": "amrap-lp-workout-a", "fallbackTitle": "Workout A", "isRestDay": false, "notes": "Even week — Session 2 (Workout A)" },
+            "67": { "dayOffset": 67, "routineRef": "amrap-lp-workout-b", "fallbackTitle": "Workout B", "isRestDay": false, "notes": "Even week — Session 3 (Workout B)" },
+            "77": { "dayOffset": 77, "routineRef": "amrap-lp-workout-b", "fallbackTitle": "Workout B", "isRestDay": false, "notes": "Even week — Session 1 (Workout B)" },
+            "79": { "dayOffset": 79, "routineRef": "amrap-lp-workout-a", "fallbackTitle": "Workout A", "isRestDay": false, "notes": "Even week — Session 2 (Workout A)" },
+            "81": { "dayOffset": 81, "routineRef": "amrap-lp-workout-b", "fallbackTitle": "Workout B", "isRestDay": false, "notes": "Even week — Session 3 (Workout B)" }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,275 @@
+{
+  "format": "strength.bundle",
+  "schemaVersion": 1,
+  "exercises": [],
+  "routines": [
+    {
+      "refKey": "tiered-strength-4day-day1",
+      "name": "Tiered 4-Day Barbell - Day 1",
+      "description": "Heavy lower body compound with upper body pushing and pulling.",
+      "category": "Strength",
+      "trackingMode": "STRENGTH",
+      "exercises": [
+        {
+          "exerciseName": "Barbell Back Squat",
+          "note": "Tier 1 (heavy): 4 sets of 3 + final 3+ AMRAP. When you exceed 3 reps on the AMRAP, add 2.5 kg next session. Stage progression: 5x3+, then 6x2+, then 10x1+. 180s rest.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 180,
+          "sets": [
+            { "setType": "WORKING", "reps": 3 },
+            { "setType": "WORKING", "reps": 3 },
+            { "setType": "WORKING", "reps": 3 },
+            { "setType": "WORKING", "reps": 3 },
+            { "setType": "FAILURE", "reps": 3 }
+          ]
+        },
+        {
+          "exerciseName": "Barbell Bench Press",
+          "note": "Tier 2 (volume): 3 sets of 10. When all sets hit 10 reps, add 2.5 kg; if reps stall, drop to 3x8, then 3x6 before progressing again. 120s rest.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 120,
+          "sets": [
+            { "setType": "WORKING", "reps": 10 },
+            { "setType": "WORKING", "reps": 10 },
+            { "setType": "WORKING", "reps": 10 }
+          ]
+        },
+        {
+          "exerciseName": "Lat Pulldown",
+          "note": "Tier 3 (hypertrophy): 2 sets of 15 + final 15+ AMRAP. When you reach 25+ total reps on the AMRAP set, add weight next session. 60s rest.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 60,
+          "sets": [
+            { "setType": "WORKING", "reps": 15 },
+            { "setType": "WORKING", "reps": 15 },
+            { "setType": "FAILURE", "reps": 15 }
+          ]
+        },
+        {
+          "exerciseName": "Dumbbell Lateral Raise",
+          "note": "Tier 3 (hypertrophy): 2 sets of 15 + final 15+ AMRAP. When you reach 25+ total reps on the AMRAP set, add weight next session. 60s rest.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 60,
+          "sets": [
+            { "setType": "WORKING", "reps": 15 },
+            { "setType": "WORKING", "reps": 15 },
+            { "setType": "FAILURE", "reps": 15 }
+          ]
+        }
+      ]
+    },
+    {
+      "refKey": "tiered-strength-4day-day2",
+      "name": "Tiered 4-Day Barbell - Day 2",
+      "description": "Upper body push with posterior chain strength.",
+      "category": "Strength",
+      "trackingMode": "STRENGTH",
+      "exercises": [
+        {
+          "exerciseName": "Barbell Overhead Press",
+          "note": "Tier 1 (heavy): 4 sets of 3 + final 3+ AMRAP. When you exceed 3 reps on the AMRAP, add 2.5 kg next session. Stage progression: 5x3+, then 6x2+, then 10x1+. 180s rest.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 180,
+          "sets": [
+            { "setType": "WORKING", "reps": 3 },
+            { "setType": "WORKING", "reps": 3 },
+            { "setType": "WORKING", "reps": 3 },
+            { "setType": "WORKING", "reps": 3 },
+            { "setType": "FAILURE", "reps": 3 }
+          ]
+        },
+        {
+          "exerciseName": "Barbell Deadlift",
+          "note": "Tier 2 (volume): 3 sets of 10. When all sets hit 10 reps, add 2.5-5 kg; if reps stall, drop to 3x8, then 3x6 before progressing again. 120s rest.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 120,
+          "sets": [
+            { "setType": "WORKING", "reps": 10 },
+            { "setType": "WORKING", "reps": 10 },
+            { "setType": "WORKING", "reps": 10 }
+          ]
+        },
+        {
+          "exerciseName": "Dumbbell Bent-Over Row",
+          "note": "Tier 3 (hypertrophy): 2 sets of 15 + final 15+ AMRAP. When you reach 25+ total reps on the AMRAP set, add weight next session. 60s rest.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 60,
+          "sets": [
+            { "setType": "WORKING", "reps": 15 },
+            { "setType": "WORKING", "reps": 15 },
+            { "setType": "FAILURE", "reps": 15 }
+          ]
+        },
+        {
+          "exerciseName": "Cable Triceps Rope Pushdown",
+          "note": "Tier 3 (hypertrophy): 2 sets of 15 + final 15+ AMRAP. When you reach 25+ total reps on the AMRAP set, add weight next session. 60s rest.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 60,
+          "sets": [
+            { "setType": "WORKING", "reps": 15 },
+            { "setType": "WORKING", "reps": 15 },
+            { "setType": "FAILURE", "reps": 15 }
+          ]
+        }
+      ]
+    },
+    {
+      "refKey": "tiered-strength-4day-day3",
+      "name": "Tiered 4-Day Barbell - Day 3",
+      "description": "Upper body push with lower body strength.",
+      "category": "Strength",
+      "trackingMode": "STRENGTH",
+      "exercises": [
+        {
+          "exerciseName": "Barbell Bench Press",
+          "note": "Tier 1 (heavy): 4 sets of 3 + final 3+ AMRAP. When you exceed 3 reps on the AMRAP, add 2.5 kg next session. Stage progression: 5x3+, then 6x2+, then 10x1+. 180s rest.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 180,
+          "sets": [
+            { "setType": "WORKING", "reps": 3 },
+            { "setType": "WORKING", "reps": 3 },
+            { "setType": "WORKING", "reps": 3 },
+            { "setType": "WORKING", "reps": 3 },
+            { "setType": "FAILURE", "reps": 3 }
+          ]
+        },
+        {
+          "exerciseName": "Barbell Back Squat",
+          "note": "Tier 2 (volume): 3 sets of 10. When all sets hit 10 reps, add 2.5 kg; if reps stall, drop to 3x8, then 3x6 before progressing again. 120s rest.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 120,
+          "sets": [
+            { "setType": "WORKING", "reps": 10 },
+            { "setType": "WORKING", "reps": 10 },
+            { "setType": "WORKING", "reps": 10 }
+          ]
+        },
+        {
+          "exerciseName": "Lat Pulldown",
+          "note": "Tier 3 (hypertrophy): 2 sets of 15 + final 15+ AMRAP. When you reach 25+ total reps on the AMRAP set, add weight next session. 60s rest.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 60,
+          "sets": [
+            { "setType": "WORKING", "reps": 15 },
+            { "setType": "WORKING", "reps": 15 },
+            { "setType": "FAILURE", "reps": 15 }
+          ]
+        },
+        {
+          "exerciseName": "Dumbbell Biceps Curl",
+          "note": "Tier 3 (hypertrophy): 2 sets of 15 + final 15+ AMRAP. When you reach 25+ total reps on the AMRAP set, add weight next session. 60s rest.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 60,
+          "sets": [
+            { "setType": "WORKING", "reps": 15 },
+            { "setType": "WORKING", "reps": 15 },
+            { "setType": "FAILURE", "reps": 15 }
+          ]
+        }
+      ]
+    },
+    {
+      "refKey": "tiered-strength-4day-day4",
+      "name": "Tiered 4-Day Barbell - Day 4",
+      "description": "Posterior chain strength with overhead pressing.",
+      "category": "Strength",
+      "trackingMode": "STRENGTH",
+      "exercises": [
+        {
+          "exerciseName": "Barbell Deadlift",
+          "note": "Tier 1 (heavy): 4 sets of 3 + final 3+ AMRAP. When you exceed 3 reps on the AMRAP, add 2.5-5 kg next session. Stage progression: 5x3+, then 6x2+, then 10x1+. 180s rest.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 180,
+          "sets": [
+            { "setType": "WORKING", "reps": 3 },
+            { "setType": "WORKING", "reps": 3 },
+            { "setType": "WORKING", "reps": 3 },
+            { "setType": "WORKING", "reps": 3 },
+            { "setType": "FAILURE", "reps": 3 }
+          ]
+        },
+        {
+          "exerciseName": "Barbell Overhead Press",
+          "note": "Tier 2 (volume): 3 sets of 10. When all sets hit 10 reps, add 2.5 kg; if reps stall, drop to 3x8, then 3x6 before progressing again. 120s rest.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 120,
+          "sets": [
+            { "setType": "WORKING", "reps": 10 },
+            { "setType": "WORKING", "reps": 10 },
+            { "setType": "WORKING", "reps": 10 }
+          ]
+        },
+        {
+          "exerciseName": "Dumbbell Bent-Over Row",
+          "note": "Tier 3 (hypertrophy): 2 sets of 15 + final 15+ AMRAP. When you reach 25+ total reps on the AMRAP set, add weight next session. 60s rest.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 60,
+          "sets": [
+            { "setType": "WORKING", "reps": 15 },
+            { "setType": "WORKING", "reps": 15 },
+            { "setType": "FAILURE", "reps": 15 }
+          ]
+        },
+        {
+          "exerciseName": "Lying Leg Curl",
+          "note": "Tier 3 (hypertrophy): 2 sets of 15 + final 15+ AMRAP. When you reach 25+ total reps on the AMRAP set, add weight next session. 60s rest.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 60,
+          "sets": [
+            { "setType": "WORKING", "reps": 15 },
+            { "setType": "WORKING", "reps": 15 },
+            { "setType": "FAILURE", "reps": 15 }
+          ]
+        }
+      ]
+    }
+  ],
+  "programs": [
+    {
+      "name": "Tiered 4-Day Barbell (T1/T2/T3)",
+      "description": "Continuous 4-workout full-body tiered progression split with rotating days for balanced muscle development.",
+      "structureType": "REPEATING_SPLIT",
+      "splitSlots": [
+        {
+          "dayOffset": 0,
+          "routineRef": "tiered-strength-4day-day1",
+          "fallbackTitle": "Day 1",
+          "isRestDay": false
+        },
+        {
+          "dayOffset": 1,
+          "routineRef": "tiered-strength-4day-day2",
+          "fallbackTitle": "Day 2",
+          "isRestDay": false
+        },
+        {
+          "dayOffset": 2,
+          "isRestDay": true,
+          "fallbackTitle": "Rest Day"
+        },
+        {
+          "dayOffset": 3,
+          "routineRef": "tiered-strength-4day-day3",
+          "fallbackTitle": "Day 3",
+          "isRestDay": false
+        },
+        {
+          "dayOffset": 4,
+          "routineRef": "tiered-strength-4day-day4",
+          "fallbackTitle": "Day 4",
+          "isRestDay": false
+        },
+        {
+          "dayOffset": 5,
+          "isRestDay": true,
+          "fallbackTitle": "Rest Day"
+        },
+        {
+          "dayOffset": 6,
+          "isRestDay": true,
+          "fallbackTitle": "Rest Day"
+        }
+      ]
+    }
+  ]
+}

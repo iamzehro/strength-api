@@ -1,0 +1,176 @@
+{
+  "format": "strength.bundle",
+  "schemaVersion": 1,
+  "exercises": [],
+  "routines": [
+    {
+      "refKey": "foundational-bw-3day-full-body",
+      "name": "Foundational Bodyweight (3-Day): Full Body",
+      "description": "Flexible full-body calisthenics session pairing vertical pull + unilateral squat, vertical push + unilateral hinge, and horizontal row + push, finished with a three-move core triplet. Perform the same session on any three non-consecutive days each week.",
+      "category": "Calisthenics",
+      "trackingMode": "STRENGTH",
+      "exercises": [
+        {
+          "exerciseName": "Pull-Up",
+          "note": "Pair 1 (A): strict reps from a dead hang. Use band assistance or slow negatives until 5 clean reps are possible, then build to 3x8 before adding load.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 90,
+          "groupKey": "fbw-pair-1",
+          "groupName": "Vertical Pull / Unilateral Squat",
+          "betweenExerciseRestSeconds": 90,
+          "sets": [
+            { "setType": "WORKING", "reps": 5, "targetRepsMax": 8 },
+            { "setType": "WORKING", "reps": 5, "targetRepsMax": 8 },
+            { "setType": "WORKING", "reps": 5, "targetRepsMax": 8 }
+          ]
+        },
+        {
+          "exerciseName": "Bodyweight Split Squat",
+          "note": "Pair 1 (B): reps per side. Keep the torso tall and drive through the front heel. Elevate the rear foot Bulgarian-style to progress once 3x8 is clean.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 90,
+          "groupKey": "fbw-pair-1",
+          "groupName": "Vertical Pull / Unilateral Squat",
+          "betweenExerciseRestSeconds": 90,
+          "sets": [
+            { "setType": "WORKING", "reps": 5, "targetRepsMax": 8 },
+            { "setType": "WORKING", "reps": 5, "targetRepsMax": 8 },
+            { "setType": "WORKING", "reps": 5, "targetRepsMax": 8 }
+          ]
+        },
+        {
+          "exerciseName": "Parallel Bar Dip",
+          "note": "Pair 2 (A): lower until the upper arms reach at least parallel. Use band assistance or eccentrics until 5 reps are possible, then build to 3x8 before adding load.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 90,
+          "groupKey": "fbw-pair-2",
+          "groupName": "Vertical Push / Unilateral Hinge",
+          "betweenExerciseRestSeconds": 90,
+          "sets": [
+            { "setType": "WORKING", "reps": 5, "targetRepsMax": 8 },
+            { "setType": "WORKING", "reps": 5, "targetRepsMax": 8 },
+            { "setType": "WORKING", "reps": 5, "targetRepsMax": 8 }
+          ]
+        },
+        {
+          "exerciseName": "Single-Leg Glute Bridge",
+          "note": "Pair 2 (B): reps per side. Keep both hip bones level and squeeze the glute at the top. Progress to elevated shoulders or a slower eccentric once 3x8 per side is clean.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 90,
+          "groupKey": "fbw-pair-2",
+          "groupName": "Vertical Push / Unilateral Hinge",
+          "betweenExerciseRestSeconds": 90,
+          "sets": [
+            { "setType": "WORKING", "reps": 5, "targetRepsMax": 8 },
+            { "setType": "WORKING", "reps": 5, "targetRepsMax": 8 },
+            { "setType": "WORKING", "reps": 5, "targetRepsMax": 8 }
+          ]
+        },
+        {
+          "exerciseName": "Inverted Row",
+          "note": "Pair 3 (A): keep the body rigid from heels to shoulders and touch the chest to the bar. Raise the bar or elevate the feet to progress once 3x8 is clean.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 90,
+          "groupKey": "fbw-pair-3",
+          "groupName": "Horizontal Pull / Push",
+          "betweenExerciseRestSeconds": 90,
+          "sets": [
+            { "setType": "WORKING", "reps": 5, "targetRepsMax": 8 },
+            { "setType": "WORKING", "reps": 5, "targetRepsMax": 8 },
+            { "setType": "WORKING", "reps": 5, "targetRepsMax": 8 }
+          ]
+        },
+        {
+          "exerciseName": "Push-Up",
+          "note": "Pair 3 (B): full chest-to-floor range with a controlled two-second eccentric. Elevate the hands or add a light pack to progress once 3x8 is clean.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 90,
+          "groupKey": "fbw-pair-3",
+          "groupName": "Horizontal Pull / Push",
+          "betweenExerciseRestSeconds": 90,
+          "sets": [
+            { "setType": "WORKING", "reps": 5, "targetRepsMax": 8 },
+            { "setType": "WORKING", "reps": 5, "targetRepsMax": 8 },
+            { "setType": "WORKING", "reps": 5, "targetRepsMax": 8 }
+          ]
+        },
+        {
+          "exerciseName": "Plank",
+          "note": "Core Triplet (A: anti-extension): posterior pelvic tilt with glutes and abs braced. Add a few seconds per set each week once 3x45s feels controlled.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 60,
+          "groupKey": "fbw-core-triplet",
+          "groupName": "Core Triplet: Anti-Extension / Anti-Rotation / Extension",
+          "betweenExerciseRestSeconds": 30,
+          "sets": [
+            { "setType": "WORKING", "durationSeconds": 45 },
+            { "setType": "WORKING", "durationSeconds": 45 },
+            { "setType": "WORKING", "durationSeconds": 45 }
+          ]
+        },
+        {
+          "exerciseName": "Bird Dog",
+          "note": "Core Triplet (B: anti-rotation): alternate sides each rep. Reach the arm and opposite leg without shifting the hips or arching the lower back, then add reps as control improves.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 60,
+          "groupKey": "fbw-core-triplet",
+          "groupName": "Core Triplet: Anti-Extension / Anti-Rotation / Extension",
+          "betweenExerciseRestSeconds": 30,
+          "sets": [
+            { "setType": "WORKING", "reps": 8, "targetRepsMax": 12 },
+            { "setType": "WORKING", "reps": 8, "targetRepsMax": 12 },
+            { "setType": "WORKING", "reps": 8, "targetRepsMax": 12 }
+          ]
+        },
+        {
+          "exerciseName": "Reverse Plank",
+          "note": "Core Triplet (C: extension): squeeze the glutes and open the chest. Add a few seconds per set each week once 3x30s is solid.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 60,
+          "groupKey": "fbw-core-triplet",
+          "groupName": "Core Triplet: Anti-Extension / Anti-Rotation / Extension",
+          "betweenExerciseRestSeconds": 30,
+          "sets": [
+            { "setType": "WORKING", "durationSeconds": 30 },
+            { "setType": "WORKING", "durationSeconds": 30 },
+            { "setType": "WORKING", "durationSeconds": 30 }
+          ]
+        }
+      ]
+    }
+  ],
+  "programs": [
+    {
+      "name": "Foundational Bodyweight (3-Day)",
+      "description": "8-week flexible 3-session/week full-body calisthenics block. Each session couples three compound antagonist pairs with a three-move core triplet; complete the three sessions on any non-consecutive days.",
+      "structureType": "FLEXIBLE_WEEKLY",
+      "phaseBlocks": [
+        {
+          "blockName": "Foundation Block (Weeks 1-8)",
+          "repeatWeeks": 8,
+          "weekDays": [
+            {
+              "dayOffset": 0,
+              "routineRef": "foundational-bw-3day-full-body",
+              "fallbackTitle": "Session 1: Full Body",
+              "isRestDay": false,
+              "notes": "Allow at least 48 hours between sessions"
+            },
+            {
+              "dayOffset": 1,
+              "routineRef": "foundational-bw-3day-full-body",
+              "fallbackTitle": "Session 2: Full Body",
+              "isRestDay": false
+            },
+            {
+              "dayOffset": 2,
+              "routineRef": "foundational-bw-3day-full-body",
+              "fallbackTitle": "Session 3: Full Body",
+              "isRestDay": false
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
