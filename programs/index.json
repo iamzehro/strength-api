@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-23T11:08:00Z",
+  "updatedAt": "2026-12-23T20:54:00Z",
   "programs": [
     {
       "id": "apex-90-classic",
@@ -774,6 +774,68 @@
         "Hypertrophy",
         "8 Weeks"
       ]
+    },
+    {
+      "id": "gym-ppl-6day-ab",
+      "name": "6-Day Gym Push / Pull / Legs (A/B)",
+      "description": "Continuous 6-day/week (6-on 1-off) gym hypertrophy Push/Pull/Legs split with distinct A and B sessions for every movement pattern. Lead each session with a heavy primary compound (3-4x5-8) then 4-5 hypertrophy compounds/isolations (8-15 reps) hitting all major muscle groups.",
+      "file": "gym-ppl-6day-ab.json",
+      "series": "Gym Hypertrophy",
+      "variant": "6-Day PPL",
+      "structureType": "REPEATING_SPLIT",
+      "durationWeeks": 0,
+      "daysPerWeek": 6,
+      "sessionMinutes": "55-70m",
+      "difficulty": "Intermediate–Advanced",
+      "equipment": [
+        "Barbell",
+        "Dumbbell",
+        "Cable Machine",
+        "Bench",
+        "Leg Press Machine"
+      ],
+      "tags": [
+        "Push/Pull/Legs",
+        "Hypertrophy",
+        "Gym",
+        "6-Day"
+      ],
+      "routineCount": 6,
+      "version": 1,
+      "tier": "PRO",
+      "category": "Hypertrophy",
+      "featuredRank": 0
+    },
+    {
+      "id": "power-hypertrophy-5day",
+      "name": "Power Hypertrophy 5-Day Split",
+      "description": "High-volume 8-week 5-day/week powerbuilding split combining 2 early-week heavy Power days (Upper Power, Lower Power anchored on 3x5 barbell compounds with 180s rest) with 3 late-week speed-strength + high-rep Hypertrophy days (Back & Shoulders, Lower Body, Chest & Arms opening with explosive 6x3 @ 65-70% 1RM then 8-20 rep compounds, cables, machines, and isolation finishers). Rest days follow Sessions 2 and 5; Week 8 is a built-in deload block. Double progression and RPE 8-9 coaching throughout.",
+      "file": "power-hypertrophy-5day.json",
+      "series": "Gym Hypertrophy",
+      "variant": "5-Day Hybrid",
+      "structureType": "MULTI_WEEK_SCHEDULE",
+      "durationWeeks": 8,
+      "daysPerWeek": 5,
+      "sessionMinutes": "60-75m",
+      "difficulty": "Advanced",
+      "equipment": [
+        "Barbell",
+        "Dumbbell",
+        "Cable Machine",
+        "Bench",
+        "Leg Press Machine"
+      ],
+      "tags": [
+        "Hypertrophy",
+        "Powerbuilding",
+        "5-Day",
+        "Speed Work"
+      ],
+      "routineCount": 10,
+      "version": 1,
+      "tier": "PRO",
+      "category": "Hypertrophy",
+      "featuredRank": 0
     }
   ]
 }

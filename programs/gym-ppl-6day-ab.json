@@ -1,0 +1,993 @@
+{
+  "format": "strength.bundle",
+  "schemaVersion": 1,
+  "exercises": [],
+  "routines": [
+    {
+      "refKey": "gym-ppl-6day-ab-push-a",
+      "name": "6-Day Gym PPL: Push A",
+      "description": "Bench-focused push session leading with a heavy Barbell Bench Press, followed by incline dumbbell and machine chest pressing, lateral delts, rear delts, and triceps hypertrophy accessories.",
+      "category": "Hypertrophy",
+      "trackingMode": "STRENGTH",
+      "exercises": [
+        {
+          "exerciseName": "Barbell Bench Press",
+          "note": "Heavy strength lead: 3 working sets of 5-8 reps @ RPE 8 plus a final optional AMRAP (log as FAILURE). Add 2.5 kg next session when all working sets hit the top of the range.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 180,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 5,
+              "targetRepsMax": 8
+            },
+            {
+              "setType": "WORKING",
+              "reps": 5,
+              "targetRepsMax": 8
+            },
+            {
+              "setType": "WORKING",
+              "reps": 5,
+              "targetRepsMax": 8
+            },
+            {
+              "setType": "FAILURE",
+              "reps": 5
+            }
+          ]
+        },
+        {
+          "exerciseName": "Incline Dumbbell Press",
+          "note": "Upper-chest emphasis: 4 sets of 8-12 @ RPE 8-9. Double progression: add weight when all sets hit 12.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 120,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            }
+          ]
+        },
+        {
+          "exerciseName": "Machine Chest Press",
+          "note": "Mid-chest volume: 3 sets of 10-15 @ RPE 8-9. Control the eccentric for a 2s descent.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 90,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            }
+          ]
+        },
+        {
+          "exerciseName": "Dumbbell Lateral Raise",
+          "note": "Side-delt isolation: 3 sets of 12-15 @ RPE 9. Strict reps without swinging; brief pause at shoulder height.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 15
+            }
+          ]
+        },
+        {
+          "exerciseName": "Cable Face Pull",
+          "note": "Rear delts and rotator cuff: 3 sets of 15-20 @ RPE 8. Pull rope to eye level, externally rotate at the end.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 15,
+              "targetRepsMax": 20
+            },
+            {
+              "setType": "WORKING",
+              "reps": 15,
+              "targetRepsMax": 20
+            },
+            {
+              "setType": "WORKING",
+              "reps": 15,
+              "targetRepsMax": 20
+            }
+          ]
+        },
+        {
+          "exerciseName": "Cable Tricep Pushdown",
+          "note": "Triceps isolation: 3 sets of 10-15 @ RPE 9. Elbows pinned to sides; full lockout each rep.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 75,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "refKey": "gym-ppl-6day-ab-pull-a",
+      "name": "6-Day Gym PPL: Pull A",
+      "description": "Deadlift and vertical-pull focused session leading with a heavy Barbell Deadlift, then lat pulldown and cable row volume, rear delts, biceps, and hanging ab work.",
+      "category": "Hypertrophy",
+      "trackingMode": "STRENGTH",
+      "exercises": [
+        {
+          "exerciseName": "Barbell Deadlift",
+          "note": "Heavy hinge lead: 3 working sets of 5-8 reps @ RPE 8 plus a final optional AMRAP (log as FAILURE). Reset each rep with a neutral spine. Add 2.5 kg next session when all working sets hit the top of the range.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 180,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 5,
+              "targetRepsMax": 8
+            },
+            {
+              "setType": "WORKING",
+              "reps": 5,
+              "targetRepsMax": 8
+            },
+            {
+              "setType": "WORKING",
+              "reps": 5,
+              "targetRepsMax": 8
+            },
+            {
+              "setType": "FAILURE",
+              "reps": 5
+            }
+          ]
+        },
+        {
+          "exerciseName": "Lat Pulldown",
+          "note": "Vertical-pull lat emphasis: 4 sets of 8-12 @ RPE 8-9. Full stretch at the top; drive elbows to hips.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 120,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            }
+          ]
+        },
+        {
+          "exerciseName": "Seated Cable Row",
+          "note": "Horizontal-pull mid-back thickness: 3 sets of 10-12 @ RPE 8-9. Slight torso lean at stretch; squeeze shoulder blades.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 120,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 12
+            }
+          ]
+        },
+        {
+          "exerciseName": "Cable Face Pull",
+          "note": "Rear delts and upper-back detail: 3 sets of 15-20 @ RPE 8. Keep upper arms high; rotate knuckles back.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 15,
+              "targetRepsMax": 20
+            },
+            {
+              "setType": "WORKING",
+              "reps": 15,
+              "targetRepsMax": 20
+            },
+            {
+              "setType": "WORKING",
+              "reps": 15,
+              "targetRepsMax": 20
+            }
+          ]
+        },
+        {
+          "exerciseName": "Barbell Biceps Curl",
+          "note": "Biceps compound curl: 3 sets of 8-12 @ RPE 9. No hip swing; control the 3s eccentric.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 75,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            }
+          ]
+        },
+        {
+          "exerciseName": "Hanging Leg Raise",
+          "note": "Lower abs and hip flexors: 3 sets of 8-15 @ RPE 8-9. Raise legs without swinging; lower under control.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 15
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "refKey": "gym-ppl-6day-ab-legs-a",
+      "name": "6-Day Gym PPL: Legs A",
+      "description": "Squat-focused leg session leading with a heavy Barbell Back Squat, then leg press volume, Romanian deadlift, leg extension, leg curl, and calf raises.",
+      "category": "Hypertrophy",
+      "trackingMode": "STRENGTH",
+      "exercises": [
+        {
+          "exerciseName": "Barbell Back Squat",
+          "note": "Heavy quad and glute lead: 3 working sets of 5-8 reps @ RPE 8 plus a final optional AMRAP (log as FAILURE). Hit parallel depth every rep. Add 2.5 kg next session when all working sets hit the top of the range.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 180,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 5,
+              "targetRepsMax": 8
+            },
+            {
+              "setType": "WORKING",
+              "reps": 5,
+              "targetRepsMax": 8
+            },
+            {
+              "setType": "WORKING",
+              "reps": 5,
+              "targetRepsMax": 8
+            },
+            {
+              "setType": "FAILURE",
+              "reps": 5
+            }
+          ]
+        },
+        {
+          "exerciseName": "Leg Press",
+          "note": "Quad volume: 4 sets of 10-15 @ RPE 8-9. Full range without bouncing out of the bottom; do not lock the knees.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 120,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            }
+          ]
+        },
+        {
+          "exerciseName": "Romanian Deadlift",
+          "note": "Hamstring and glute stretch: 3 sets of 8-12 @ RPE 8-9. Hinge hips back with soft knees until deep hamstring stretch.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 120,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            }
+          ]
+        },
+        {
+          "exerciseName": "Leg Extension",
+          "note": "Quad isolation: 3 sets of 12-15 @ RPE 9. Pause 1s at full extension.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 15
+            }
+          ]
+        },
+        {
+          "exerciseName": "Lying Leg Curl",
+          "note": "Hamstring isolation: 3 sets of 10-15 @ RPE 9. Curl heels to glutes; avoid hip lift.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 75,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            }
+          ]
+        },
+        {
+          "exerciseName": "Standing Calf Raise",
+          "note": "Gastrocnemius emphasis: 4 sets of 12-20 @ RPE 9. Full stretch at the bottom, 1s pause at the top.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 20
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 20
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 20
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 20
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "refKey": "gym-ppl-6day-ab-push-b",
+      "name": "6-Day Gym PPL: Push B",
+      "description": "Overhead and incline-focused push session leading with a heavy Barbell Overhead Press, then incline barbell bench, cable fly, lateral delts, and triceps accessories.",
+      "category": "Hypertrophy",
+      "trackingMode": "STRENGTH",
+      "exercises": [
+        {
+          "exerciseName": "Barbell Overhead Press",
+          "note": "Heavy overhead lead: 3 working sets of 5-8 reps @ RPE 8 plus a final optional AMRAP (log as FAILURE). Strict press from the clavicle; squeeze glutes to lock the ribcage. Add 2.5 kg when all sets hit the top of the range.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 180,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 5,
+              "targetRepsMax": 8
+            },
+            {
+              "setType": "WORKING",
+              "reps": 5,
+              "targetRepsMax": 8
+            },
+            {
+              "setType": "WORKING",
+              "reps": 5,
+              "targetRepsMax": 8
+            },
+            {
+              "setType": "FAILURE",
+              "reps": 5
+            }
+          ]
+        },
+        {
+          "exerciseName": "Incline Barbell Bench Press",
+          "note": "Upper-chest compound: 4 sets of 6-10 @ RPE 8-9. Light bar-to-clavicle contact; no bounce.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 150,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 6,
+              "targetRepsMax": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 6,
+              "targetRepsMax": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 6,
+              "targetRepsMax": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 6,
+              "targetRepsMax": 10
+            }
+          ]
+        },
+        {
+          "exerciseName": "Cable Lateral Raise",
+          "note": "Side-delt isolation: 3 sets of 12-15 @ RPE 9. Constant tension; lead with the elbow.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 15
+            }
+          ]
+        },
+        {
+          "exerciseName": "Pec Deck Machine Fly",
+          "note": "Chest adduction finisher: 3 sets of 12-15 @ RPE 9. Hug the arms in; pause 1s at peak contraction.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 75,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 15
+            }
+          ]
+        },
+        {
+          "exerciseName": "Cable Triceps Rope Pushdown",
+          "note": "Triceps long-head emphasis: 3 sets of 12-15 @ RPE 9. Spread the rope at lockout.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 75,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 15
+            }
+          ]
+        },
+        {
+          "exerciseName": "Dumbbell Lateral Raise",
+          "note": "Extra side-delt volume: 3 sets of 15-20 @ RPE 9. Light dumbbells, textbook form.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 15,
+              "targetRepsMax": 20
+            },
+            {
+              "setType": "WORKING",
+              "reps": 15,
+              "targetRepsMax": 20
+            },
+            {
+              "setType": "WORKING",
+              "reps": 15,
+              "targetRepsMax": 20
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "refKey": "gym-ppl-6day-ab-pull-b",
+      "name": "6-Day Gym PPL: Pull B",
+      "description": "Row-focused pull session leading with a heavy Barbell Bent Over Row, then chest-supported dumbbell row, lat pulldown, hammer curls, and cable crunch ab work.",
+      "category": "Hypertrophy",
+      "trackingMode": "STRENGTH",
+      "exercises": [
+        {
+          "exerciseName": "Barbell Bent Over Row",
+          "note": "Heavy horizontal-pull lead: 3 working sets of 5-8 reps @ RPE 8 plus a final optional AMRAP (log as FAILURE). Keep torso angle locked 15-30 degrees above parallel; pull to lower sternum. Add 2.5 kg when all sets hit the top of the range.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 180,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 5,
+              "targetRepsMax": 8
+            },
+            {
+              "setType": "WORKING",
+              "reps": 5,
+              "targetRepsMax": 8
+            },
+            {
+              "setType": "WORKING",
+              "reps": 5,
+              "targetRepsMax": 8
+            },
+            {
+              "setType": "FAILURE",
+              "reps": 5
+            }
+          ]
+        },
+        {
+          "exerciseName": "Chest-Supported Dumbbell Row",
+          "note": "Upper-back thickness without torso swing: 3 sets of 10-12 @ RPE 8-9. Drive elbows back past the ribs.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 120,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 12
+            }
+          ]
+        },
+        {
+          "exerciseName": "Close-Grip Lat Pulldown",
+          "note": "Lat stretch and sweep: 3 sets of 10-15 @ RPE 8-9. Let the lats stretch fully at the top; squeeze at the bottom.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 90,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            }
+          ]
+        },
+        {
+          "exerciseName": "Dumbbell Hammer Curl",
+          "note": "Brachialis and forearm emphasis: 3 sets of 10-15 @ RPE 9. Neutral grip held throughout.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 75,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            }
+          ]
+        },
+        {
+          "exerciseName": "Cable Crunch",
+          "note": "Rectus abdominis under load: 3 sets of 12-15 @ RPE 9. Crunch ribs to pelvis; keep hips fixed.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 15
+            }
+          ]
+        },
+        {
+          "exerciseName": "Barbell Shrug",
+          "note": "Upper traps: 3 sets of 12-15 @ RPE 9. Shrug straight up; 1s hold at the top, no rolling.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 15
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "refKey": "gym-ppl-6day-ab-legs-b",
+      "name": "6-Day Gym PPL: Legs B",
+      "description": "Hinge and unilateral-focused leg session leading with a heavy Romanian Deadlift, then Bulgarian split squats, leg curls, hip thrust, seated calves, and ab work.",
+      "category": "Hypertrophy",
+      "trackingMode": "STRENGTH",
+      "exercises": [
+        {
+          "exerciseName": "Romanian Deadlift",
+          "note": "Heavy hamstring lead: 3 working sets of 5-8 reps @ RPE 8 plus a final optional AMRAP (log as FAILURE). Push hips back with soft knees; stop at hamstring stretch. Add 2.5 kg next session when all working sets hit the top of the range.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 180,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 5,
+              "targetRepsMax": 8
+            },
+            {
+              "setType": "WORKING",
+              "reps": 5,
+              "targetRepsMax": 8
+            },
+            {
+              "setType": "WORKING",
+              "reps": 5,
+              "targetRepsMax": 8
+            },
+            {
+              "setType": "FAILURE",
+              "reps": 5
+            }
+          ]
+        },
+        {
+          "exerciseName": "Dumbbell Bulgarian Split Squat",
+          "note": "Unilateral quad and glute emphasis: 3 sets of 8-12 per leg @ RPE 8-9. Front shin vertical; drop the back knee toward the floor.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 120,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            }
+          ]
+        },
+        {
+          "exerciseName": "Seated Leg Curl",
+          "note": "Hamstring isolation (seated stretch bias): 3 sets of 10-15 @ RPE 9. Control the negative; no swinging reps.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 75,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            }
+          ]
+        },
+        {
+          "exerciseName": "Barbell Hip Thrust",
+          "note": "Glute lockout: 3 sets of 10-15 @ RPE 9. Full hip extension with a 1s squeeze at the top.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 90,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            }
+          ]
+        },
+        {
+          "exerciseName": "Seated Calf Raise",
+          "note": "Soleus emphasis: 4 sets of 15-20 @ RPE 9. Bounce-free reps; pause in the stretch.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 45,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 15,
+              "targetRepsMax": 20
+            },
+            {
+              "setType": "WORKING",
+              "reps": 15,
+              "targetRepsMax": 20
+            },
+            {
+              "setType": "WORKING",
+              "reps": 15,
+              "targetRepsMax": 20
+            },
+            {
+              "setType": "WORKING",
+              "reps": 15,
+              "targetRepsMax": 20
+            }
+          ]
+        },
+        {
+          "exerciseName": "Cable Crunch",
+          "note": "Loaded ab flexion: 3 sets of 12-15 @ RPE 9. Exhale and crunch ribs to pelvis; hips stay still.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 15
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "programs": [
+    {
+      "name": "6-Day Gym Push / Pull / Legs (A/B)",
+      "description": "Continuous 6-day/week (6-on 1-off) gym hypertrophy Push / Pull / Legs split with distinct A and B sessions for every movement pattern: Push A (Bench-focused), Pull A (Deadlift/vertical-pull focused), Legs A (Squat-focused), Push B (Overhead/Incline-focused), Pull B (Row-focused), and Legs B (Hinge/Unilateral-focused), followed by a rest day. Each session leads with one heavy 3-4x5-8 primary compound (180s rest, final set optional AMRAP) then 4-5 hypertrophy compounds and isolations (8-15 reps, 60-120s rest) hitting all heads of the delts, chest, lats/upper back, arms, quads, hamstrings, calves, and abs.",
+      "structureType": "REPEATING_SPLIT",
+      "splitSlots": [
+        {
+          "dayOffset": 0,
+          "routineRef": "gym-ppl-6day-ab-push-a",
+          "fallbackTitle": "Push A",
+          "isRestDay": false
+        },
+        {
+          "dayOffset": 1,
+          "routineRef": "gym-ppl-6day-ab-pull-a",
+          "fallbackTitle": "Pull A",
+          "isRestDay": false
+        },
+        {
+          "dayOffset": 2,
+          "routineRef": "gym-ppl-6day-ab-legs-a",
+          "fallbackTitle": "Legs A",
+          "isRestDay": false
+        },
+        {
+          "dayOffset": 3,
+          "routineRef": "gym-ppl-6day-ab-push-b",
+          "fallbackTitle": "Push B",
+          "isRestDay": false
+        },
+        {
+          "dayOffset": 4,
+          "routineRef": "gym-ppl-6day-ab-pull-b",
+          "fallbackTitle": "Pull B",
+          "isRestDay": false
+        },
+        {
+          "dayOffset": 5,
+          "routineRef": "gym-ppl-6day-ab-legs-b",
+          "fallbackTitle": "Legs B",
+          "isRestDay": false
+        },
+        {
+          "dayOffset": 6,
+          "isRestDay": true,
+          "fallbackTitle": "Rest Day"
+        }
+      ]
+    }
+  ]
+}

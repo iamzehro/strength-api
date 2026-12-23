@@ -1,0 +1,1420 @@
+{
+  "format": "strength.bundle",
+  "schemaVersion": 1,
+  "exercises": [],
+  "routines": [
+    {
+      "refKey": "ph5d-upper-power",
+      "name": "Power Hypertrophy 5-Day Split: Upper Power",
+      "description": "Heavy low-rep barbell strength session for chest, back, and shoulders. Anchor compounds at 3-5 reps with 180s rest.",
+      "category": "Hypertrophy",
+      "trackingMode": "STRENGTH",
+      "exercises": [
+        {
+          "exerciseName": "Barbell Bench Press",
+          "note": "Heavy power work @ RPE 8-9. Add 2.5 kg next session when all sets hit 5 clean reps.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 180,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 5
+            },
+            {
+              "setType": "WORKING",
+              "reps": 5
+            },
+            {
+              "setType": "WORKING",
+              "reps": 5
+            },
+            {
+              "setType": "WORKING",
+              "reps": 5
+            }
+          ]
+        },
+        {
+          "exerciseName": "Barbell Bent Over Row",
+          "note": "Heavy power work @ RPE 8-9. Keep torso angle locked; pull to lower sternum.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 180,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 5
+            },
+            {
+              "setType": "WORKING",
+              "reps": 5
+            },
+            {
+              "setType": "WORKING",
+              "reps": 5
+            }
+          ]
+        },
+        {
+          "exerciseName": "Weighted Pull-Up",
+          "note": "Heavy power work @ RPE 8-9. Drop to bodyweight if added load falls below 3 clean reps; add load when all sets hit 5.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 180,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 5
+            },
+            {
+              "setType": "WORKING",
+              "reps": 5
+            },
+            {
+              "setType": "WORKING",
+              "reps": 5
+            }
+          ]
+        },
+        {
+          "exerciseName": "Barbell Overhead Press",
+          "note": "Heavy power work @ RPE 8. Brace glutes and core; no leg drive. Add 2.5 kg when all sets hit 5 reps.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 180,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 5
+            },
+            {
+              "setType": "WORKING",
+              "reps": 5
+            },
+            {
+              "setType": "WORKING",
+              "reps": 5
+            }
+          ]
+        },
+        {
+          "exerciseName": "Dumbbell Shoulder Press",
+          "note": "8-10 reps @ RPE 8. Double progression: add weight once all sets hit 10 reps.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 120,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 10
+            }
+          ]
+        },
+        {
+          "exerciseName": "Barbell Biceps Curl",
+          "note": "8-12 reps @ RPE 8. Elbows pinned to sides, strict reps only.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 90,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "refKey": "ph5d-lower-power",
+      "name": "Power Hypertrophy 5-Day Split: Lower Power",
+      "description": "Heavy low-rep barbell strength session for quads, glutes, hamstrings, and calves. Anchor compounds at 3-5 reps with 180-210s rest.",
+      "category": "Hypertrophy",
+      "trackingMode": "STRENGTH",
+      "exercises": [
+        {
+          "exerciseName": "Barbell Back Squat",
+          "note": "Heavy power work @ RPE 8-9. Hit parallel depth every rep. Add 2.5 kg when all sets hit 5 reps.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 210,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 5
+            },
+            {
+              "setType": "WORKING",
+              "reps": 5
+            },
+            {
+              "setType": "WORKING",
+              "reps": 5
+            }
+          ]
+        },
+        {
+          "exerciseName": "Romanian Deadlift",
+          "note": "Heavy power work @ RPE 8-9. Hinge hips back to a deep hamstring stretch; soft knees. Add 2.5 kg when all sets hit 5 reps.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 180,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 5
+            },
+            {
+              "setType": "WORKING",
+              "reps": 5
+            },
+            {
+              "setType": "WORKING",
+              "reps": 5
+            }
+          ]
+        },
+        {
+          "exerciseName": "Hack Squat",
+          "note": "Heavy power work @ RPE 8. Full controlled depth; add load when all sets hit 5 reps.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 180,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 5
+            },
+            {
+              "setType": "WORKING",
+              "reps": 5
+            },
+            {
+              "setType": "WORKING",
+              "reps": 5
+            }
+          ]
+        },
+        {
+          "exerciseName": "Leg Press",
+          "note": "10-15 reps @ RPE 8. Controlled tempo; do not let the pelvis curl off the pad. Double progression.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 120,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            }
+          ]
+        },
+        {
+          "exerciseName": "Lying Leg Curl",
+          "note": "8-12 reps @ RPE 8. Squeeze hamstrings hard at peak flexion.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 90,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            }
+          ]
+        },
+        {
+          "exerciseName": "Standing Calf Raise",
+          "note": "8-12 reps @ RPE 8-9. Full stretch at bottom, hard pause at the top.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "refKey": "ph5d-back-shoulders-hypertrophy",
+      "name": "Power Hypertrophy 5-Day Split: Back & Shoulders Hypertrophy",
+      "description": "Late-week speed-strength opener plus high-rep back, shoulder, and arm accessories.",
+      "category": "Hypertrophy",
+      "trackingMode": "STRENGTH",
+      "exercises": [
+        {
+          "exerciseName": "Barbell Bent Over Row",
+          "note": "Speed-strength: explosive 6x3 at 65-70% of 1RM with 60-90s rest between sets. Move the bar fast, leave 3+ reps in reserve.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 75,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 3
+            },
+            {
+              "setType": "WORKING",
+              "reps": 3
+            },
+            {
+              "setType": "WORKING",
+              "reps": 3
+            },
+            {
+              "setType": "WORKING",
+              "reps": 3
+            },
+            {
+              "setType": "WORKING",
+              "reps": 3
+            },
+            {
+              "setType": "WORKING",
+              "reps": 3
+            }
+          ]
+        },
+        {
+          "exerciseName": "Seated Cable Row",
+          "note": "8-12 reps @ RPE 8. Tall chest, drive elbows back, no torso swing.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 120,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            }
+          ]
+        },
+        {
+          "exerciseName": "Lat Pulldown",
+          "note": "8-15 reps @ RPE 8-9. Full stretch at the top, drive elbows to hips. Double progression.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 90,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            }
+          ]
+        },
+        {
+          "exerciseName": "Dumbbell Lateral Raise",
+          "note": "10-15 reps @ RPE 8-9. Lead with elbows, stop at shoulder height.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 15
+            }
+          ]
+        },
+        {
+          "exerciseName": "Cable Face Pull",
+          "note": "10-15 reps @ RPE 8-9. Pull rope to forehead with external rotation at top.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 15
+            }
+          ]
+        },
+        {
+          "exerciseName": "Barbell Biceps Curl",
+          "note": "8-12 reps @ RPE 8. Elbows pinned to sides, strict reps only.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 90,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "refKey": "ph5d-lower-hypertrophy",
+      "name": "Power Hypertrophy 5-Day Split: Lower Body Hypertrophy",
+      "description": "Late-week speed-strength opener plus high-rep lower body compounds, machines, and isolation finishers.",
+      "category": "Hypertrophy",
+      "trackingMode": "STRENGTH",
+      "exercises": [
+        {
+          "exerciseName": "Barbell Back Squat",
+          "note": "Speed-strength: explosive 6x3 at 65-70% of 1RM with 60-90s rest between sets. Move the bar fast, leave 3+ reps in reserve.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 75,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 3
+            },
+            {
+              "setType": "WORKING",
+              "reps": 3
+            },
+            {
+              "setType": "WORKING",
+              "reps": 3
+            },
+            {
+              "setType": "WORKING",
+              "reps": 3
+            },
+            {
+              "setType": "WORKING",
+              "reps": 3
+            },
+            {
+              "setType": "WORKING",
+              "reps": 3
+            }
+          ]
+        },
+        {
+          "exerciseName": "Leg Press",
+          "note": "10-15 reps @ RPE 8. Controlled tempo; do not let the pelvis curl off the pad. Double progression.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 120,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            }
+          ]
+        },
+        {
+          "exerciseName": "Dumbbell Romanian Deadlift",
+          "note": "8-12 reps @ RPE 8. Hinge hips back with soft knees; keep a flat back.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 120,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            }
+          ]
+        },
+        {
+          "exerciseName": "Leg Extension",
+          "note": "10-15 reps @ RPE 8-9. Pause and squeeze quads for a full beat at the top.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 75,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            }
+          ]
+        },
+        {
+          "exerciseName": "Seated Leg Curl",
+          "note": "10-15 reps @ RPE 8-9. Control the negative; do not let the stack slam.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 75,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            }
+          ]
+        },
+        {
+          "exerciseName": "Standing Calf Raise",
+          "note": "10-15 reps @ RPE 8-9. Full stretch at bottom, hard pause at the top.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "refKey": "ph5d-chest-arms-hypertrophy",
+      "name": "Power Hypertrophy 5-Day Split: Chest & Arms Hypertrophy",
+      "description": "Late-week speed-strength opener plus high-rep chest, cable, machine, and arm isolation finishers.",
+      "category": "Hypertrophy",
+      "trackingMode": "STRENGTH",
+      "exercises": [
+        {
+          "exerciseName": "Barbell Bench Press",
+          "note": "Speed-strength: explosive 6x3 at 65-70% of 1RM with 60-90s rest between sets. Move the bar fast, leave 3+ reps in reserve.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 75,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 3
+            },
+            {
+              "setType": "WORKING",
+              "reps": 3
+            },
+            {
+              "setType": "WORKING",
+              "reps": 3
+            },
+            {
+              "setType": "WORKING",
+              "reps": 3
+            },
+            {
+              "setType": "WORKING",
+              "reps": 3
+            },
+            {
+              "setType": "WORKING",
+              "reps": 3
+            }
+          ]
+        },
+        {
+          "exerciseName": "Incline Dumbbell Press",
+          "note": "8-12 reps @ RPE 8. Deep stretch at bottom, squeeze at top. Double progression.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 120,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            }
+          ]
+        },
+        {
+          "exerciseName": "Cable Crossover",
+          "note": "10-15 reps @ RPE 8-9. Slight forward lean; hug the midline at the finish.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            }
+          ]
+        },
+        {
+          "exerciseName": "Pec Deck Machine Fly",
+          "note": "10-15 reps @ RPE 8-9. Keep chest proud and elbows slightly bent; squeeze pecs together at the midline.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            }
+          ]
+        },
+        {
+          "exerciseName": "Dumbbell Biceps Curl",
+          "note": "8-12 reps @ RPE 8. Elbows pinned to sides, strict reps only.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            }
+          ],
+          "groupKey": "arm-finisher",
+          "groupName": "Arm Finisher Superset",
+          "betweenExerciseRestSeconds": 15
+        },
+        {
+          "exerciseName": "Overhead Dumbbell Tricep Extension",
+          "note": "8-12 reps @ RPE 8. Keep elbows high; lower the dumbbell behind the head with control.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            }
+          ],
+          "groupKey": "arm-finisher",
+          "groupName": "Arm Finisher Superset",
+          "betweenExerciseRestSeconds": 15
+        }
+      ]
+    },
+    {
+      "refKey": "ph5d-upper-power-deload",
+      "name": "Power Hypertrophy 5-Day Split: Upper Power (Deload)",
+      "description": "Deload week: reduced volume and load; keep movement patterns sharp @ RPE 6-7.",
+      "category": "Hypertrophy",
+      "trackingMode": "STRENGTH",
+      "exercises": [
+        {
+          "exerciseName": "Barbell Bench Press",
+          "note": "Deload power work @ RPE 6-7: use 60-70% of recent loads and focus on crisp bar speed.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 180,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 5
+            },
+            {
+              "setType": "WORKING",
+              "reps": 5
+            }
+          ]
+        },
+        {
+          "exerciseName": "Barbell Bent Over Row",
+          "note": "Deload power work @ RPE 6-7: keep torso angle locked and pull to lower sternum at 60-70% of recent loads.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 180,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 5
+            },
+            {
+              "setType": "WORKING",
+              "reps": 5
+            }
+          ]
+        },
+        {
+          "exerciseName": "Weighted Pull-Up",
+          "note": "Deload power work @ RPE 6-7: use bodyweight or 60-70% of recent loads with crisp bar speed.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 180,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 5
+            },
+            {
+              "setType": "WORKING",
+              "reps": 5
+            }
+          ]
+        },
+        {
+          "exerciseName": "Barbell Overhead Press",
+          "note": "Deload power work @ RPE 6-7: brace glutes and core with 60-70% of recent loads and crisp bar speed.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 180,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 5
+            },
+            {
+              "setType": "WORKING",
+              "reps": 5
+            }
+          ]
+        },
+        {
+          "exerciseName": "Dumbbell Shoulder Press",
+          "note": "8-10 reps @ RPE 6-7. Double progression: add weight once all sets hit 10 reps. Deload week: use 60-70% of recent loads and crisp bar speed.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 120,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 10
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 10
+            }
+          ]
+        },
+        {
+          "exerciseName": "Barbell Biceps Curl",
+          "note": "8-12 reps @ RPE 6-7. Elbows pinned to sides, strict reps only. Deload week: use 60-70% of recent loads and crisp bar speed.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 90,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "refKey": "ph5d-lower-power-deload",
+      "name": "Power Hypertrophy 5-Day Split: Lower Power (Deload)",
+      "description": "Deload week: reduced volume and load; keep movement patterns sharp @ RPE 6-7.",
+      "category": "Hypertrophy",
+      "trackingMode": "STRENGTH",
+      "exercises": [
+        {
+          "exerciseName": "Barbell Back Squat",
+          "note": "Deload power work @ RPE 6-7: hit parallel depth at 60-70% of recent loads with crisp bar speed.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 210,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 5
+            },
+            {
+              "setType": "WORKING",
+              "reps": 5
+            }
+          ]
+        },
+        {
+          "exerciseName": "Romanian Deadlift",
+          "note": "Deload power work @ RPE 6-7: hinge to a smooth hamstring stretch at 60-70% of recent loads.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 180,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 5
+            },
+            {
+              "setType": "WORKING",
+              "reps": 5
+            }
+          ]
+        },
+        {
+          "exerciseName": "Hack Squat",
+          "note": "Deload power work @ RPE 6-7: full controlled depth at 60-70% of recent loads with crisp bar speed.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 180,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 5
+            },
+            {
+              "setType": "WORKING",
+              "reps": 5
+            }
+          ]
+        },
+        {
+          "exerciseName": "Leg Press",
+          "note": "10-15 reps @ RPE 6-7. Controlled tempo; do not let the pelvis curl off the pad. Double progression. Deload week: use 60-70% of recent loads and crisp bar speed.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 120,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            }
+          ]
+        },
+        {
+          "exerciseName": "Lying Leg Curl",
+          "note": "8-12 reps @ RPE 6-7. Squeeze hamstrings hard at peak flexion. Deload week: use 60-70% of recent loads and crisp bar speed.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 90,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            }
+          ]
+        },
+        {
+          "exerciseName": "Standing Calf Raise",
+          "note": "8-12 reps @ RPE 6-7. Full stretch at bottom, hard pause at the top. Deload week: use 60-70% of recent loads and crisp bar speed.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "refKey": "ph5d-back-shoulders-hypertrophy-deload",
+      "name": "Power Hypertrophy 5-Day Split: Back & Shoulders Hypertrophy (Deload)",
+      "description": "Deload week: reduced volume and load; keep movement patterns sharp @ RPE 6-7.",
+      "category": "Hypertrophy",
+      "trackingMode": "STRENGTH",
+      "exercises": [
+        {
+          "exerciseName": "Barbell Bent Over Row",
+          "note": "Speed-strength: explosive 6x3 at 65-70% of 1RM with 60-90s rest between sets. Move the bar fast, leave 3+ reps in reserve. Deload week: use 60-70% of recent loads and crisp bar speed.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 75,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 3
+            },
+            {
+              "setType": "WORKING",
+              "reps": 3
+            }
+          ]
+        },
+        {
+          "exerciseName": "Seated Cable Row",
+          "note": "8-12 reps @ RPE 6-7. Tall chest, drive elbows back, no torso swing. Deload week: use 60-70% of recent loads and crisp bar speed.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 120,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            }
+          ]
+        },
+        {
+          "exerciseName": "Lat Pulldown",
+          "note": "8-15 reps @ RPE 6-7. Full stretch at the top, drive elbows to hips. Double progression. Deload week: use 60-70% of recent loads and crisp bar speed.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 90,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            }
+          ]
+        },
+        {
+          "exerciseName": "Dumbbell Lateral Raise",
+          "note": "10-15 reps @ RPE 6-7. Lead with elbows, stop at shoulder height. Deload week: use 60-70% of recent loads and crisp bar speed.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 15
+            }
+          ]
+        },
+        {
+          "exerciseName": "Cable Face Pull",
+          "note": "10-15 reps @ RPE 6-7. Pull rope to forehead with external rotation at top. Deload week: use 60-70% of recent loads and crisp bar speed.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 12,
+              "targetRepsMax": 15
+            }
+          ]
+        },
+        {
+          "exerciseName": "Barbell Biceps Curl",
+          "note": "8-12 reps @ RPE 6-7. Elbows pinned to sides, strict reps only. Deload week: use 60-70% of recent loads and crisp bar speed.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 90,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "refKey": "ph5d-lower-hypertrophy-deload",
+      "name": "Power Hypertrophy 5-Day Split: Lower Body Hypertrophy (Deload)",
+      "description": "Deload week: reduced volume and load; keep movement patterns sharp @ RPE 6-7.",
+      "category": "Hypertrophy",
+      "trackingMode": "STRENGTH",
+      "exercises": [
+        {
+          "exerciseName": "Barbell Back Squat",
+          "note": "Speed-strength: explosive 6x3 at 65-70% of 1RM with 60-90s rest between sets. Move the bar fast, leave 3+ reps in reserve. Deload week: use 60-70% of recent loads and crisp bar speed.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 75,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 3
+            },
+            {
+              "setType": "WORKING",
+              "reps": 3
+            }
+          ]
+        },
+        {
+          "exerciseName": "Leg Press",
+          "note": "10-15 reps @ RPE 6-7. Controlled tempo; do not let the pelvis curl off the pad. Double progression. Deload week: use 60-70% of recent loads and crisp bar speed.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 120,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            }
+          ]
+        },
+        {
+          "exerciseName": "Dumbbell Romanian Deadlift",
+          "note": "8-12 reps @ RPE 6-7. Hinge hips back with soft knees; keep a flat back. Deload week: use 60-70% of recent loads and crisp bar speed.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 120,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            }
+          ]
+        },
+        {
+          "exerciseName": "Leg Extension",
+          "note": "10-15 reps @ RPE 6-7. Pause and squeeze quads for a full beat at the top. Deload week: use 60-70% of recent loads and crisp bar speed.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 75,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            }
+          ]
+        },
+        {
+          "exerciseName": "Seated Leg Curl",
+          "note": "10-15 reps @ RPE 6-7. Control the negative; do not let the stack slam. Deload week: use 60-70% of recent loads and crisp bar speed.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 75,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            }
+          ]
+        },
+        {
+          "exerciseName": "Standing Calf Raise",
+          "note": "10-15 reps @ RPE 6-7. Full stretch at bottom, hard pause at the top. Deload week: use 60-70% of recent loads and crisp bar speed.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "refKey": "ph5d-chest-arms-hypertrophy-deload",
+      "name": "Power Hypertrophy 5-Day Split: Chest & Arms Hypertrophy (Deload)",
+      "description": "Deload week: reduced volume and load; keep movement patterns sharp @ RPE 6-7.",
+      "category": "Hypertrophy",
+      "trackingMode": "STRENGTH",
+      "exercises": [
+        {
+          "exerciseName": "Barbell Bench Press",
+          "note": "Speed-strength: explosive 6x3 at 65-70% of 1RM with 60-90s rest between sets. Move the bar fast, leave 3+ reps in reserve. Deload week: use 60-70% of recent loads and crisp bar speed.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 75,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 3
+            },
+            {
+              "setType": "WORKING",
+              "reps": 3
+            }
+          ]
+        },
+        {
+          "exerciseName": "Incline Dumbbell Press",
+          "note": "8-12 reps @ RPE 6-7. Deep stretch at bottom, squeeze at top. Double progression. Deload week: use 60-70% of recent loads and crisp bar speed.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 120,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            }
+          ]
+        },
+        {
+          "exerciseName": "Cable Crossover",
+          "note": "10-15 reps @ RPE 6-7. Slight forward lean; hug the midline at the finish. Deload week: use 60-70% of recent loads and crisp bar speed.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            }
+          ]
+        },
+        {
+          "exerciseName": "Pec Deck Machine Fly",
+          "note": "10-15 reps @ RPE 6-7. Keep chest proud and elbows slightly bent; squeeze pecs together at the midline. Deload week: use 60-70% of recent loads and crisp bar speed.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            },
+            {
+              "setType": "WORKING",
+              "reps": 10,
+              "targetRepsMax": 15
+            }
+          ]
+        },
+        {
+          "exerciseName": "Dumbbell Biceps Curl",
+          "note": "8-12 reps @ RPE 6-7. Elbows pinned to sides, strict reps only. Deload week: use 60-70% of recent loads and crisp bar speed.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            }
+          ],
+          "groupKey": "arm-finisher",
+          "groupName": "Arm Finisher Superset",
+          "betweenExerciseRestSeconds": 15
+        },
+        {
+          "exerciseName": "Overhead Dumbbell Tricep Extension",
+          "note": "8-12 reps @ RPE 6-7. Keep elbows high; lower the dumbbell behind the head with control. Deload week: use 60-70% of recent loads and crisp bar speed.",
+          "weightUnit": "kg",
+          "restTimerSeconds": 60,
+          "sets": [
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            },
+            {
+              "setType": "WORKING",
+              "reps": 8,
+              "targetRepsMax": 12
+            }
+          ],
+          "groupKey": "arm-finisher",
+          "groupName": "Arm Finisher Superset",
+          "betweenExerciseRestSeconds": 15
+        }
+      ]
+    }
+  ],
+  "programs": [
+    {
+      "name": "Power Hypertrophy 5-Day Split",
+      "description": "High-volume 8-week 5-day/week powerbuilding split combining 2 early-week heavy Power days (Upper Power, Lower Power anchored on 3x5 barbell compounds with 180s rest) with 3 late-week speed-strength + high-rep Hypertrophy days (Back & Shoulders, Lower Body, Chest & Arms opening with explosive 6x3 @ 65-70% 1RM then 8-20 rep compounds, cables, machines, and isolation finishers). Rest days follow Sessions 2 and 5; Week 8 is a built-in deload block. Double progression and RPE 8-9 coaching throughout.",
+      "structureType": "MULTI_WEEK_SCHEDULE",
+      "phaseBlocks": [
+        {
+          "blockName": "Weeks 1-7: Power & Hypertrophy Build",
+          "repeatWeeks": 7,
+          "weekDays": [
+            {
+              "dayOffset": 0,
+              "routineRef": "ph5d-upper-power",
+              "fallbackTitle": "Upper Power"
+            },
+            {
+              "dayOffset": 1,
+              "routineRef": "ph5d-lower-power",
+              "fallbackTitle": "Lower Power"
+            },
+            {
+              "dayOffset": 2,
+              "isRestDay": true,
+              "fallbackTitle": "Rest Day"
+            },
+            {
+              "dayOffset": 3,
+              "routineRef": "ph5d-back-shoulders-hypertrophy",
+              "fallbackTitle": "Back & Shoulders Hypertrophy"
+            },
+            {
+              "dayOffset": 4,
+              "routineRef": "ph5d-lower-hypertrophy",
+              "fallbackTitle": "Lower Body Hypertrophy"
+            },
+            {
+              "dayOffset": 5,
+              "routineRef": "ph5d-chest-arms-hypertrophy",
+              "fallbackTitle": "Chest & Arms Hypertrophy"
+            },
+            {
+              "dayOffset": 6,
+              "isRestDay": true,
+              "fallbackTitle": "Rest Day"
+            }
+          ]
+        },
+        {
+          "blockName": "Week 8: Deload",
+          "repeatWeeks": 1,
+          "weekDays": [
+            {
+              "dayOffset": 0,
+              "routineRef": "ph5d-upper-power-deload",
+              "fallbackTitle": "Upper Power (Deload)"
+            },
+            {
+              "dayOffset": 1,
+              "routineRef": "ph5d-lower-power-deload",
+              "fallbackTitle": "Lower Power (Deload)"
+            },
+            {
+              "dayOffset": 2,
+              "isRestDay": true,
+              "fallbackTitle": "Rest Day"
+            },
+            {
+              "dayOffset": 3,
+              "routineRef": "ph5d-back-shoulders-hypertrophy-deload",
+              "fallbackTitle": "Back & Shoulders Hypertrophy (Deload)"
+            },
+            {
+              "dayOffset": 4,
+              "routineRef": "ph5d-lower-hypertrophy-deload",
+              "fallbackTitle": "Lower Body Hypertrophy (Deload)"
+            },
+            {
+              "dayOffset": 5,
+              "routineRef": "ph5d-chest-arms-hypertrophy-deload",
+              "fallbackTitle": "Chest & Arms Hypertrophy (Deload)"
+            },
+            {
+              "dayOffset": 6,
+              "isRestDay": true,
+              "fallbackTitle": "Rest Day"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
