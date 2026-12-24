@@ -1,0 +1,569 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Another Phase — Phased Workouts, Daily Challenges &amp; Body Progress for Android</title>
+  <meta name="description" content="Another Phase brings together phased workout programs, 75-day habit challenges, Glance widgets, Health Connect sync, and body transformation proof in one 100% private, offline-first Android app.">
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #faf8f5;
+      --surface: #ffffff;
+      --surface-subtle: #f4f0ea;
+      --border: #e5e0d8;
+      --text: #1c1b1f;
+      --muted: #5a5652;
+      --accent: #e55447;
+      --accent-hover: #cc3f33;
+      --accent-on: #ffffff;
+      --pill-bg: #ffeae8;
+      --pill-text: #8f251c;
+      --green-bg: #e4f6ec;
+      --green-text: #0f5a36;
+      --shadow: 0 8px 28px rgba(28, 27, 31, 0.06);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #121216;
+        --surface: #1e1e25;
+        --surface-subtle: #262630;
+        --border: #2f2f39;
+        --text: #f3f1ed;
+        --muted: #b4b0a8;
+        --accent: #ff6f60;
+        --accent-hover: #ff8578;
+        --accent-on: #190d0c;
+        --pill-bg: #3b2020;
+        --pill-text: #ffb4ab;
+        --green-bg: #173628;
+        --green-text: #95e8bc;
+        --shadow: 0 12px 32px rgba(0, 0, 0, 0.35);
+      }
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      padding: 20px 16px 64px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .page {
+      max-width: 960px;
+      margin: 0 auto;
+    }
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 24px;
+      padding: 8px 4px;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: var(--text);
+      font-weight: 800;
+      font-size: 1.05rem;
+      letter-spacing: -0.01em;
+    }
+    .brand-icon {
+      width: 36px;
+      height: 36px;
+      border-radius: 10px;
+      background: #17171d;
+      border: 1px solid var(--border);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .nav-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+      font-size: 0.92rem;
+      font-weight: 600;
+    }
+    .nav-links a {
+      color: var(--muted);
+      text-decoration: none;
+    }
+    .nav-links a:hover {
+      color: var(--accent);
+    }
+
+    .hero {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      padding: 32px 24px;
+      box-shadow: var(--shadow);
+      margin-bottom: 24px;
+    }
+    @media (min-width: 680px) {
+      .hero { padding: 48px 48px; }
+    }
+    .hero-top {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+    @media (min-width: 680px) {
+      .hero-top {
+        flex-direction: row;
+        align-items: center;
+        gap: 28px;
+      }
+    }
+    .hero-emblem {
+      width: 84px;
+      height: 84px;
+      border-radius: 22px;
+      background: linear-gradient(145deg, #21212a 0%, #121218 100%);
+      border: 1px solid rgba(255, 111, 96, 0.35);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      box-shadow: 0 10px 24px rgba(0, 0, 0, 0.22);
+    }
+    .badge {
+      display: inline-block;
+      padding: 4px 11px;
+      border-radius: 999px;
+      background: var(--pill-bg);
+      color: var(--pill-text);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      margin-bottom: 10px;
+    }
+    h1 {
+      margin: 0 0 10px;
+      font-size: clamp(1.9rem, 4vw, 2.65rem);
+      line-height: 1.15;
+      letter-spacing: -0.025em;
+    }
+    .hero-sub {
+      margin: 0;
+      color: var(--muted);
+      font-size: 1.05rem;
+      max-width: 640px;
+    }
+    .trust-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 22px 0 24px;
+    }
+    .trust-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: var(--surface-subtle);
+      border: 1px solid var(--border);
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--text);
+    }
+    .trust-pill.green {
+      background: var(--green-bg);
+      border-color: transparent;
+      color: var(--green-text);
+    }
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      align-items: center;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 22px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 0.95rem;
+      text-decoration: none;
+      transition: background 0.15s ease, border-color 0.15s ease;
+    }
+    .btn-primary {
+      background: var(--accent);
+      color: var(--accent-on);
+    }
+    .btn-primary:hover {
+      background: var(--accent-hover);
+    }
+    .btn-secondary {
+      background: transparent;
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+    .btn-secondary:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    section {
+      margin-top: 32px;
+    }
+    .section-header {
+      margin-bottom: 16px;
+    }
+    .section-header h2 {
+      margin: 0 0 6px;
+      font-size: 1.45rem;
+      letter-spacing: -0.015em;
+    }
+    .section-header p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.96rem;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+    }
+    @media (min-width: 680px) {
+      .grid { grid-template-columns: repeat(2, 1fr); }
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 22px 22px;
+    }
+    .card-kicker {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 6px;
+    }
+    .card h3 {
+      margin: 0 0 8px;
+      font-size: 1.12rem;
+      line-height: 1.3;
+    }
+    .card p {
+      margin: 0 0 12px;
+      color: var(--muted);
+      font-size: 0.93rem;
+    }
+    .card ul {
+      margin: 0;
+      padding-left: 18px;
+      font-size: 0.92rem;
+    }
+    .card li {
+      margin-bottom: 5px;
+    }
+
+    .tier-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+    }
+    @media (min-width: 680px) {
+      .tier-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+    .tier-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 24px;
+    }
+    .tier-card.pro {
+      border-color: var(--accent);
+    }
+    .tier-title {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 10px;
+    }
+    .tier-title h3 {
+      margin: 0;
+      font-size: 1.18rem;
+    }
+    .tier-card ul {
+      margin: 12px 0 0;
+      padding-left: 18px;
+      font-size: 0.93rem;
+    }
+    .tier-card li {
+      margin-bottom: 6px;
+    }
+
+    .callout {
+      padding: 18px 20px;
+      border-left: 4px solid var(--accent);
+      background: var(--surface);
+      border-top: 1px solid var(--border);
+      border-right: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+      border-radius: 12px;
+      margin-top: 24px;
+      font-size: 0.94rem;
+    }
+    .callout strong {
+      color: var(--text);
+    }
+    a { color: var(--accent); }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.88em;
+    }
+
+    footer {
+      margin-top: 40px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <nav aria-label="Primary">
+      <a class="brand" href="home.html">
+        <span class="brand-icon" aria-hidden="true">
+          <svg viewBox="0 0 240 240" width="26" height="26" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="nav-coral" x1="115" y1="8" x2="210" y2="215" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#FF8A7A"/>
+                <stop offset="50%" stop-color="#FF6F60"/>
+                <stop offset="100%" stop-color="#D63626"/>
+              </linearGradient>
+              <linearGradient id="nav-white" x1="105" y1="70" x2="30" y2="215" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#FFFFFF"/>
+                <stop offset="100%" stop-color="#DDD9D4"/>
+              </linearGradient>
+            </defs>
+            <path fill="url(#nav-coral)" d="M115,8 L188,126 L175,155 L113,54 L64,96 Z"/>
+            <path fill="url(#nav-white)" d="M107,70 L179,186 L150,186 L98,106 L40,212 L8,212 L57,114 Z"/>
+            <path fill="url(#nav-white)" d="M94,148 L124,148 L68.5,212 L40.5,212 Z"/>
+            <path fill="url(#nav-coral)" d="M183,109 C222,114 240,154 223,190 C214,208 195,220 172,232 L180,215 C151,217 127,199 123,174 C134,196 158,205 183,200 C214,193 226,156 208,128 C201,118 192,112 183,109 Z"/>
+          </svg>
+        </span>
+        <span>Another Phase</span>
+      </a>
+      <div class="nav-links">
+        <a href="#features">Features</a>
+        <a href="#free-vs-pro">Free &amp; Pro</a>
+        <a href="#privacy">Privacy</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms</a>
+      </div>
+    </nav>
+
+    <header class="hero">
+      <div class="hero-top">
+        <div class="hero-emblem" aria-hidden="true">
+          <svg viewBox="0 0 240 240" width="60" height="60" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="hero-coral" x1="115" y1="8" x2="210" y2="215" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#FF8A7A"/>
+                <stop offset="50%" stop-color="#FF6F60"/>
+                <stop offset="100%" stop-color="#D63626"/>
+              </linearGradient>
+              <linearGradient id="hero-white" x1="105" y1="70" x2="30" y2="215" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#FFFFFF"/>
+                <stop offset="100%" stop-color="#DDD9D4"/>
+              </linearGradient>
+            </defs>
+            <path fill="url(#hero-coral)" d="M115,8 L188,126 L175,155 L113,54 L64,96 Z"/>
+            <path fill="url(#hero-white)" d="M107,70 L179,186 L150,186 L98,106 L40,212 L8,212 L57,114 Z"/>
+            <path fill="url(#hero-white)" d="M94,148 L124,148 L68.5,212 L40.5,212 Z"/>
+            <path fill="url(#hero-coral)" d="M183,109 C222,114 240,154 223,190 C214,208 195,220 172,232 L180,215 C151,217 127,199 123,174 C134,196 158,205 183,200 C214,193 226,156 208,128 C201,118 192,112 183,109 Z"/>
+          </svg>
+        </div>
+        <div>
+          <span class="badge">Track · Challenge · Level Up</span>
+          <h1>Every Phase Defines You</h1>
+          <p class="hero-sub">
+            Structured phased workout programs, 75-day daily accountability challenges, Glance home screen widgets, and measurable body transformation proof—unified in one calm, 100% private Android app.
+          </p>
+        </div>
+      </div>
+
+      <div class="trust-pills">
+        <span class="trust-pill green">100% Offline &amp; Local-First</span>
+        <span class="trust-pill">No Account Required</span>
+        <span class="trust-pill">Zero Ads or Analytics</span>
+        <span class="trust-pill">Health Connect &amp; Drive Backup</span>
+        <span class="trust-pill">Android 12+ (Phone, Tablet &amp; Foldable)</span>
+      </div>
+
+      <div class="cta-row">
+        <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.zehro.strength" rel="noopener noreferrer">
+          Get it on Google Play
+        </a>
+        <a class="btn btn-secondary" href="privacy.html">Privacy Policy</a>
+        <a class="btn btn-secondary" href="terms.html">Terms of Service</a>
+      </div>
+    </header>
+
+    <section id="features">
+      <div class="section-header">
+        <h2>Built for Real Training Blocks</h2>
+        <p>Whether you are running a 12-week hypertrophy block alongside a weekly running plan, tackling a strict 75-day challenge, or easing back after an illness, Another Phase adapts to how real training works.</p>
+      </div>
+
+      <div class="grid">
+        <article class="card">
+          <span class="card-kicker">Training &amp; Programs</span>
+          <h3>Phased &amp; Parallel Workout Programs</h3>
+          <p>Structure multi-week blocks with Build, Bulk, Peak, and Deload phases—plus AM/PM sessions and Flexible Weekly schedules.</p>
+          <ul>
+            <li>5 built-in starter programs free; browse 18 curated Program Library plans.</li>
+            <li>Run 1 active program free, or up to 3 concurrent active programs in Pro.</li>
+            <li>528-exercise offline catalog with Primary &amp; Secondary Muscle-Highlight Diagrams, form cues, and progression charts.</li>
+            <li>On-device Smart Program Generator powered locally (Gemini Nano where supported, plus deterministic offline fallback).</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <span class="card-kicker">Active Logging</span>
+          <h3>Lifter Intelligence &amp; Precision Tracking</h3>
+          <p>Log Strength and Guided workouts quickly without clutter or forced subscriptions.</p>
+          <ul>
+            <li>Track Weight &amp; Reps, Bodyweight, Duration (with hold countdowns), and Distance.</li>
+            <li>Execute Supersets, Trisets, and Circuits with alternating round tracking and dual rest timers.</li>
+            <li>Per-set RPE/RIR effort logging, PR badges, and custom equipment &amp; barbell plate setups included free.</li>
+            <li>Pro unlocks Weekly Muscle Volume zones, 1-tap Warmup Generator, smart weight auto-adjust, and plateau deloads.</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <span class="card-kicker">Daily Accountability</span>
+          <h3>Daily Challenges, Habits &amp; Widgets</h3>
+          <p>Pair structured lifting with daily habits that stick.</p>
+          <ul>
+            <li>Built-in presets—Iron 75, Core 75, Balanced 75, and 30-Day 10K Steps—in Strict or Flexible mode.</li>
+            <li>Track workouts, hydration, steps, sleep, reading, progress photos, numeric goals, and timed habits.</li>
+            <li>Daily Reflection Journal with mood tags, custom prompts, carryover, and search.</li>
+            <li>Glance Home Screen Widgets for 1-tap Quick Hydration (Free), Today's Challenge, and Up Next Workout (Pro).</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <span class="card-kicker">Transformation Proof</span>
+          <h3>My Phases, Body Measurements &amp; Recaps</h3>
+          <p>Measure progress beyond the scale and capture each phase cleanly.</p>
+          <ul>
+            <li>My Phases Hub (Pro): Bundle active programs, challenges, weight/BF% targets, tests, photos, and journals with PDF/PNG Phase Reports.</li>
+            <li>Guided 3:4 CameraX progress photos with pose silhouettes, Day 1/Latest ghost overlays (Pro), 4-Pose Grid comparison, and on-device MP4 timelapses (Pro).</li>
+            <li>13 tape + 9 caliper sites (JP-3, JP-7, US Navy BF%), 7D/30D weight EMA trends, and Guided Baseline Fitness Assessments.</li>
+            <li>Shareable Recap Cards for Workouts &amp; PRs (Free) plus Challenge, Phase &amp; Before/After cards (Pro).</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <span class="card-kicker">Resilience</span>
+          <h3>Sick &amp; Recovery Mode</h3>
+          <p>Life happens. Pause training cleanly without losing momentum or breaking a Strict streak.</p>
+          <ul>
+            <li>Pause your active challenge, specific programs, or both during illness, travel, or recovery.</li>
+            <li>Log recovery notes and view full recovery history in Settings.</li>
+            <li>Smart Return (Pro): Resume right where you left off, repeat the current week, or activate an automatic ease-in deload.</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <span class="card-kicker">Privacy &amp; Sync</span>
+          <h3>Local-First, Health Connect &amp; Backups</h3>
+          <p>Your fitness data belongs to you—stored locally in Room SQLite with zero developer servers.</p>
+          <ul>
+            <li>Android Health Connect: Export completed workouts free, or enable two-way on-device sync for Weight, Body Fat %, Hydration, Steps, Sleep, and External Activities in Pro.</li>
+            <li>Biometric &amp; Device PIN Privacy Vault (Pro) to lock Progress Photos and Daily Journal on-device.</li>
+            <li>Full local <code>.apbackup</code> export &amp; restore free; AES-256 encrypted backups &amp; automatic snapshots to your private Google Drive <code>appDataFolder</code> in Pro.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="free-vs-pro">
+      <div class="section-header">
+        <h2>Generous Free Core + Optional Pro Upgrade</h2>
+        <p>The daily training and habit loop is free forever. Upgrade to <strong>Another Phase Pro</strong> (Monthly, Annual with 7-day free trial, or one-time Lifetime) only when you want deeper automation, proof, and scale.</p>
+      </div>
+
+      <div class="tier-grid">
+        <div class="tier-card">
+          <div class="tier-title">
+            <h3>Free Forever</h3>
+            <span class="trust-pill green">$0</span>
+          </div>
+          <ul>
+            <li>Unlimited workout logging, 528 exercises, unlimited custom exercises &amp; muscle diagrams</li>
+            <li>All 5 built-in starter programs, 1 active custom/Smart program &amp; up to 5 custom routines</li>
+            <li>1 active daily challenge (Iron 75, Core 75, Balanced 75, 10K Steps) + Quick Hydration widget</li>
+            <li>RPE/RIR logging, custom equipment &amp; barbell plate calculator, 30D weight/exercise trends</li>
+            <li>2 Body Measurement check-ins, 2 Baseline Fitness Assessments &amp; Front photo compare</li>
+            <li>Health Connect workout export, Basic Recovery Mode pause &amp; local <code>.apbackup</code> restore</li>
+          </ul>
+        </div>
+
+        <div class="tier-card pro">
+          <div class="tier-title">
+            <h3>Another Phase Pro</h3>
+            <span class="badge" style="margin:0;">Monthly · Annual · Lifetime</span>
+          </div>
+          <ul>
+            <li>Download all 18 curated Program Library plans &amp; run up to 3 concurrent active programs</li>
+            <li>Unlimited custom routines, programs, Body Measurements &amp; Fitness Assessments</li>
+            <li>Up to 3 parallel challenges, Custom Challenge Builder &amp; Power Journal tools</li>
+            <li>Two-way Health Connect sync (Weight, Body Fat %, Hydration, Steps, Sleep &amp; Activity Import)</li>
+            <li>My Phases Hub, PDF/PNG Phase Reports, Guided Ghost Overlay, MP4 Timelapses &amp; Privacy Vault</li>
+            <li>Full Lifter Intelligence, Recovery ease-in deloads, JSON sharing &amp; encrypted Google Drive Auto-Backup</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="callout" id="privacy">
+        <strong>Your Data Always Stays Yours:</strong> Another Phase never requires an account, never sells or collects your health data, and never locks you out of your history. If a Pro subscription ever ends, all your logged workouts, measurements, journals, and photos remain viewable, and local <code>.apbackup</code> export stays free. Read our full <a href="privacy.html">Privacy Policy</a> (including Android Health Connect Limited Use and Google Drive <code>drive.appdata</code> disclosures) and <a href="terms.html">Terms of Service</a>.
+      </div>
+    </section>
+
+    <footer>
+      <div>
+        <strong>Another Phase</strong> (<code>com.zehro.strength</code>) · Developed by <strong>zehro</strong> · Support: <a href="mailto:anotherphasesupport@gmail.com">AnotherPhaseSupport@gmail.com</a>
+      </div>
+      <div class="footer-links">
+        <a href="home.html">Home</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Service</a>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
